@@ -1,0 +1,19 @@
+15.0.0 for Microsoft Windows (64-bit) (May 19, 2026)
+nilpotent residue, analytic factors, determinant = True
+scaled non-background is O(s) = True
+scaled throat factors and roots = True
+complete pole cancellation on the fixed spectral circle = True
+whole-sphere norm constants and extraction margin = True
+cap centre, radius and farthest real point = True
+both triangular operators and the same-weight coupling = True
+top angular degree cancels twice = True
+Weyl quadrature closed on both scalar equations = True
+both polar quadratures from the Weyl Jacobian = True
+first conformal coefficient and angle-independent time residue = True
+ingoing determinant and horizon value = True
+south-axis extraction for arbitrary data = True
+south-axis poles of both test germs = True
+rational raw jump, simple extra poles, behavior at infinity = True
+explicit admissible data disk and Neumann majorant = True
+Upper bound for 9 gamma(1/5000), rounded upward to 12 decimals = 0.040590951092
+PASS

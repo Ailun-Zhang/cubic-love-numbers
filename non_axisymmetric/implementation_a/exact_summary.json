@@ -1,0 +1,5736 @@
+[
+  {
+    "n": 1,
+    "multiplets": [
+      0,
+      2
+    ],
+    "kernel_dimension": 6,
+    "channels": [],
+    "copies": 0,
+    "type_target_pairs": 0,
+    "magnetic_candidates": 0,
+    "zero_axis": true,
+    "nonzero_log_channels": [],
+    "resonant_blocks": {
+      "0": {
+        "rank": 2,
+        "columns": 3,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 0
+      },
+      "2": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 0
+      }
+    },
+    "solution_terms": [
+      1,
+      2,
+      0,
+      0,
+      2,
+      0,
+      0
+    ],
+    "seconds": 0.148
+  },
+  {
+    "n": 2,
+    "multiplets": [
+      1,
+      3
+    ],
+    "kernel_dimension": 10,
+    "channels": [],
+    "copies": 0,
+    "type_target_pairs": 0,
+    "magnetic_candidates": 0,
+    "zero_axis": true,
+    "nonzero_log_channels": [],
+    "resonant_blocks": {
+      "1": {
+        "rank": 4,
+        "columns": 5,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 0
+      },
+      "3": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 0
+      }
+    },
+    "solution_terms": [
+      7,
+      6,
+      5,
+      5,
+      4,
+      4,
+      4
+    ],
+    "seconds": 0.041
+  },
+  {
+    "n": 3,
+    "multiplets": [
+      2,
+      4
+    ],
+    "kernel_dimension": 14,
+    "channels": [
+      {
+        "target": 2,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 21,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 31,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 2,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 11,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 15,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 2,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 5,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 5,
+    "type_target_pairs": 5,
+    "magnetic_candidates": 83,
+    "zero_axis": true,
+    "nonzero_log_channels": [],
+    "resonant_blocks": {
+      "2": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 83
+      },
+      "4": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 85
+      }
+    },
+    "solution_terms": [
+      21,
+      21,
+      19,
+      19,
+      7,
+      16,
+      16
+    ],
+    "seconds": 0.063
+  },
+  {
+    "n": 4,
+    "multiplets": [
+      3,
+      5
+    ],
+    "kernel_dimension": 18,
+    "channels": [
+      {
+        "target": 3,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 79,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 99,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 3,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 39,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 3,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 29,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 3,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 15,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 3,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 7,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 12,
+    "type_target_pairs": 8,
+    "magnetic_candidates": 348,
+    "zero_axis": true,
+    "nonzero_log_channels": [
+      [
+        3,
+        1
+      ],
+      [
+        5,
+        1
+      ]
+    ],
+    "resonant_blocks": {
+      "3": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 308
+      },
+      "5": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 249
+      }
+    },
+    "solution_terms": [
+      87,
+      88,
+      82,
+      82,
+      43,
+      70,
+      70
+    ],
+    "seconds": 0.118
+  },
+  {
+    "n": 5,
+    "multiplets": [
+      4,
+      6
+    ],
+    "kernel_dimension": 22,
+    "channels": [
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 114,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 134,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 97,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 30,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 109,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 129,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 69,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 75,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 90,
+        "highest_weight_monomials": 8
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 112,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 24,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 28,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 21,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 39,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 25,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 56,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 66,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 9,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 31,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 4,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 15,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 35,
+    "type_target_pairs": 23,
+    "magnetic_candidates": 1458,
+    "zero_axis": true,
+    "nonzero_log_channels": [
+      [
+        4,
+        1
+      ],
+      [
+        6,
+        1
+      ]
+    ],
+    "resonant_blocks": {
+      "4": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 1404
+      },
+      "6": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 1123
+      }
+    },
+    "solution_terms": [
+      336,
+      340,
+      325,
+      325,
+      199,
+      291,
+      291
+    ],
+    "seconds": 0.368
+  },
+  {
+    "n": 6,
+    "multiplets": [
+      5,
+      7
+    ],
+    "kernel_dimension": 26,
+    "channels": [
+      {
+        "target": 5,
+        "factors": [
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 70,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 80,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 78,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 84,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 42,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 275,
+        "highest_weight_monomials": 15
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 167,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 175,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 127,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 75,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 139,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 159,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 99,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 7,
+        "magnetic_candidates": 404,
+        "highest_weight_monomials": 24
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 462,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 184,
+        "highest_weight_monomials": 10
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 204,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 57,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 63,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 27,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 49,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 55,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 217,
+        "highest_weight_monomials": 11
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 239,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 99,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 11,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 99,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 5,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 71,
+    "type_target_pairs": 36,
+    "magnetic_candidates": 4647,
+    "zero_axis": true,
+    "nonzero_log_channels": [
+      [
+        5,
+        2
+      ],
+      [
+        5,
+        1
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ]
+    ],
+    "resonant_blocks": {
+      "5": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 5020
+      },
+      "7": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 3954
+      }
+    },
+    "solution_terms": [
+      1130,
+      1145,
+      1115,
+      1115,
+      792,
+      1004,
+      1004
+    ],
+    "seconds": 1.517
+  },
+  {
+    "n": 7,
+    "multiplets": [
+      6,
+      8
+    ],
+    "kernel_dimension": 30,
+    "channels": [
+      {
+        "target": 6,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 226,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 246,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 134,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 140,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 181,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 189,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 54,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 199,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 219,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 217,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 225,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 75,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 345,
+        "highest_weight_monomials": 15
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 377,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 237,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 245,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 157,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 165,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 169,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 189,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 129,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 12,
+        "magnetic_candidates": 866,
+        "highest_weight_monomials": 36
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 7,
+        "magnetic_candidates": 946,
+        "highest_weight_monomials": 16
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 9,
+        "magnetic_candidates": 687,
+        "highest_weight_monomials": 22
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 727,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 204,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 210,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 7,
+        "magnetic_candidates": 544,
+        "highest_weight_monomials": 24
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 602,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 322,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 344,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            2,
+            7
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 254,
+        "highest_weight_monomials": 14
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            2,
+            7
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 294,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 41,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 71,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 77,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 49,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 33,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 59,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 65,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 6,
+        "magnetic_candidates": 388,
+        "highest_weight_monomials": 14
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 414,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 315,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 90,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 287,
+        "highest_weight_monomials": 11
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 309,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 169,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 175,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 174,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            6
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 196,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 13,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 134,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 140,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 129,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 75,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 112,
+        "highest_weight_monomials": 5
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            5
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 122,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 28,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 45,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 66,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 8,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            4
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 70,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 6,
+        "factors": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 35,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 166,
+    "type_target_pairs": 71,
+    "magnetic_candidates": 15026,
+    "zero_axis": true,
+    "nonzero_log_channels": [
+      [
+        6,
+        2
+      ],
+      [
+        6,
+        1
+      ],
+      [
+        8,
+        2
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "resonant_blocks": {
+      "6": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 17375
+      },
+      "8": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 13688
+      }
+    },
+    "solution_terms": [
+      3642,
+      3703,
+      3599,
+      3599,
+      2743,
+      3297,
+      3297
+    ],
+    "seconds": 6.41
+  },
+  {
+    "n": 8,
+    "multiplets": [
+      7,
+      9
+    ],
+    "kernel_dimension": 34,
+    "channels": [
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 289,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 309,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 315,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 282,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 302,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 190,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            3,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 196,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 129,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 223,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 231,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 147,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 66,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 455,
+        "highest_weight_monomials": 15
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 487,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 315,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 267,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 275,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 175,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 415,
+        "highest_weight_monomials": 15
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 447,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 315,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 187,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 195,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            7,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 199,
+        "highest_weight_monomials": 9
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            7,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 219,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 159,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            6,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 165,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 12,
+        "magnetic_candidates": 1146,
+        "highest_weight_monomials": 36
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 7,
+        "magnetic_candidates": 1226,
+        "highest_weight_monomials": 16
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 12,
+        "magnetic_candidates": 1206,
+        "highest_weight_monomials": 27
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 1252,
+        "highest_weight_monomials": 8
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 622,
+        "highest_weight_monomials": 8
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 630,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 150,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 20,
+        "magnetic_candidates": 2025,
+        "highest_weight_monomials": 60
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 11,
+        "magnetic_candidates": 2155,
+        "highest_weight_monomials": 25
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 11,
+        "magnetic_candidates": 1175,
+        "highest_weight_monomials": 25
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 1217,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 9,
+        "magnetic_candidates": 897,
+        "highest_weight_monomials": 22
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 937,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 517,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 525,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 7,
+        "magnetic_candidates": 684,
+        "highest_weight_monomials": 24
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 742,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 462,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 484,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 12,
+        "magnetic_candidates": 1256,
+        "highest_weight_monomials": 48
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 9,
+        "magnetic_candidates": 1382,
+        "highest_weight_monomials": 27
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 6,
+        "magnetic_candidates": 556,
+        "highest_weight_monomials": 20
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            2,
+            6
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 604,
+        "highest_weight_monomials": 10
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 93,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 99,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 63,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 55,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 85,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 91,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            5,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 63,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            5,
+            6,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 39,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            6,
+            7,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 69,
+        "highest_weight_monomials": 3
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            6,
+            7,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 75,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            6,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 55,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 392,
+        "highest_weight_monomials": 11
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 414,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 412,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 420,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 210,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 9,
+        "magnetic_candidates": 897,
+        "highest_weight_monomials": 22
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 937,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 517,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 525,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 397,
+        "highest_weight_monomials": 7
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 405,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 225,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 357,
+        "highest_weight_monomials": 11
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 379,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 239,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 245,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 8,
+        "magnetic_candidates": 794,
+        "highest_weight_monomials": 26
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 854,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 4,
+        "magnetic_candidates": 352,
+        "highest_weight_monomials": 10
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            2,
+            5
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 372,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            6,
+            7,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 15,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 80,
+        "highest_weight_monomials": 2
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 84,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            2,
+            3,
+            2
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 84,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 3,
+        "magnetic_candidates": 307,
+        "highest_weight_monomials": 6
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 315,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            2,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 175,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            2,
+            1,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 135,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 159,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 165,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            4,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 5,
+        "magnetic_candidates": 462,
+        "highest_weight_monomials": 12
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 484,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 204,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            1,
+            2,
+            4
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 210,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ],
+          [
+            3,
+            4,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 63,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            1
+          ],
+          [
+            4,
+            5,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 55,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 2,
+        "magnetic_candidates": 239,
+        "highest_weight_monomials": 4
+      },
+      {
+        "target": 9,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 245,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            1,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      },
+      {
+        "target": 7,
+        "factors": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            1,
+            2,
+            2
+          ],
+          [
+            2,
+            3,
+            1
+          ]
+        ],
+        "multiplicity": 1,
+        "magnetic_candidates": 105,
+        "highest_weight_monomials": 1
+      }
+    ],
+    "copies": 333,
+    "type_target_pairs": 109,
+    "magnetic_candidates": 44161,
+    "zero_axis": true,
+    "nonzero_log_channels": [
+      [
+        7,
+        3
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        7,
+        1
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        9,
+        1
+      ]
+    ],
+    "resonant_blocks": {
+      "7": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 53504
+      },
+      "9": {
+        "rank": 6,
+        "columns": 7,
+        "log_rank_gain": 1,
+        "normalized_field": "a",
+        "source_terms": 41664
+      }
+    },
+    "solution_terms": [
+      10984,
+      11174,
+      10852,
+      10852,
+      8783,
+      10048,
+      10048
+    ],
+    "seconds": 25.168
+  }
+]

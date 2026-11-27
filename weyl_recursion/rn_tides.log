@@ -1,0 +1,13 @@
+12 independent amplitudes; M>0, s=r/M; no numerical substitutions.
+F_l: l=0..6, c=l+1; B_l: l=2..6, c=l-1. Full RN a=h+1, b=q/(1+q).
+Every polynomial solve tests the Legendre Fredholm projection and substitutes the answer.
+Every kappa coefficient tests both quadratures and elementary flatness at both poles.
+k=1 words=12 F=12 B=5 leading=12 descendants=5 F_L=0..6 B_L=2..6 log coefficients(U,Phi,kappa)=(0,0,0)
+k=2 words=78 F=65 B=15 leading=0 descendants=80 F_L=2..12 B_L=4..12 log coefficients(U,Phi,kappa)=(0,0,0)
+B2*B2*B2: arrays in ascending x powers, each with its denominator.
+U-U_RN = s^3/(1+s)^3 times [(0, [10139, 0, -112905, 0, 204120, 0, -105840]/39690), (1, [117, 0, -1415, 0, 2296, 0, -1176]/147), (2, [1187, 0, -16035, 0, 20790, 0, -11760]/1470), (3, [137, 0, -1825, 0, 735, 0, -1575]/420), (4, [121, 0, -405, 0, -945, 0, -2835]/840), (5, [1, 0, -5, 0, 15, 0, -27]/8), (6, [1, 0, -9, 0, 27, 0, -27]/24)]
+Phi/Phi_RN-1 = s^3/(1+s)^3 times [(0, [-391, 0, 14445, 0, -2520]/13230), (1, [-17, 0, 1885, 0, 2170]/735), (2, [-503, 0, 6255, 0, 26145, 0, 9555]/2940), (3, [-121, 0, 405, 0, 945, 0, 2835]/210), (4, [-323, 0, 1515, 0, -3465, 0, 8505]/420), (5, [-1, 0, 7, 0, -21, 0, 27]/2), (6, [-1, 0, 9, 0, -27, 0, 27]/8)]
+kappa = s^3 times [104, 0, -624, 0, 1080, 0, -560]/105
+k=3 words=364 F=455 B=175 leading=420 descendants=210 F_L=2..18 B_L=4..18 log coefficients(U,Phi,kappa)=(0,0,0)
+k=4 words=1365 F=1120 B=385 leading=0 descendants=1505 F_L=4..24 B_L=6..24 log coefficients(U,Phi,kappa)=(0,0,0)
+k=5 words=4368 F=5194 B=2338 leading=4452 descendants=3080 F_L=4..30 B_L=6..30 log coefficients(U,Phi,kappa)=(0,0,0)

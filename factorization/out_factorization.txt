@@ -1,0 +1,32 @@
+﻿Python 3.12.13, SymPy 1.14.0
+Independent axes: b0 b1 b2 b3 b4 b5 a2 a3 a4 a5
+Working exactly over Z[y,z] and Z[z]; z=(1-x)/2. No interpolation or sampled parameters.
+degree 1: J V = d U, 10 monomials
+degree 2: J V = d U, 55 monomials
+degree 3: J V = d U, 220 monomials
+degree 4: J V = d U, 715 monomials
+degree 5: J V = d U, 2002 monomials
+degree 6: J V = d U, 5005 monomials
+Recovered the prescribed north axis and the conjugated south-axis matrix at every monomial.
+All linear Legendre profiles match both towers; c[-1] = 8*(a2+b0).
+k  tested  nonzero(sh,q/s,kappa)  weight(min,max)  max angular degree(sh,q/s,kappa)
+0 1 [1, 0, 0] (0, 0) [0, -1, -1]
+1 10 [10, 4, 4] (1, 6) [5, 5, 5]
+2 55 [30, 10, 30] (2, 12) [10, 9, 10]
+3 220 [140, 80, 80] (3, 18) [15, 15, 15]
+4 715 [355, 155, 355] (4, 24) [20, 19, 20]
+5 2002 [1186, 686, 686] (5, 30) [25, 25, 25]
+6 5005 [2255, 1155, 2255] (6, 36) [30, 29, 30]
+All four matrix divergences, det(M)-1, diagonal difference, both quadratures and axis-data residuals vanish identically, including the background.
+Powers for a weight w monomial: h=s^(w-1)H(z), q=s^(w+1)Q(z), kappa=s^w K(z) for w>0. The coefficient ring contains no logarithms.
+Mixed witness b5*a5*a5*a5*a5 w = 22
+north x=1/2 H, Q, K = 9376411371/274877906944 577295101323/4398046511104 -1513554224703/1099511627776
+equator x=0 H, Q, K = 8775/262144 8495/65536 -172895/131072
+south x=-1/2 H, Q, K = 1232405439/274877906944 97032136149/4398046511104 -240984537045/1099511627776
+Mixed witness b5*a5*a5*a5*a5*a5 w = 26
+north x=1/2 H, Q, K = -9730120549479/1125899906842624 -81320916237855/281474976710656 18403339900947/70368744177664
+equator x=0 H, Q, K = 53295/2097152 127981/524288 -1506145/1048576
+south x=-1/2 H, Q, K = 38947232822535/1125899906842624 50999281191183/281474976710656 -98453065480107/70368744177664
+SHA-256 of ordered (sh, q/s, 2Dkappa) polynomial coefficients: 495be77396e88365896059e16126408032427c62b809bec1131c01cb094f1271
+Negative control: adding z to M12 of the highest-weight pure b monomial gives 1258*z + 1 in divergence[1,2], as predicted.
+PASS

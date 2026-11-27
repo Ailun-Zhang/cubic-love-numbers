@@ -1,0 +1,105 @@
+Exact Weyl recursion (R>0, tau=log(R), P_l(1)=1, Q=M=1).
+f=1-2 psi^2+g3 psi^3+g4 psi^4+... . All symbols are formal reals.
+H=e^U/R, V=A_t/R. H1=b+a P2, V1=b-a P2/2, psi1=s.
+b=-1-a holds the RN monopole fixed. b is independent during the solve.
+
+Field equations and Weyl reduction
+Varying A and psi gives div(f F)=0 and 4 Box(psi)=f' F^2.
+Trace reversal of the metric variation gives
+  Ric_ij=2 psi_i psi_j+2 f (F_ik F_j^k-g_ij F^2/4).
+Use A_t=Phi=R V, U=log(N)=log(R H), cylindrical rho=R sin(theta),
+z=R cos(theta) and ds^2=-N^2dt^2+N^-2[e^(2k)(drho^2+dz^2)+rho^2dphi^2]. On the Weyl plane,
+sqrt(-g) g^ab=rho delta^ab and Ric_tt=N^4 exp(-2k) Delta U.
+The flat axisymmetric Laplacian Delta and gradient therefore give
+  Delta U = f |grad Phi|^2/N^2,
+  div(f grad Phi/N^2) = 0,
+  Delta psi = -f' |grad Phi|^2/(2 N^2).
+The remaining Einstein equations give k_rho=rho(S_rhorho-S_zz) and
+k_z=2 rho S_rhoz, S_ij=U_i U_j+psi_i psi_j-f Phi_i Phi_j/N^2.
+The integration constant is fixed by elementary flatness on the axis.
+
+Linear indicial calculation
+Write D=R d/dR, L=d/dx[(1-x^2)d/dx], A0=D(D+1)+L=R^2 Delta.
+The electric throat has H=V=1, k=psi=0, F^2=-2. With f''(0)=-2 beta,
+A0 psi=beta psi, so c=(-1 +/- sqrt((2 ell+1)^2+4 beta))/2, ell>=0.
+The spherical choice c=1 gives beta=2. At c=2,3 the scalar would
+require ell(ell+1)=4,10 respectively, both impossible.
+Linearize the first two Weyl equations in h=H-1 and v=V-1:
+  (A0+2)h-2(D+1)v=0,   A0 v-2D h=0.
+For R^c P_ell, define d=c(c+1)-ell(ell+1). Then
+  M_ell(c)={{d+2,-2(c+1)},{-2c,d}},
+  det M=(c-ell-1)(c-ell+1)(c+ell)(c+ell+2).
+At c=ell+1 the vector is (1,1), the Majumdar-Papapetrou branch:
+adding R^ell P_ell to the harmonic N^{-1} gives this relative weight.
+It includes the RN embedding monopole. At c=ell-1 the vector is
+(1,-c/(c+1)) for ell>=2. At ell=0 the c=-1 potential is a constant
+gauge shift, and c=0 changes the charge/scale. At ell=1 the formal
+c=0 non-MP mode h=A x gives k_x=2A, incompatible with two regular
+axes unless A=0. Singular branches are excluded at the fixed horizon.
+Staticity sets the linear Poynting flux to zero: any magnetic perturbation
+must be parallel to the background electric field. The source-free magnetic
+equations then permit just a monopole charge, fixed to zero here.
+For ell>=2 the four linear powers also follow from K=R^2 H on the throat
+in Porfyriadis's notation,
+Eqs. (23)-(27). [Linear electrovac solution](https://arxiv.org/html/1805.12409)
+
+Cubic Frobenius calculation
+Second-order products are even in x, whereas the weight-two electric
+resonances have ell=1,3. The second-order series is therefore analytic.
+At weight three write (H,V)_ell=R^3(u+lambda v log R), M v=0, with
+constant vector u. If w M=0 and S is minus the residual of
+the lower weights, M u+lambda M' v=S. Thus lambda=w.S/(w.M'.v).
+Both simple resonances are tested below. At each resonance the free
+nonlogarithmic H coefficient is set to zero. All coefficients are in
+series.wl, including the nonresonant scalar and the angular metric.
+
+Sources below are minus the nonlinear residual; right null vectors have H=1.
+n=3, l=2: left=[3, 4], right=[1, 1]
+  source = (-9*a*(-3*a**2 + 2*a*b + 14*s**2)/7, 9*a*(-9*a**2 + 6*a*b + 140*s**2)/28)
+  left.source = 126*a*s**2; left.M'.right = 35; H_log = 18*a*s**2/5
+n=3, l=4: left=[1, -1], right=[1, -3/4]
+  source = (-9*a**2*(a + 4*b)/35, -9*a**2*(a + 4*b)/35)
+  left.source = 0; left.M'.right = 63/4; H_log = 0
+H at weight 2, (ell, analytic): [(0, (a**2 + 8*b**2 + 4*s**2)/8), (2, a*(a + b)/2)]
+H logs at all weights, (n, ell, coefficient): [(3, 2, 18*a*s**2/5)]
+V at weight 2, (ell, analytic): [(0, (-a**2 + 4*b**2 + 4*s**2)/4), (2, -a*(a - 2*b)/4)]
+V logs at all weights, (n, ell, coefficient): [(3, 2, 18*a*s**2/5)]
+psi at weight 2, (ell, analytic): [(0, -s*(-8*b + 3*g3*s)/8), (2, 4*a*s)]
+psi logs at all weights, (n, ell, coefficient): []
+k at weight 2, (ell, analytic): [(0, -9*a**2/20), (2, 27*a**2/28), (4, -18*a**2/35)]
+k logs at all weights, (n, ell, coefficient): []
+k1-2 H1 = -2*a - 2*b
+F^2 at weight 1 = [(0, -8*(a + b)), (2, 12*a)]
+F^2 at weight 3, log = [(2, -288*a*s**2/5)]
+ratio l=2, using first-order P2 tide = -24/5
+ratio l=4, using first-order P2 tide = 0
+All three reduced equations, both k constraints, both axes: exact zero through weight 3.
+
+Why the Weyl coefficient survives the affine pullback
+The first-order constraint gives k1=-3a(1-x^2). In exact Weyl fields,
+  F^2=-2 exp(-2k) [(V+DV)^2+(1-x^2) V_x^2].
+The only log eigenvector has H_log=V_log, so it drops out of the
+linearized k constraint. Its weight-three contribution to F^2 is
+-4(3+1)V_log P2. The absolute potential Phi starts its log at R^4.
+For an ingoing null coordinate v_null=t+T, put Y=R^2 T_R. The eikonal
+is Y^2+R^2(1-x^2) T_x^2=exp(2k)/H^4. Its first optical coefficient
+k1-2H1 is constant, so the logarithm in T at order R^0 has zero angular
+gradient. On a round cut T_x=O(R), with its first possible log at R^2.
+The unit-energy null normal grad(v_null) gives
+  dx/dR=(1-x^2) T_x/Y,   dr/dR=exp(2k)/(H^2 Y).
+Thus r=R+r2 R^2+r3 R^3+..., x=X+x2 R^2+O(R^3 |log R|), with
+log-free r2,r3,x2. F^2 at R=0 is constant and psi starts at sR.
+The affine P2 cubic log is consequently the Weyl coefficient itself.
+Under r_new=lambda r, the cubic log coefficient and the product of
+the linear tide with psi_1^2 both scale by lambda^(-3).
+
+Scope and reproduction
+The calculation is a local exterior expansion at fixed horizon charge.
+A smooth coupling is assumed. The arbitrary Taylor terms g3,g4 change
+analytic coefficients. A merely big-O remainder can also contain an
+explicit nonsmooth term such as psi^4 log|psi|, which can force a
+nonresonant scalar log. No asymptotic boundary condition is used.
+Run python -B weyl_series.py, then wolframscript -file verify_4d.wl
+in this directory. The second script builds the four-dimensional
+Christoffel symbols from the metric, checks every independent field
+equation and carries F^2 to an affine chart on a round horizon cut.

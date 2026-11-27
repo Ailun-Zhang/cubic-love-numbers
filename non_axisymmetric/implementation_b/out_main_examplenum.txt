@@ -1,0 +1,46 @@
+case examplenum
+level-1 data: A_(1,0,0) = -1;  A_(1,2,m) = tU * {(2, 2): '1/12', (2, -2): '1/12'}
+level-2 data: A_(2,3,m) = tO * {(3, 0): '1'};  A_(2,1,m) = 0;  level-3, level-4 data = 0
+level 1: D=2, unknowns=69, equations=196, rank=63, kernel dim=6 (l values [0, 2]; multiplicities [1, 5]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.1s, solve 0.0s]
+   level 1: no logarithm (all 6 lambda vanish)
+level 2: D=4, unknowns=213, equations=532, rank=203, kernel dim=10 (l values [1, 3]; multiplicities [3, 7]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.2s, solve 0.3s]
+   level 2: no logarithm (all 10 lambda vanish)
+level 3: D=6, unknowns=429, equations=1060, rank=415, kernel dim=14 (l values [2, 4]; multiplicities [5, 9]), solvable without logs: True, max l of solution=6 [source 0.0s, operator 0.4s, solve 7.5s]
+   level 3: no logarithm (all 14 lambda vanish)
+level 4: D=8, unknowns=717, equations=1764, rank=699, kernel dim=18 (l values [3, 5]; multiplicities [7, 11]), solvable without logs: False, max l of solution=8 [source 0.2s, operator 0.9s, solve 83.9s]
+   level 4: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^4 log r e_lm in a):
+      (3, 0): -1/63
+      (5, -4): -19/99792
+      (5, 0): 95/693
+      (5, 4): -19/99792
+total time 93s
+
+kernel vectors of L_4 (amplitudes u1..u9 = F, a, T, H_z, H_w, B_z, B_w, g_zz, g_ww potentials; a-amplitude 1):
+   l=3: u1=-2, u2=1, u4=-2/3, u5=-2/3, u6=5/12, u7=5/12, u8=-1/3, u9=-1/3
+   l=5: u1=1, u2=1, u4=1/3, u5=1/3, u6=1/6, u7=1/6, u8=1/6, u9=1/6
+
+l=3 multiplet: log term in a = r^4 log r * sum_m lambda_(3,m) e_(3,m)
+   lambda_(3,0) = -1/63
+   value at the north pole (Z=1; only m=0, e_(l,0)=P_l(1)=1): -1/63
+
+l=5 multiplet: log term in a = r^4 log r * sum_m lambda_(5,m) e_(5,m)
+   lambda_(5,-4) = -19/99792
+   lambda_(5,0) = 95/693
+   lambda_(5,4) = -19/99792
+   value at the north pole (Z=1; only m=0, e_(l,0)=P_l(1)=1): 95/693
+
+coefficient of r^4 log r in F_mn F^mn = sum c_(l,m) e_(l,m):
+   c_(3, 0) = 20/63
+   c_(5, -4) = 95/24948
+   c_(5, 0) = -1900/693
+   c_(5, 4) = 95/24948
+   value at the north pole: -80/33
+
+e_(l,m) = (X+iY)^m d^m P_l/dZ^m (m>=0), (X-iY)^|m| d^|m| P_l/dZ^|m| (m<0)
+
+harmonic content of the level-n coefficient of a (a = Phi/r):
+   a_1 = (-1) e_(0, 0) + (1/12) e_(2, -2) + (1/12) e_(2, 2)
+   a_2 = (13/15) e_(0, 0) + (-1/12) e_(2, -2) + (10/21) e_(2, 0) + (-1/12) e_(2, 2) + (1) e_(3, 0) + (2/945) e_(4, -4) + (32/315) e_(4, 0) + (2/945) e_(4, 4)
+   a_3 = (-3/5) e_(0, 0) + (31/288) e_(3, -2) + (-3/4) e_(3, 0) + (31/288) e_(3, 2) + (25/1008) e_(5, -2) + (25/1008) e_(5, 2) + (73/4490640) e_(6, -6) + (73/62370) e_(6, -2) + (73/62370) e_(6, 2) + (73/4490640) e_(6, 6)
+   a_4 = (12193/18900) e_(0, 0) + (-977/2450) e_(1, 0) + (431/3150) e_(2, -2) + (-3107/3960) e_(2, 0) + (431/3150) e_(2, 2) + (-4183889/2675673000) e_(4, -4) + (338/5775) e_(4, -2) + (-40262557/25482600) e_(4, 0) + (338/5775) e_(4, 2) + (-4183889/2675673000) e_(4, 4) + (9671/224532000) e_(6, -6) + (-3061/20582100) e_(6, -4) + (9671/3118500) e_(6, -2) + (225749/457380) e_(6, 0) + (9671/3118500) e_(6, 2) + (-3061/20582100) e_(6, 4) + (9671/224532000) e_(6, 6) + (313/1441440) e_(7, -4) + (313/858) e_(7, 0) + (313/1441440) e_(7, 4) + (1/14215500) e_(8, -8) + (8/1184625) e_(8, -4) + (448/26325) e_(8, 0) + (8/1184625) e_(8, 4) + (1/14215500) e_(8, 8)
+solution exported to solution_examplenum.json

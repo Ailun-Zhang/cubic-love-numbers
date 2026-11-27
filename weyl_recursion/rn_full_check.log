@@ -1,0 +1,10 @@
+Direct unshifted T=exp(-U), Y=Phi-exp(U) equations. T0=1+1/s, Y0=0.
+At k>=2 the independent regular kernel components of T and Y are set to zero.
+Targets count seed monomial / tower / L / n. 'Nonempty RHS' means the entire
+angular source at the radial power is nonzero before its P_L projection.
+k=1 words=12 targets=17 nonempty_RHS=0 failed_projections=0
+k=2 words=78 targets=80 nonempty_RHS=60 failed_projections=0
+k=3 words=364 targets=630 nonempty_RHS=625 failed_projections=0
+k=4 words=1365 targets=1505 nonempty_RHS=1505 failed_projections=0
+k=5 words=4368 targets=7532 nonempty_RHS=7532 failed_projections=0
+TOTAL words=6187 targets=9764 nonempty_RHS=9722 failed_projections=0

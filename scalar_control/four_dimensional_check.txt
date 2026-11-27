@@ -1,0 +1,30 @@
+Independent four-dimensional substitution in (t,y=log R,x,phi).
+Pure electric field, R>0, -1<x<1; identities extend to the regular axes.
+Exact symbols a,b,s,g3,g4. The t-index powers of R are factored out.
+Each row gives residual coefficients at R^{0,1,2,3}, including all log powers.
+Einstein t,t   {0, 0, 0, 0}
+Einstein t,y   {0, 0, 0, 0}
+Einstein t,x   {0, 0, 0, 0}
+Einstein t,phi   {0, 0, 0, 0}
+Einstein y,y   {0, 0, 0, 0}
+Einstein y,x   {0, 0, 0, 0}
+Einstein y,phi   {0, 0, 0, 0}
+Einstein x,x   {0, 0, 0, 0}
+Einstein x,phi   {0, 0, 0, 0}
+Einstein phi,phi   {0, 0, 0, 0}
+Maxwell t   {0, 0, 0, 0}
+Maxwell y   {0, 0, 0, 0}
+Maxwell x   {0, 0, 0, 0}
+Maxwell phi   {0, 0, 0, 0}
+scalar   {0, 0, 0, 0}
+round-cut null eikonal   {0, 0, 0, 0}
+Y at R^1 = -2*(a + b)
+r=R+r2 R^2+r3 R^3+... ; x=X+x2 R^2+O(R^3 log R).
+{r2,r3,x2} = {(3*a*(-1 + x)*(1 + x))/2, (3*a^2*(-1 + x)*(1 + x)*(-3 + 2*x^2))/8, (-3*a*(a + 4*b)*(-1 + x)*x*(1 + x))/8}
+F^2 at affine r^1, P2 = 12*a
+F^2 at affine r^3 log r, {P2,P4} = {(-288*a*s^2)/5, 0}
+all remaining log harmonics = 0
+ratios against P2 slope times s^2 = {-24/5, 0}
+Sample a=s=1, b=-2, f=1-2 psi^2: with logs removed, normalized tt residual at R^3 P2 = -18
+With logs included, first omitted normalized tt residual at x=0, R^4 = (-7*(15637 + 4320*tau))/800
+PASS

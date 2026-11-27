@@ -1,0 +1,20 @@
+Wolfram Language 15.0.0 for Microsoft Windows (64-bit) (May 19, 2026)
+D W (both components) = True
+circular residues at m and p = True
+spectral identity K y = A(1-A) = True
+seed factorization = True
+cleared jump derived from original monodromy = True
+target stress from the matrix current = True
+off-shell Weyl closure identity = True
+triangular angular operators = True
+separation of angular eigenvalues = True
+both polar quadratures = True
+weight-one h,q and north values = True
+weight-one integrated kappa = True
+tortoise residue = True
+Maxwell radial gauge residue = True
+full ingoing determinant = True
+horizon determinant (v,s,x,phi) = True
+affine GNC F1 in this normalization = True
+c[-1] = 8(a2+b0); gauge residue = 2; det(g at s=0) = -16
+PASS

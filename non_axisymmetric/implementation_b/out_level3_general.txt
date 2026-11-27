@@ -1,0 +1,18 @@
+=== general data, monopole A_(1,0,0) = -1
+level 1: D=2, unknowns=69, equations=196, rank=63, kernel dim=6 (l values [0, 2]; multiplicities [1, 5]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.1s, solve 0.0s]
+   level 1: no logarithm (all 6 lambda vanish)
+level 2: D=4, unknowns=213, equations=532, rank=203, kernel dim=10 (l values [1, 3]; multiplicities [3, 7]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.2s, solve 0.7s]
+   level 2: no logarithm (all 10 lambda vanish)
+level 3: D=6, unknowns=429, equations=1060, rank=415, kernel dim=14 (l values [2, 4]; multiplicities [5, 9]), solvable without logs: True, max l of solution=6 [source 1.1s, operator 0.4s, solve 49.6s]
+   level 3: no logarithm (all 14 lambda vanish)
+   number of level-3 log coefficients: 14; identically zero: 14
+   level-2 log coefficients identically zero: True; level-1: True   [52s]
+=== general data, monopole A_(1,0,0) = q0
+level 1: D=2, unknowns=69, equations=196, rank=63, kernel dim=6 (l values [0, 2]; multiplicities [1, 5]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 6 lambda vanish)
+level 2: D=4, unknowns=213, equations=532, rank=203, kernel dim=10 (l values [1, 3]; multiplicities [3, 7]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.0s, solve 0.7s]
+   level 2: no logarithm (all 10 lambda vanish)
+level 3: D=6, unknowns=429, equations=1060, rank=415, kernel dim=14 (l values [2, 4]; multiplicities [5, 9]), solvable without logs: True, max l of solution=6 [source 1.2s, operator 0.0s, solve 58.2s]
+   level 3: no logarithm (all 14 lambda vanish)
+   number of level-3 log coefficients: 14; identically zero: 14
+   level-2 log coefficients identically zero: True; level-1: True   [60s]

@@ -1,0 +1,25 @@
+Official WolframLanguageEvaluator: Get["rn_identities.wl"] (absolute path of this folder).
+Assumptions: M>0, exterior r>0, Weyl plane rho>0, N>0, nonsingular null coordinate chart.
+Spectral checks: s=1 and north-axis Taylor data h=1/w+epsilon/3, q=epsilon w^2.
+4D Einstein tt / Maxwell t  PASS
+4D Einstein rho-rho minus zeta-zeta and rho-zeta  PASS
+Quadrature curl / source identity  PASS
+Quadrature trace / source identity  PASS
+Full RN, outside M>0, s>0  PASS
+Projective equations imply original lapse and Maxwell equations  PASS
+Null target metric and RN shift a=h+1, b=q/(1+q)  PASS
+Independent unshifted T,Y equations  PASS
+SL(2,R) determinant and conserved chiral current  PASS
+Indicial determinant, U and relative Phi  PASS
+Full linear slow-tower radial equation  PASS
+Lin. kappa endpoints, primitive and c=1 balance  PASS
+B2^2 original lapse-potential residual  PASS
+B2^3 original equations, both exact Fredholm tests  PASS
+  RHS at (L,n)=(2,3),(4,3): {{-1280/189, 320/63}, {-1984/1155, -1984/1155}} with left null vectors (3,4),(1,-1)
+Cubic Legendre recursion with independently specified north-axis data  PASS
+Pole split at x=3/5  PASS
+WH reconstruction vs Legendre PDE, orders 1..3, x=3/5  PASS
+  cubic matrix = {{-28426/46875, 43817/140625}, {18128/15625, -28426/46875}}
+Pole split at x=5/13  PASS
+WH reconstruction vs Legendre PDE, orders 1..3, x=5/13  PASS
+  cubic matrix = {{5419454/4826809, -30417523/43441281}, {-30087952/14480427, 5419454/4826809}}

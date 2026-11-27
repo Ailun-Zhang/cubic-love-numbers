@@ -1,0 +1,2 @@
+kappa_s = 4*(x - 1)*(x + 1)*(s**2*us*ws - s*us*wx*x - s*ux*ws*x + ux*wx*x**2 - ux*wx)/(D**2*s)
+kappa_x = -4*(s**2*us*ws*x - s*us*wx*x**2 + s*us*wx - s*ux*ws*x**2 + s*ux*ws + ux*wx*x**3 - ux*wx*x)/(u(s, x) - w(s, x))**2

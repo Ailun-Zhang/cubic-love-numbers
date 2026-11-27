@@ -1,0 +1,14 @@
+
+residuals of the level-4 truncated solution at x = 2/7 (exact rational evaluation)
+component     |res|(r=1e-2)    |res|(r=1e-3)    slope  expected N+1+W
+E_vv              4.641e-13        4.739e-20    6.991               7 ok
+E_vr              4.351e-09        4.372e-14    4.998               5 ok
+E_vx              5.099e-12        4.947e-18    6.013               6 ok
+E_rr              2.709e-06        2.816e-09    2.983               3 ok
+E_rx              1.888e-07        1.911e-11    3.995               4 ok
+E_xx              5.844e-10        5.725e-15    5.009               5 ok
+E_pp              2.433e-10        2.616e-15    4.969               5 ok
+M_v               1.561e-08        1.492e-12    4.020               4 ok
+M_r               4.168e-12        4.261e-18    5.990               6 ok
+M_x               5.695e-10        5.853e-15    4.988               5 ok
+ALL RESIDUALS SCALE AS EXPECTED

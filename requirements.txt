@@ -1,0 +1,10 @@
+# Python 3.12.13 (CPython; the stored results were produced with the conda-forge build for Windows x86-64).
+mpmath==1.4.1
+sympy==1.14.0
+numpy==2.5.1
+#
+# These three packages are the only third-party modules imported by the scripts in this package;
+# NumPy is used only by convergence/convergence_check.py.
+#
+# Not installable with pip: Wolfram Language 15.0.0 (Mathematica 15.0 or wolframscript with a local
+# kernel) for the *.wl checks listed in README.md.

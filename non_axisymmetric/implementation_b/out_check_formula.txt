@@ -1,0 +1,49 @@
+U = {(2, -2): MPQ(-8,5), (2, -1): MPQ(-1,7), (2, 0): MPQ(0,1), (2, 1): MPQ(-5,2), (2, 2): MPQ(0,1)}
+D = {(1, -1): MPQ(-2,3), (1, 0): MPQ(-1,1), (1, 1): MPQ(-1,1)}
+O = {(3, -3): MPQ(-4,1), (3, -2): MPQ(-3,1), (3, -1): MPQ(3,2), (3, 0): MPQ(3,1), (3, 1): MPQ(-9,1), (3, 2): MPQ(5,7), (3, 3): MPQ(7,5)}
+level-3 data = {(2, -2): MPQ(4,3), (2, -1): MPQ(-1,4), (2, 0): MPQ(-8,5), (2, 1): MPQ(-2,1), (2, 2): MPQ(-2,7), (4, -4): MPQ(7,2), (4, -3): MPQ(1,1), (4, -2): MPQ(-5,3), (4, -1): MPQ(4,5), (4, 0): MPQ(-5,4), (4, 1): MPQ(-2,3), (4, 2): MPQ(7,5), (4, 3): MPQ(-1,1), (4, 4): MPQ(-1,1)}
+level 1: D=2, unknowns=69, equations=196, rank=63, kernel dim=6 (l values [0, 2]; multiplicities [1, 5]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.1s, solve 0.0s]
+   level 1: no logarithm (all 6 lambda vanish)
+level 2: D=4, unknowns=213, equations=532, rank=203, kernel dim=10 (l values [1, 3]; multiplicities [3, 7]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.2s, solve 0.5s]
+   level 2: no logarithm (all 10 lambda vanish)
+level 3: D=6, unknowns=429, equations=1060, rank=415, kernel dim=14 (l values [2, 4]; multiplicities [5, 9]), solvable without logs: True, max l of solution=6 [source 0.1s, operator 0.4s, solve 21.3s]
+   level 3: no logarithm (all 14 lambda vanish)
+level 4: D=8, unknowns=717, equations=1764, rank=699, kernel dim=18 (l values [3, 5]; multiplicities [7, 11]), solvable without logs: False, max l of solution=8 [source 0.6s, operator 0.9s, solve 207.8s]
+   level 4: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^4 log r e_lm in a):
+      (3, -3): -3353723/308700
+      (3, -2): 5371/3430
+      (3, -1): 2308387/14700
+      (3, 0): -306113/12005
+      (3, 1): 2201/196
+      (3, 2): 127237/8232
+      (3, 3): 109/24
+      (5, -5): -41192/282975
+      (5, -4): 2118367/565950
+      (5, -3): 3116/1225
+      (5, -2): -2046623/113190
+      (5, -1): 95277799/282975
+      (5, 0): -750823/3773
+      (5, 1): 561203/16170
+      (5, 2): -2870653/452760
+      (5, 3): 19/77
+      (5, 4): -2375/38808
+      (5, 5): -95/132
+   lambda_(3,-3): solver -3353723/308700   formula -3353723/308700   OK
+   lambda_(3,-2): solver 5371/3430   formula 5371/3430   OK
+   lambda_(3,-1): solver 2308387/14700   formula 2308387/14700   OK
+   lambda_(3,0): solver -306113/12005   formula -306113/12005   OK
+   lambda_(3,1): solver 2201/196   formula 2201/196   OK
+   lambda_(3,2): solver 127237/8232   formula 127237/8232   OK
+   lambda_(3,3): solver 109/24   formula 109/24   OK
+   lambda_(5,-5): solver -41192/282975   formula -41192/282975   OK
+   lambda_(5,-4): solver 2118367/565950   formula 2118367/565950   OK
+   lambda_(5,-3): solver 3116/1225   formula 3116/1225   OK
+   lambda_(5,-2): solver -2046623/113190   formula -2046623/113190   OK
+   lambda_(5,-1): solver 95277799/282975   formula 95277799/282975   OK
+   lambda_(5,0): solver -750823/3773   formula -750823/3773   OK
+   lambda_(5,1): solver 561203/16170   formula 561203/16170   OK
+   lambda_(5,2): solver -2870653/452760   formula -2870653/452760   OK
+   lambda_(5,3): solver 19/77   formula 19/77   OK
+   lambda_(5,4): solver -2375/38808   formula -2375/38808   OK
+   lambda_(5,5): solver -95/132   formula -95/132   OK
+formula reproduced exactly for all 18 components: True

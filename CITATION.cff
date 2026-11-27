@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the Letter (preferred-citation) and this repository."
+type: software
+title: "Nonlinear tidal obstructions to smooth extremal Reissner-Nordström horizons: code and data"
+abstract: >-
+  Reproducibility package for the Letter "Nonlinear tidal obstructions to
+  smooth extremal Reissner-Nordström horizons": scripts, stored outputs and
+  run logs for its computed results, with independent reimplementations of
+  the key results.
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/Ailun-Zhang/extremal-rn-tides"
+url: "https://github.com/Ailun-Zhang/extremal-rn-tides"
+# doi: 10.5281/zenodo.XXXXXXX   (placeholder: add the DOI minted by Zenodo for the first GitHub release)
+authors:
+  - family-names: Zhang
+    given-names: Alan
+    affiliation: "Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics"
+    orcid: "https://orcid.org/0009-0000-1187-0755"
+  - family-names: Zhou
+    given-names: Ye
+    affiliation: "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory"
+    orcid: "https://orcid.org/0009-0004-7050-7736"
+keywords:
+  - extremal black holes
+  - Reissner-Nordström
+  - static tides
+  - horizon regularity
+  - Einstein-Maxwell theory
+preferred-citation:
+  type: article
+  title: "Nonlinear tidal obstructions to smooth extremal Reissner-Nordström horizons"
+  authors:
+    - family-names: Zhang
+      given-names: Alan
+    - family-names: Zhou
+      given-names: Ye
+  year: 2026
+  # identifiers:
+  #   - type: other
+  #     value: "arXiv:XXXX.XXXXX"   (placeholder: add the arXiv identifier once assigned)

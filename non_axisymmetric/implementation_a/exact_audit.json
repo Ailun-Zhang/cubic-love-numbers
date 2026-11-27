@@ -1,0 +1,119 @@
+{
+  "full_axis_log_numerators_zero": true,
+  "exact_RN_substitution": true,
+  "levels": [
+    {
+      "n": 1,
+      "axis_log_numerators_checked": 0,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L0_log1": 0,
+        "L2_log1": 0
+      }
+    },
+    {
+      "n": 2,
+      "axis_log_numerators_checked": 0,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L1_log1": 0,
+        "L3_log1": 0
+      }
+    },
+    {
+      "n": 3,
+      "axis_log_numerators_checked": 0,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L2_log1": 0,
+        "L4_log1": 0
+      }
+    },
+    {
+      "n": 4,
+      "axis_log_numerators_checked": 12,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L3_log1": 108,
+        "L5_log1": 96
+      }
+    },
+    {
+      "n": 5,
+      "axis_log_numerators_checked": 62,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L4_log2": 0,
+        "L4_log1": 515,
+        "L6_log2": 0,
+        "L6_log1": 363
+      }
+    },
+    {
+      "n": 6,
+      "axis_log_numerators_checked": 162,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L5_log2": 570,
+        "L5_log1": 1849,
+        "L7_log2": 453,
+        "L7_log1": 1344
+      }
+    },
+    {
+      "n": 7,
+      "axis_log_numerators_checked": 376,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L6_log3": 0,
+        "L6_log2": 2819,
+        "L6_log1": 6502,
+        "L8_log3": 0,
+        "L8_log2": 1826,
+        "L8_log1": 4797
+      }
+    },
+    {
+      "n": 8,
+      "axis_log_numerators_checked": 779,
+      "nonzero_magnetic_monomial_coefficients": {
+        "L7_log3": 1794,
+        "L7_log2": 10957,
+        "L7_log1": 19887,
+        "L9_log3": 1357,
+        "L9_log2": 6905,
+        "L9_log1": 15087
+      }
+    }
+  ],
+  "level4_recoupling": {
+    "3": [
+      {
+        "input_l": 1,
+        "quadrupole_squared_l": 2,
+        "coefficient": "-20/21"
+      },
+      {
+        "input_l": 1,
+        "quadrupole_squared_l": 4,
+        "coefficient": "5/7"
+      },
+      {
+        "input_l": 3,
+        "quadrupole_squared_l": 2,
+        "coefficient": "15/28"
+      },
+      {
+        "input_l": 3,
+        "quadrupole_squared_l": 4,
+        "coefficient": "-55/126"
+      }
+    ],
+    "5": [
+      {
+        "input_l": 3,
+        "quadrupole_squared_l": 2,
+        "coefficient": "-57/22"
+      },
+      {
+        "input_l": 3,
+        "quadrupole_squared_l": 4,
+        "coefficient": "1235/396"
+      }
+    ]
+  },
+  "seconds": 0.998
+}

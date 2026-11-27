@@ -1,0 +1,17 @@
+=== run POSITIVE CONTROL Einstein-Maxwell + scalar with psi^3 potential (c = 1): NMAX=2, specialised=None
+level 1: D=6, unknowns=49, equations=232, rank(L_n)=46, nullity=3, rank gain from the 3 log columns=3, max x-degree of solution=2  [setup 0.4s, total 0.6s]
+   kernel vector q1_1: {'F': ['-2'], 'Q': ['-2'], 'a': ['1']}
+   kernel vector q1_2: {'F': ['-1/3'], 'Q': ['-1', '0', '2'], 'a': ['0', '0', '1/2'], 'B': ['0', '1']}
+   kernel vector q1_3: {'S': ['0', '1']}
+   coefficient of r^1 log r * (kernel vector q1_1):  lambda = 0
+   coefficient of r^1 log r * (kernel vector q1_2):  lambda = 0
+   coefficient of r^1 log r * (kernel vector q1_3):  lambda = 0
+   level 1: NO logarithm (all lambda vanish identically in the free data)
+level 2: D=8, unknowns=63, equations=247, rank(L_n)=60, nullity=3, rank gain from the 3 log columns=3, max x-degree of solution=4  [setup 0.6s, total 1.0s]
+   kernel vector q2_1: {'F': ['0', '-4/3'], 'H': ['-4/3'], 'a': ['0', '2/3'], 'B': ['1']}
+   kernel vector q2_2: {'F': ['0', '-2/3', '0', '2/3'], 'H': ['-2/3', '0', '2'], 'Q': ['0', '-2', '0', '2'], 'Wd': ['0', '4'], 'a': ['0', '-2/3', '0', '4/3'], 'B': ['0', '0', '1']}
+   kernel vector q2_3: {'S': ['-1/3', '0', '1']}
+   coefficient of r^2 log r * (kernel vector q2_1):  lambda = 0
+   coefficient of r^2 log r * (kernel vector q2_2):  lambda = 0
+   coefficient of r^2 log r * (kernel vector q2_3):  lambda = 3*q1_3**2/10
+   level 2: LOGARITHM FORCED

@@ -1,0 +1,18 @@
+(0) tr (M^-1 dM)^2 = 8*dh*dq/(h*q - 1)**2   [target metric dh dq/(1-hq)^2 = -du dw/(u-w)^2 with u=1/h, w=q]
+(1) order 1: remainder split by partial fractions; X_1 has poles only at (p, oo), X_1(0)=0; identity M_1 = sum Yh_i X_(k-i) holds
+(1) order 2: remainder split by partial fractions; X_2 has poles only at (p, oo), X_2(0)=0; identity M_2 = sum Yh_i X_(k-i) holds
+(1) order 3: remainder split by partial fractions; X_3 has poles only at (p, oo), X_3(0)=0; identity M_3 = sum Yh_i X_(k-i) holds
+(2) div(Mc^-1 grad Mc) through O(eps^3) = [[0, 0], [0, 0]]   (identically in s, T: both hemispheres)
+    det Mc = 1,  Mc_11 - Mc_22 = 0
+(3) order 0:  h_0 = 1/s
+             q_0 = 0
+(3) order 1:  h_1 = (a*x**2 - a + 2*b)/2
+             q_1 = a*s**2*(3*x**2 - 1)/2
+(3) order 2:  h_2 = a**2*s*(x - 1)*(x + 1)*(x**2 + 2*x - 1)/4
+             q_2 = a**2*s**3*x*(x - 1)*(5*x + 3)/2
+(3) order 3:  h_3 = a**2*s**2*(x - 1)*(x + 1)*(a*x**4 + 4*a*x**3 + 3*a*x**2 - 4*a*x + 5*b*x**2 - b)/8
+             q_3 = a**2*s**4*(x - 1)*(35*a*x**3 + 11*a*x**2 - 11*a*x - 3*a + 17*b*x**3 + 17*b*x**2 - b*x - b)/8
+(4) exchanging p <-> m in the zeroth-order factor gives h_0 -> -1/s   (correct branch: h_0 = 1/s)
+(5) first order: u_1 = -s**2*(a*x**2 - a + 2*b)/2,  w_1 = a*s**2*(3*x**2 - 1)/2,  kappa_1 = -4*a*s*(x - 1)*(x + 1)
+    order-s coefficient of e^kappa/nu^2 (divided by 4 eps): 2*a + 2*b   (must not depend on theta)
+ALL CHECKS PASSED
