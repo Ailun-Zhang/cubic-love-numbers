@@ -30,11 +30,11 @@ extremal-rn-tides/
 |---|---|---|
 | `python -B gnc_series.py N` | Solves the static, axisymmetric, purely electric Einstein–Maxwell equations level by level in exact rational arithmetic with all free data symbolic, allowing $r^n\log r$ in every resonant channel. `out_gnc_series_N9.txt`: every logarithmic coefficient vanishes identically in the free data through level 9 (`N3`, `N7`: shorter runs). | Level 3: 3 s; level 9: about 7 min. |
 | `python -B verify_residual.py 4` | Separate implementation: builds the Ricci tensor and Maxwell equations of the truncated solution with random rational data and checks that each residual scales as $r^{N+1+W}$. Ends with `ALL RESIDUALS SCALE AS EXPECTED`. | 7 s. |
-| `python -B check_structure.py 5` | Staticity (vanishing twist), the Majumdar–Papapetrou relation $F+a^2=0$ when the other tower is switched off, the parity $f_n[-q](x)=(-1)^nf_n[q](-x)$ behind the odd obstructions, and the level-one kernel with and without the gauge condition. | 14 s. |
+| `python -B check_structure.py 5` | Staticity (vanishing twist), the Majumdar–Papapetrou relation $F+a^2=0$ when the other tower is switched off, the parity $`f_n[-q](x)=(-1)^nf_n[q](-x)`$ behind the odd obstructions, and the level-one kernel with and without the gauge condition. | 14 s. |
 | `python -B control_cubic.py 2` | Positive control: a scalar with a cubic potential forces $r^2\log r$, coefficient $\lambda=3q_{1,3}^2/10$. | 2 s. |
 | `python -B control_scalar.py 5` | A minimally coupled massless scalar: no logarithm through level 5. | 22 s. |
 | `python -B control_fF2.py 3` | The coupling $f(\psi)F^2$ with $f=1-2\psi^2$: $r^3\log r$ with $\lambda=-8q_{1,2}q_{1,3}^2/5$ on the $c=3$ quadrupole of the Majumdar–Papapetrou tower. | 4 s. |
-| `python -B kappaF.py` | The invariant ratio of $[F_{\mu\nu}F^{\mu\nu}]_{r^3\log r,P_2}$ to $[F_{\mu\nu}F^{\mu\nu}]_{r,P_2}\psi_1^2$: $\kappa_F=-24/5$, the coefficient in the Letter. | 4 s. |
+| `python -B kappaF.py` | The invariant ratio of $`[F_{\mu\nu}F^{\mu\nu}]_{r^3\log r,P_2}`$ to $`[F_{\mu\nu}F^{\mu\nu}]_{r,P_2}\psi_1^2`$: $\kappa_F=-24/5$, the coefficient in the Letter. | 4 s. |
 
 ## Weyl recursions (`weyl_recursion/`)
 
@@ -58,7 +58,7 @@ extremal-rn-tides/
 |---|---|---|
 | `python -B convergence_check.py` | Non-polynomial axis data of order one: exact recursion to weight 12 with every Legendre problem solvable by a polynomial; numerical Wiener–Hopf factorization against the summed series, $10^{-15}$ on the northern cap and $10^{-12}$ at $x=-0.98$; Wiener norm of $\mathcal E$ proportional to $s$. | 5 s. |
 | `python -B kappa_polar.py` | Polar form of the quadrature for $\kappa$. | 1 s. |
-| `python -B check_series.py --order 64` | Second data set, $\alpha=2/(3-\zeta)$, $\beta=6(\zeta+2)/[5(\zeta+4)]$: the series through weight 64 (degrees $n+1$, exact south-axis values) against a finite-$s$ rational factorization (`rational_jump.py`) at ten points including both axes, agreeing to $7.2\times10^{-21}$ at $s=0.3$, $x=-0.999999$. | 16 s. |
+| `python -B check_series.py --order 64` | Second data set, $\alpha=2/(3-\zeta)$, $\beta=6(\zeta+2)/[5(\zeta+4)]$: the series through weight 64 (degrees $n+1$, exact south-axis values) against a rational factorization at finite $s$ (`rational_jump.py`) at ten points including both axes, agreeing to $7.2\times10^{-21}$ at $s=0.3$, $x=-0.999999$. | 16 s. |
 | `Get["verify_identities.wl"]` | Wolfram: 16 identities, including the cancellation of all inverse powers of $\omega$ in $\mathcal E$ for every $x$, the norm constants, the degree bound, both quadratures and the south-axis extraction. Transcript in `out_identities.txt`. | Seconds. |
 
 ## Non-axisymmetric tides (`non_axisymmetric/`)
@@ -81,7 +81,7 @@ Implementation B (`implementation_b/`, complex stereographic coordinates; static
 |---|---|---|
 | `python -B test_rn.py` | Monopole data reproduce Reissner–Nordström level by level (`out_test_rn.txt`). | 32 s. |
 | `python -B level3_general.py` | All level-1 and level-2 data symbolic: the 14 level-3 logarithmic coefficients vanish identically (`out_level3_general.txt`). | About 1.5 min. |
-| `python -B main_run.py CASE` | Level 4 for `example` ($\mathcal Q=t_U(n_1^2-n_2^2)/2$, $\mathcal O=t_O P_3(n_3)$, symbolic amplitudes): logarithms $\propto t_U^2t_O$ with north-pole values $-1/63$, $95/693$ and $-80/33$ for $F_{\mu\nu}F^{\mu\nu}$ (`out_main_example.txt`). Controls: `axisZ` and `axisX` (common axis) give zero; `crossed` ($P_2(n_1)$, $P_3(n_3)$) does not; `examplenum` and `exampleX` export numerical solutions. | 1–2 min per case. |
+| `python -B main_run.py CASE` | Level 4 for `example` ($\mathcal Q=t_U(n_1^2-n_2^2)/2$, $\mathcal O=t_O P_3(n_3)$, symbolic amplitudes): logarithms $\propto t_U^2t_O$ with north-pole values $-1/63$, $95/693$ and $-80/33$ for $F_{\mu\nu}F^{\mu\nu}$ (`out_main_example.txt`). Controls: `axisZ` and `axisX` (common axis) give zero; `crossed` ($`P_2(n_1)`$, $`P_3(n_3)`$) does not; `examplenum` and `exampleX` export numerical solutions. | 1–2 min per case. |
 | `python -B verify_residual.py examplenum` | Does not import the solver: substitutes the exported solution into the full equations at three rational points for $r=2^{-5}\dots2^{-8}$; with the logarithms every residual falls as $r^{5+W}$, without them it does not; the $F_{\mu\nu}F^{\mu\nu}$ coefficient extrapolates to $-80/33$ (`out_verify_residual_examplenum.txt`). | 10 s. |
 | `python -B check_formula.py` | The level-four formula for $\lambda_3$ and $\lambda_5$ against this solver for random data of all $m$, including random level-3 data: all 18 components agree exactly (`out_check_formula.txt`). | About 3 min. |
 
