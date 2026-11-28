@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the Letter (preferred-citation) and this repository."
 type: software
-title: "Nonlinear tidal obstructions to smooth extremal Reissner-Nordström horizons: code and data"
+title: "Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides: Code and Data"
 abstract: >-
-  Reproducibility package for the Letter "Nonlinear tidal obstructions to
-  smooth extremal Reissner-Nordström horizons": scripts, stored outputs and
+  Reproducibility package for the Letter "Extremal Reissner-Nordström
+  Horizons Are Not Smooth under Generic Tides": scripts, stored outputs and
   run logs for its computed results, with independent reimplementations of
   the key results.
 version: 1.0.0
@@ -29,7 +29,7 @@ keywords:
   - Einstein-Maxwell theory
 preferred-citation:
   type: article
-  title: "Nonlinear tidal obstructions to smooth extremal Reissner-Nordström horizons"
+  title: "Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides"
   authors:
     - family-names: Zhang
       given-names: Alan

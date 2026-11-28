@@ -1,8 +1,8 @@
-# Nonlinear tidal obstructions to smooth extremal Reissner–Nordström horizons: code and data
+# Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides: Code and Data
 
 Reproducibility package for the Letter
 
-> **Nonlinear tidal obstructions to smooth extremal Reissner–Nordström horizons**
+> **Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides**
 > Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics) and Ye Zhou (Institute of Systems and Physical Biology, Shenzhen Bay Laboratory)
 > arXiv: *number to be assigned* · archived release: *Zenodo DOI to be assigned*
 
