@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the Letter (preferred-citation) and this repository."
 type: software
-title: "Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides: Code and Data"
+title: "Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons: Code and Data"
 abstract: >-
-  Reproducibility package for the Letter "Extremal Reissner-Nordström
-  Horizons Are Not Smooth under Generic Tides": scripts, stored outputs and
-  run logs for its computed results, with independent reimplementations of
-  the key results.
+  Reproducibility package for the Letter "Nonlinear Tides Break the
+  Smoothness of Extremal Reissner-Nordström Horizons": scripts, stored
+  outputs and run logs for its computed results, with independent
+  reimplementations of the key results.
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/Ailun-Zhang/extremal-rn-tides"
@@ -25,7 +25,7 @@ keywords:
   - Einstein-Maxwell theory
 preferred-citation:
   type: article
-  title: "Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides"
+  title: "Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons"
   authors:
     - family-names: Zhang
       given-names: Alan

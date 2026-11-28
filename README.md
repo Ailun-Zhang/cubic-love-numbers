@@ -1,8 +1,8 @@
-# Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides: Code and Data
+# Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons: Code and Data
 
 Reproducibility package for the Letter
 
-> **Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides**
+> **Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons**
 > Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics)
 > arXiv: *number to be assigned* · archived release: *Zenodo DOI to be assigned*
 
