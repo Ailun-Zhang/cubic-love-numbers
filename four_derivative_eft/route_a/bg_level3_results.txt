@@ -1,0 +1,13 @@
+n=1 physical and gauge null spaces (A,B,C,P); ell=0,2 = {{{1, 1, 0, 1}, {0, 2, 1, 0}}, {{0, 0, 2, 1}}}
+Left tests on radial Euler equations for ell 2,4 = {{-10, 10, 3, 4}, {1, -1, -1, 1}}
+Projected EFT n=3 residuals for (spherical datum, quadrupole)=(s,1) = {-576 - 384*ss - 960*ss^2, -1152/55}
+Check at two independent amplitudes = {{-4608, -9216/55}, {0, 0}}
+Right vectors at n=3 and indicial derivative pairings = {{{1, -1, -1, 1}, {-6, 6, 20, 15}}, {-140, -378}}
+F^2 coefficients of a rho^3 log(rho), ell=2,4 for Q=1 = {2304/35 + (1536*ss)/35 + (768*ss^2)/7, 1024/77}
+Legendre calibration of projector maps (Pi2(T^2),Pi2(T^3),Pi4(T^3)) = {2/7, 3/7, 108/385}
+Sym^2 and Sym^3 copies of (V2,V4) = {{1, 1}, {1, 1}}
+SO(3) F^2 coefficients of s^2 T, s Pi2(T^2), Pi2(T^3), Pi4(T^3) = {-96/7, 12/5, -3/10, -5/54}
+Independent full E_tt,E_xx,E_xz,E_zz,E_phiphi,Maxwell; (s,Q)={-1, 1} = {{0}, {0}, {0}, {0}, {0}, {0}}
+Independent full E_tt,E_xx,E_xz,E_zz,E_phiphi,Maxwell; (s,Q)={0, 1} = {{0}, {0}, {0}, {0}, {0}, {0}}
+Independent full E_tt,E_xx,E_xz,E_zz,E_phiphi,Maxwell; (s,Q)={1, 1} = {{0}, {0}, {0}, {0}, {0}, {0}}
+Independent full E_tt,E_xx,E_xz,E_zz,E_phiphi,Maxwell; (s,Q)={2, 1} = {{0}, {0}, {0}, {0}, {0}, {0}}

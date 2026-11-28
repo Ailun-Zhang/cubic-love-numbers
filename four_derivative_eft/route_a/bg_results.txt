@@ -1,0 +1,14 @@
+Warped scalar and Riemann FF versus coordinate curvature = {0, 0}
+Exact electric displacement identity = {0}
+f(r), N(r), E(r) and A_t(infinity)=0 = {1 + eta*(-1/5*((2*a + 16*d)*q^4)/r^6 + (7*d*m*q^2)/r^5 - (4*d*q^2)/r^4) + q^2/r^2 - (2*m)/r, 1 + (3*d*eta*q^2)/(2*r^4), (q*(1 + eta*(-(((4*a + 6*d)*q^2)/r^4) + (4*d*m)/r^3)))/r^2, eta*(((8*a + 9*d)*q^3)/(10*r^5) - (d*m*q)/r^4) - q/r}
+Areal-gauge fixed-flux Routhian EOM order 0 and 1 = {0, 0, 0, 0}
+Independent full spherical n, f, s, A_t EOM order 0 and 1 = {0, 0, 0, 0, 0, 0, 0, 0}
+Conserved charge and physical electric field order 0 and 1 = {0, 0, 0, 0}
+Double root mass and radius = {-1/10*((2*a + d)*eta)/q + q, -((a*eta)/q) + q}
+Throat by limit: AdS2 L^2, sphere r_h^2, F_(rho tau) = {2*(a + d)*eta + q^2, -2*a*eta + q^2, q}
+Double root and first law dM_ext/dq minus voltage order 0 and 1 = {0, 0, 0, 0, 0, 0}
+Independent product-geometry solution = {2*(a + d)*eta + q^2, -2*a*eta + q^2, q}
+Direct and exterior throat differences = {0, 0, 0}
+Throat variational and flux equations order 0 and 1 = {0, 0, 0, 0, 0, 0}
+CLR radial correction (42) and extremal charge/mass (68) = {0, 0}
+PASS: all listed residuals vanish through first order.

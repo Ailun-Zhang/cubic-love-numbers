@@ -1,0 +1,8 @@
+A^1 B^0, radial weight 1: both potential and both tensor equations have zero residual
+A^0 B^1, radial weight 2: both potential and both tensor equations have zero residual
+A^2 B^0, radial weight 2: both potential and both tensor equations have zero residual
+A^1 B^1, radial weight 3: both potential and both tensor equations have zero residual
+A^2 B^1, radial weight 4: both potential and both tensor equations have zero residual
+Polar potential/s log: lambda3 = xyz/63, lambda5 = -19 xyz(1-3z^2)/99
+Independent Maxwell contraction: [s^4 log s] F^2 = -20(lambda3+lambda5)
+At n=(1,1,1)/sqrt(3): -20/(189 sqrt(3)). PASS

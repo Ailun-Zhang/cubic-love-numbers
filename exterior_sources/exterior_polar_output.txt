@@ -1,0 +1,17 @@
+Both electrostatic scalar equations after projective transformation  PASS
+All target stress coefficients, including cross normalization  PASS
+Harmonic-map stress is divergence-free when both scalar residuals vanish  PASS
+All scalar and orbit Ricci equations for an arbitrary spherical harmonic  PASS
+Dipolar Ric_ss would require a logarithm of the sphere radius factor  PASS
+Polar affine potential equals the independently calculated Weyl/GNC profile  PASS
+Raw amplitude determinant for full RN c=1  PASS
+Comoving advanced cut: the three lowest modes have smooth time integral  PASS
+Second-order dipole balance in the full RN buffer, direct flux projection  PASS
+Nonlinear radial curvature defect equals the invertible angular Einstein defect  PASS
+Nonlinear shape operator yields both radial shear and radial expansion  PASS
+Both radial Bianchi transport equations from direct covariant divergence  PASS
+Shifted Poisson indicial polynomials  PASS
+Weighted Poisson radial Green primitives for an arbitrary source  PASS
+Simple-root logarithmic inverses on both towers  PASS
+Conformal metric at first weight and angle-independent 1/s eikonal residue  PASS
+Eikonal of the advanced coordinate (rationalized positive root)  PASS

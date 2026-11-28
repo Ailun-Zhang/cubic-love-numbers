@@ -1,0 +1,64 @@
+{
+  "input": "jet_t0_m0_cubic_do.json",
+  "quotient_by_square": "q",
+  "field_equation_components": {
+    "E_vv": "zero at all weights 0..5",
+    "E_vr": "zero at all weights 0..5",
+    "E_vz": "zero at all weights 0..5",
+    "E_vw": "zero at all weights 0..5",
+    "E_rr": "zero at all weights 0..5",
+    "E_rz": "zero at all weights 0..5",
+    "E_rw": "zero at all weights 0..5",
+    "E_zz": "zero at all weights 0..5",
+    "E_zw": "zero at all weights 0..5",
+    "E_ww": "zero at all weights 0..5",
+    "M_v": "zero at all weights 0..5",
+    "M_r": "zero at all weights 0..5",
+    "M_z": "zero at all weights 0..5",
+    "M_w": "zero at all weights 0..5",
+    "S_vrz": "zero at all weights 0..5",
+    "P_vrz": "zero at all weights 0..5",
+    "S_vrw": "zero at all weights 0..5",
+    "P_vrw": "zero at all weights 0..5",
+    "S_vzw": "zero at all weights 0..5",
+    "P_vzw": "zero at all weights 0..5",
+    "S_rzw": "zero at all weights 0..5",
+    "P_rzw": "zero at all weights 0..5"
+  },
+  "regular_free_a": {
+    "1": {
+      "2,-2": "q/12",
+      "2,0": "-q",
+      "2,2": "q/12"
+    },
+    "2": {
+      "1,0": "d",
+      "3,0": "o",
+      "3,2": "o/15"
+    },
+    "3": {},
+    "4": {},
+    "5": {}
+  },
+  "F2_log_minus_minus24lambda": 0,
+  "remove_logs_nonzero_level5_components": [
+    "E_vv",
+    "E_vr",
+    "E_vz",
+    "E_vw",
+    "E_rz",
+    "E_rw",
+    "E_zz",
+    "E_zw",
+    "E_ww",
+    "M_v",
+    "M_r",
+    "M_z",
+    "M_w",
+    "S_vrz",
+    "P_vrz",
+    "S_vrw",
+    "P_vrw"
+  ],
+  "elapsed_sec": 3.43
+}

@@ -1,0 +1,16 @@
+sphere north pole (lambda3, lambda5) = (np.float64(-0.015873015873016334), np.float64(0.13708513708513992))
+comparison ray (2,1,1)/sqrt(6): (lambda3,lambda5)=(np.float64(0.002160043864888154), np.float64(-0.01305844700136934)), sum=-0.01089840314, Q=0.25
+radial quotient vs 65-digit quadrature, worst relative error 2.373891936e-66
+electron reduced Compton wavelength 3.861592674e-13 m; Planck length 1.616255024e-35 m
+EH critical radius 788144230.2 m; sqrt(a_EH)=4003982.532 m
+R_h=1.0e+11 m, chi=0.007881442302, a/R_h^2=1.603187611e-9
+QED at R_h=1e11 m: sqrt(scale)=0.0002245780676, eps=0.01, y=0.0005043530846, x_inner=5.103209968e-5, linear octupole / classical log=0.002516571256
+inner affine distance 5103209.968 m
+complete pure-a level-three / linear level-three amplitude at this ray = 1.001353053
+  x=0.001: classical / linear-quadrupole singular derivative=13.69626853
+  x=0.01: classical / linear-quadrupole singular derivative=91.30845685
+  x=0.1: classical / linear-quadrupole singular derivative=456.5422843
+geometrical UV with Lambda R_h=1e4 and a_bar=d_bar=1: sqrt(scale)=0.0008956642848, eps=0.01, y=0.00802214511, x_inner=0.001191555997, linear octupole / classical log=0.0396
+  x=0.001: classical / linear-quadrupole singular derivative=0.8610858049
+  x=0.01: classical / linear-quadrupole singular derivative=5.740572033
+  x=0.1: classical / linear-quadrupole singular derivative=28.70286016

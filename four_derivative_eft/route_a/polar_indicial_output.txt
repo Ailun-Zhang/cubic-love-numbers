@@ -1,0 +1,11 @@
+"basis q=1, a=(F^2)^2, d=Riemann FF; k=l(l+1)"
+"GR determinant" -> 64*(-c + c^2 - k)*(2 + 3*c + c^2 - k)*(-2 + k)*k
+"O(Wilson) determinant (includes corrected radii)" -> 128*(5*a + 4*d)*(-c + c^2 - k)*(2 + 3*c + c^2 - k)*(-2 + k)*k
+"GR determinant/physical Casimir polynomial" -> 64*(-2 + k)*k
+"O(Wilson) determinant/GR determinant" -> 2*(5*a + 4*d)
+"GR physical polynomial factorization check" -> 0
+"lower tower shift, ell>=2" -> 0
+"upper tower shift, ell>=2" -> 0
+"dipole gauge w=0; GR and O(Wilson) determinants" -> {64*(-2 + c)*(3 + c), 256*(-2 + c)*(3 + c)*(3*a + 2*d)}
+"physical dipole c=2 shift" -> 0
+"five shifts (Q,D,O,3+,5-)" -> {0, 0, 0, 0, 0}

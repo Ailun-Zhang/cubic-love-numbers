@@ -1,0 +1,2 @@
+Official WolframLanguage MCP; Get["balance_check.wl"]
+Out[2]= <|"fixedVectorDimension" -> 0, "invariance" -> True, "quadraticDipole" -> 0, "lambda3Minus_xyzOver63" -> 0, "lambda5MinusExpected" -> 0, "scalarAt111OverSqrt3" -> -20/(189*Sqrt[3]), "shellEinsteinResidual" -> {{0, 0, 0, 0}, {0, 0, 0, 0}, {0, 0, 0, 0}, {0, 0, 0, 0}}, "shellMaxwellResidual" -> 0|>

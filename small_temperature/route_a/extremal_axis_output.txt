@@ -1,0 +1,7 @@
+F3 L 3 QQD intermediate degrees (2, 4) overlap log [-20/21, 5/7] PASS
+F3 L 3 QQO intermediate degrees (0, 2, 4) overlap log [0, 15/28, -55/126] PASS
+F3 L 5 QQD intermediate degrees (4,) overlap log [0] PASS
+F3 L 5 QQO intermediate degrees (2, 4) overlap log [-57/22, 1235/396] PASS
+117 allowed common-axis seed vertices, l=1..9: identically zero at finite k.
+35 polarized seed triples: zero perturbation of all three conserved target fluxes.
+L=3 difference identity for every row: PASS

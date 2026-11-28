@@ -1,0 +1,209 @@
+{
+  "coupling_convention": "c Pi_L(last Pi_j(pair[0] pair[1]))",
+  "cubic": {
+    "4": {
+      "QQS": {
+        "rank": 2,
+        "m0_terms": 10,
+        "coefficients": [
+          {
+            "pair": "QQ",
+            "last": "S",
+            "j": 2,
+            "c": "-175/99"
+          },
+          {
+            "pair": "QQ",
+            "last": "S",
+            "j": 4,
+            "c": "35/18"
+          }
+        ]
+      },
+      "QQT": {
+        "rank": 3,
+        "m0_terms": 14,
+        "coefficients": [
+          {
+            "pair": "QQ",
+            "last": "T",
+            "j": 2,
+            "c": "189/275"
+          },
+          {
+            "pair": "QQ",
+            "last": "T",
+            "j": 4,
+            "c": "-182/297"
+          }
+        ]
+      },
+      "QDD": {
+        "coefficients": [],
+        "m0_terms": 0
+      },
+      "QDO": {
+        "rank": 3,
+        "m0_terms": 14,
+        "coefficients": [
+          {
+            "pair": "DO",
+            "last": "Q",
+            "j": 2,
+            "c": "15/22"
+          },
+          {
+            "pair": "DO",
+            "last": "Q",
+            "j": 4,
+            "c": "-83/36"
+          },
+          {
+            "pair": "DQ",
+            "last": "O",
+            "j": 1,
+            "c": "665/792"
+          }
+        ]
+      },
+      "QOO": {
+        "rank": 3,
+        "m0_terms": 15,
+        "coefficients": [
+          {
+            "pair": "OO",
+            "last": "Q",
+            "j": 2,
+            "c": "25/132"
+          },
+          {
+            "pair": "OO",
+            "last": "Q",
+            "j": 4,
+            "c": "-61/66"
+          },
+          {
+            "pair": "OO",
+            "last": "Q",
+            "j": 6,
+            "c": "91/330"
+          }
+        ]
+      }
+    },
+    "6": {
+      "QQS": {
+        "coefficients": [],
+        "m0_terms": 0
+      },
+      "QQT": {
+        "rank": 2,
+        "m0_terms": 14,
+        "coefficients": [
+          {
+            "pair": "QQ",
+            "last": "T",
+            "j": 2,
+            "c": "-15484/3575"
+          },
+          {
+            "pair": "QQ",
+            "last": "T",
+            "j": 4,
+            "c": "3871/715"
+          }
+        ]
+      },
+      "QDD": {
+        "coefficients": [],
+        "m0_terms": 0
+      },
+      "QDO": {
+        "coefficients": [],
+        "m0_terms": 0
+      },
+      "QOO": {
+        "rank": 2,
+        "m0_terms": 13,
+        "coefficients": [
+          {
+            "pair": "OO",
+            "last": "Q",
+            "j": 4,
+            "c": "21805/6864"
+          },
+          {
+            "pair": "OO",
+            "last": "Q",
+            "j": 6,
+            "c": "-28035/9152"
+          }
+        ]
+      }
+    }
+  },
+  "U_times_Q_to_the_fourth": {
+    "4": [
+      {
+        "inside_Pi_L": "Q^4",
+        "c": "12376/10125"
+      },
+      {
+        "inside_Pi_L": "Pi2(Q^2)^2",
+        "c": "-396508/37125"
+      }
+    ],
+    "6": []
+  },
+  "full_level5_a_log_support_in_all_free_amplitudes": {
+    "L1_log1": [
+      "QQQD",
+      "QQQO"
+    ],
+    "L3_log1": [
+      "QQQD",
+      "QQQO",
+      "UQQD",
+      "UQQO"
+    ],
+    "L4_log1": [
+      "QDO",
+      "QOO",
+      "QQQQQ",
+      "QQS",
+      "QQT",
+      "UQQQQ"
+    ],
+    "L5_log1": [
+      "QQQD",
+      "QQQO",
+      "UQQO"
+    ],
+    "L6_log1": [
+      "QOO",
+      "QQQQQ",
+      "QQT"
+    ],
+    "L7_log1": [
+      "QQQO"
+    ]
+  },
+  "nonresonant_coefficients_multiplying_U_times_level4_lambda_L": {
+    "a": {
+      "3": "2",
+      "5": "1/2"
+    },
+    "F_squared": {
+      "3": "-88",
+      "5": "-52"
+    }
+  },
+  "checks": [
+    "independent Newton/ladders and Lagrange/chart projectors",
+    "all exact magnetic-component polynomials",
+    "jointly zonal data after arbitrary inclination",
+    "24 coordinate field and closure equations through n=5, all amplitudes",
+    "F squared cubic and pure U,Q log equals -24 times potential log",
+    "regenerated generic n=5 resonant logs equal bundled archive"
+  ]
+}

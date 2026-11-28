@@ -1,0 +1,21 @@
+B independent stereographic recursion: t=0, monopole=0, q=formal (q^2=0)
+level 1: D=2, unknowns=37, equations=104, rank=33, kernel dim=4 (l values [0, 2]; multiplicities [1, 3]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.1s, solve 0.0s]
+   level 1: no logarithm (all 4 lambda vanish)
+level 2: D=4, unknowns=109, equations=272, rank=105, kernel dim=4 (l values [1, 3]; multiplicities [1, 3]), solvable without logs: True, max l of solution=3 [source 0.0s, operator 0.1s, solve 0.1s]
+   level 2: no logarithm (all 4 lambda vanish)
+level 3: D=6, unknowns=217, equations=536, rank=209, kernel dim=8 (l values [2, 4]; multiplicities [3, 5]), solvable without logs: True, max l of solution=5 [source 0.1s, operator 0.3s, solve 1.2s]
+   level 3: no logarithm (all 8 lambda vanish)
+level 4: D=8, unknowns=361, equations=888, rank=353, kernel dim=8 (l values [3, 5]; multiplicities [3, 5]), solvable without logs: True, max l of solution=6 [source 0.4s, operator 0.4s, solve 9.3s]
+   level 4: no logarithm (all 8 lambda vanish)
+level 5: D=10, unknowns=541, equations=1328, rank=529, kernel dim=12 (l values [4, 6]; multiplicities [5, 7]), solvable without logs: False, max l of solution=8 [source 1.4s, operator 0.8s, solve 69.1s]
+   level 5: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^5 log r e_lm in a):
+      (4, -2): 59*d*o*q/5544 + 19*o**2*q/10164
+      (4, 0): 25*d*o*q/231 - 10*o**2*q/2541
+      (4, 2): 167*d*o*q/27720 + 241*o**2*q/152460
+      (4, 4): 43*d*o*q/83160 - 23*o**2*q/50820
+      (6, -2): 445*o**2*q/75504
+      (6, 0): 3115*o**2*q/18876
+      (6, 2): 11837*o**2*q/679536
+      (6, 4): -89*o**2*q/2265120
+      (6, 6): 89*o**2*q/10193040
+F2 = -24*lambda checked on all computed kernel harmonics. Time 83.64s.

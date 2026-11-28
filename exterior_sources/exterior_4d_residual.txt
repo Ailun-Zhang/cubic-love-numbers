@@ -1,0 +1,165 @@
+
+Independent substitution of the truncated solution into the full Einstein-Maxwell equations.
+
+Nothing from gnc_nonaxis.py is imported.  The exported coefficient functions are converted to
+REAL stereographic coordinates (xi, eta), z = xi + i eta, and the metric and potential
+    ds^2 = r^2 F dv^2 + 2 dv dr + 2 r H_A dv dx^A + gamma_AB dx^A dx^B,   A = r a dv + B_A dx^A
+(levels 0..4 plus the r^4 log r terms) are differentiated analytically.  At rational points
+(xi0, eta0) and rational r0 all first and second derivatives are exact rationals, and
+    E_ab = R_ab - 2 (F_ac F_b^c - g_ab F^2/4),      M^b = nabla_a F^{ab}   (via Christoffel symbols),
+    S = k ^ dk (twist of k = d/dv),  P = k ^ F (magnetic part)
+are evaluated exactly (pointwise Ricci tensor from the jets, no series manipulations).
+log r is a formal variable L with dL/dr = 1/r: the equations hold as identities in (r, L), so
+L is given a rational value.  A component of scaling weight W must be O(r^(5+W)) for the
+level-4 solution; the observed order is log2 |res(r0)| / |res(r0/2)|.
+
+
+=== point (xi, eta) = (1/3, -2/5):  (X, Y, Z) = (75/143, -90/143, 82/143);  formal L = 5/7
+WITH the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 6.930, 6.964, 6.982  (5+W = 7);  |res(1/256)| = 1.537e-15
+   E_vr   W=+0: orders 4.980, 4.990, 4.995  (5+W = 5);  |res(1/256)| = 8.468e-11
+   E_vx   W=+1: orders 6.147, 6.084, 6.046  (5+W = 6);  |res(1/256)| = 6.415e-14
+   E_vy   W=+1: orders 5.960, 5.979, 5.989  (5+W = 6);  |res(1/256)| = 1.941e-13
+   E_rr   W=-2: orders 2.933, 2.969, 2.985  (5+W = 3);  |res(1/256)| = 3.143e-06
+   E_rx   W=-1: orders 4.051, 4.025, 4.013  (5+W = 4);  |res(1/256)| = 3.202e-09
+   E_ry   W=-1: orders 4.112, 4.061, 4.032  (5+W = 4);  |res(1/256)| = 9.674e-09
+   E_xx   W=+0: orders 4.765, 4.894, 4.949  (5+W = 5);  |res(1/256)| = 1.086e-10
+   E_xy   W=+0: orders 5.054, 5.027, 5.014  (5+W = 5);  |res(1/256)| = 7.750e-11
+   E_yy   W=+0: orders 4.908, 4.954, 4.977  (5+W = 5);  |res(1/256)| = 2.108e-10
+   M_v    W=-1: orders 3.936, 3.969, 3.984  (5+W = 4);  |res(1/256)| = 1.703e-08
+   M_r    W=+1: orders 5.934, 5.967, 5.983  (5+W = 6);  |res(1/256)| = 1.999e-13
+   M_x    W=+0: orders 4.894, 4.947, 4.974  (5+W = 5);  |res(1/256)| = 4.122e-11
+   M_y    W=+0: orders 4.523, 4.805, 4.910  (5+W = 5);  |res(1/256)| = 1.696e-12
+   S_vrx  W=+0: orders 6.974, 6.987, 6.994  (5+W = 5);  |res(1/256)| = 2.553e-16
+   P_vrx  W=+0: orders 5.943, 5.972, 5.986  (5+W = 5);  |res(1/256)| = 8.239e-14
+   S_vry  W=+0: orders 6.953, 6.977, 6.989  (5+W = 5);  |res(1/256)| = 2.055e-16
+   P_vry  W=+0: orders 6.160, 6.087, 6.045  (5+W = 5);  |res(1/256)| = 8.943e-15
+   S_vxy  W=+1: orders 8.438, 8.280, 8.163  (5+W = 6);  |res(1/256)| = 3.454e-20
+   P_vxy  W=+1: orders 6.665, 6.857, 6.933  (5+W = 6);  |res(1/256)| = 6.238e-17
+   S_rxy  W=-1: orders 6.449, 6.290, 6.170  (5+W = 4);  |res(1/256)| = 2.279e-15
+   P_rxy  W=-1: orders 4.731, 4.883, 4.945  (5+W = 4);  |res(1/256)| = 4.121e-12
+WITHOUT the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 6.758, 6.673, 6.532  (5+W = 7);  |res(1/256)| = 3.326e-15
+   E_vr   W=+0: orders 4.908, 4.858, 4.763  (5+W = 5);  |res(1/256)| = 1.227e-10
+   E_vx   W=+1: orders 2.870, 4.362, 4.775  (5+W = 6);  |res(1/256)| = 6.245e-13
+   E_vy   W=+1: orders 5.697, 5.564, 5.405  (5+W = 6);  |res(1/256)| = 5.560e-13
+   E_rr   W=-2: orders 2.935, 2.970, 2.986  (5+W = 3);  |res(1/256)| = 3.130e-06
+   E_rx   W=-1: orders 3.534, 3.354, 3.213  (5+W = 4);  |res(1/256)| = 2.700e-08
+   E_ry   W=-1: orders 4.400, 4.895, 4.865  (5+W = 4);  |res(1/256)| = 2.127e-09
+   E_xx   W=+0: orders 6.148, 3.586, 3.005  (5+W = 5);  |res(1/256)| = 1.876e-10
+   E_xy   W=+0: orders 5.675, 8.428, 0.416  (5+W = 5);  |res(1/256)| = 9.656e-11
+   E_yy   W=+0: orders 4.713, 4.629, 4.488  (5+W = 5);  |res(1/256)| = 5.181e-10
+   M_v    W=-1: orders 4.213, 4.769, 5.030  (5+W = 4);  |res(1/256)| = 3.126e-09
+   M_r    W=+1: orders 5.676, 5.558, 5.404  (5+W = 6);  |res(1/256)| = 5.522e-13
+   M_x    W=+0: orders 4.710, 4.639, 4.505  (5+W = 5);  |res(1/256)| = 8.723e-11
+   M_y    W=+0: orders 2.872, 3.566, 3.804  (5+W = 5);  |res(1/256)| = 2.478e-11
+   S_vrx  W=+0: orders 7.880, 7.404, 4.490  (5+W = 5);  |res(1/256)| = 4.094e-16
+   P_vrx  W=+0: orders 5.767, 5.674, 5.528  (5+W = 5);  |res(1/256)| = 1.737e-13
+   S_vry  W=+0: orders 6.720, 6.601, 6.444  (5+W = 5);  |res(1/256)| = 5.433e-16
+   P_vry  W=+0: orders 5.556, 5.313, 5.166  (5+W = 5);  |res(1/256)| = 6.136e-14
+   S_vxy  W=+1: orders 8.449, 8.289, 8.169  (5+W = 6);  |res(1/256)| = 3.473e-20
+   P_vxy  W=+1: orders 6.659, 6.855, 6.932  (5+W = 6);  |res(1/256)| = 5.988e-17
+   S_rxy  W=-1: orders 6.467, 6.305, 6.181  (5+W = 4);  |res(1/256)| = 2.300e-15
+   P_rxy  W=-1: orders 4.729, 4.883, 4.945  (5+W = 4);  |res(1/256)| = 3.957e-12
+   F_mn F^mn: [F2(L+1) - F2(L)]/r^4 at r = 2^-8..2^-12: -1.6122086589, -1.6184531378, -1.6215754767, -1.6231366909, -1.6239173117
+      Richardson limit = -1.624697942671;  predicted coefficient of r^4 log r = -22442167411670/13813132165833 = -1.624697942671
+
+=== point (xi, eta) = (-3/4, 1/7):  (X, Y, Z) = (-1176/1241, 224/1241, 327/1241);  formal L = 5/7
+WITH the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 6.929, 6.964, 6.982  (5+W = 7);  |res(1/256)| = 6.388e-15
+   E_vr   W=+0: orders 4.969, 4.984, 4.992  (5+W = 5);  |res(1/256)| = 4.612e-10
+   E_vx   W=+1: orders 5.905, 5.950, 5.974  (5+W = 6);  |res(1/256)| = 1.108e-13
+   E_vy   W=+1: orders 5.968, 5.985, 5.993  (5+W = 6);  |res(1/256)| = 1.307e-13
+   E_rr   W=-2: orders 2.997, 2.999, 3.000  (5+W = 3);  |res(1/256)| = 1.293e-05
+   E_rx   W=-1: orders 3.997, 3.997, 3.998  (5+W = 4);  |res(1/256)| = 1.102e-08
+   E_ry   W=-1: orders 3.951, 3.975, 3.987  (5+W = 4);  |res(1/256)| = 1.153e-07
+   E_xx   W=+0: orders 4.955, 4.977, 4.989  (5+W = 5);  |res(1/256)| = 9.571e-10
+   E_xy   W=+0: orders 4.993, 4.996, 4.998  (5+W = 5);  |res(1/256)| = 2.670e-10
+   E_yy   W=+0: orders 4.960, 4.980, 4.990  (5+W = 5);  |res(1/256)| = 3.891e-10
+   M_v    W=-1: orders 4.008, 4.006, 4.003  (5+W = 4);  |res(1/256)| = 1.267e-08
+   M_r    W=+1: orders 5.946, 5.978, 5.991  (5+W = 6);  |res(1/256)| = 5.003e-14
+   M_x    W=+0: orders 4.897, 4.948, 4.974  (5+W = 5);  |res(1/256)| = 3.993e-11
+   M_y    W=+0: orders 4.861, 4.929, 4.964  (5+W = 5);  |res(1/256)| = 4.162e-11
+   S_vrx  W=+0: orders 6.620, 6.845, 6.929  (5+W = 5);  |res(1/256)| = 3.568e-17
+   P_vrx  W=+0: orders 5.999, 5.999, 5.999  (5+W = 5);  |res(1/256)| = 4.561e-14
+   S_vry  W=+0: orders 7.116, 7.057, 7.028  (5+W = 5);  |res(1/256)| = 4.102e-17
+   P_vry  W=+0: orders 5.955, 5.978, 5.989  (5+W = 5);  |res(1/256)| = 4.754e-14
+   S_vxy  W=+1: orders 7.992, 7.995, 7.998  (5+W = 6);  |res(1/256)| = 1.112e-19
+   P_vxy  W=+1: orders 7.217, 7.118, 7.062  (5+W = 6);  |res(1/256)| = 2.503e-17
+   S_rxy  W=-1: orders 6.033, 6.017, 6.009  (5+W = 4);  |res(1/256)| = 7.342e-15
+   P_rxy  W=-1: orders 5.249, 5.137, 5.072  (5+W = 4);  |res(1/256)| = 1.653e-12
+WITHOUT the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 6.944, 6.994, 7.043  (5+W = 7);  |res(1/256)| = 5.860e-15
+   E_vr   W=+0: orders 4.975, 4.995, 5.014  (5+W = 5);  |res(1/256)| = 4.458e-10
+   E_vx   W=+1: orders 6.186, 6.752, 7.019  (5+W = 6);  |res(1/256)| = 2.189e-14
+   E_vy   W=+1: orders 7.052, 5.667, 3.789  (5+W = 6);  |res(1/256)| = 2.472e-13
+   E_rr   W=-2: orders 2.998, 3.000, 3.000  (5+W = 3);  |res(1/256)| = 1.292e-05
+   E_rx   W=-1: orders 3.917, 3.853, 3.750  (5+W = 4);  |res(1/256)| = 1.679e-08
+   E_ry   W=-1: orders 3.932, 3.937, 3.914  (5+W = 4);  |res(1/256)| = 1.296e-07
+   E_xx   W=+0: orders 4.978, 5.023, 5.085  (5+W = 5);  |res(1/256)| = 8.433e-10
+   E_xy   W=+0: orders 5.095, 5.226, 5.611  (5+W = 5);  |res(1/256)| = 1.336e-10
+   E_yy   W=+0: orders 4.980, 5.020, 5.073  (5+W = 5);  |res(1/256)| = 3.537e-10
+   M_v    W=-1: orders 4.036, 4.059, 4.115  (5+W = 4);  |res(1/256)| = 1.082e-08
+   M_r    W=+1: orders 5.840, 5.785, 5.666  (5+W = 6);  |res(1/256)| = 8.080e-14
+   M_x    W=+0: orders 4.924, 5.004, 5.093  (5+W = 5);  |res(1/256)| = 3.438e-11
+   M_y    W=+0: orders 5.043, 5.380, 6.870  (5+W = 5);  |res(1/256)| = 6.664e-12
+   S_vrx  W=+0: orders 7.143, 4.197, 5.495  (5+W = 5);  |res(1/256)| = 1.193e-16
+   P_vrx  W=+0: orders 6.030, 6.062, 6.134  (5+W = 5);  |res(1/256)| = 3.841e-14
+   S_vry  W=+0: orders 4.108, 5.345, 5.769  (5+W = 5);  |res(1/256)| = 3.364e-16
+   P_vry  W=+0: orders 6.164, 6.516, 9.374  (5+W = 5);  |res(1/256)| = 2.460e-15
+   S_vxy  W=+1: orders 7.995, 7.997, 7.998  (5+W = 6);  |res(1/256)| = 1.112e-19
+   P_vxy  W=+1: orders 7.224, 7.122, 7.064  (5+W = 6);  |res(1/256)| = 2.446e-17
+   S_rxy  W=-1: orders 6.038, 6.019, 6.010  (5+W = 4);  |res(1/256)| = 7.348e-15
+   P_rxy  W=-1: orders 5.255, 5.141, 5.075  (5+W = 4);  |res(1/256)| = 1.616e-12
+   F_mn F^mn: [F2(L+1) - F2(L)]/r^4 at r = 2^-8..2^-12: 0.1442972993, 0.1442933215, 0.1442907496, 0.1442893131, 0.1442885567
+      Richardson limit = 0.144287774612;  predicted coefficient of r^4 log r = 4671766497280880/32378117341044211 = 0.144287774612
+
+=== point (xi, eta) = (0, 0):  (X, Y, Z) = (0, 0, 1);  formal L = 5/7
+WITH the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 7.340, 7.214, 7.123  (5+W = 7);  |res(1/256)| = 1.820e-16
+   E_vr   W=+0: orders 5.457, 5.295, 5.173  (5+W = 5);  |res(1/256)| = 9.500e-12
+   E_vx   W=+1: identically 0
+   E_vy   W=+1: identically 0
+   E_rr   W=-2: orders 3.057, 3.029, 3.015  (5+W = 3);  |res(1/256)| = 1.093e-05
+   E_rx   W=-1: identically 0
+   E_ry   W=-1: identically 0
+   E_xx   W=+0: orders 5.019, 5.009, 5.004  (5+W = 5);  |res(1/256)| = 1.071e-09
+   E_xy   W=+0: identically 0
+   E_yy   W=+0: orders 4.981, 4.990, 4.995  (5+W = 5);  |res(1/256)| = 1.812e-09
+   M_v    W=-1: orders 4.004, 4.001, 4.000  (5+W = 4);  |res(1/256)| = 4.373e-08
+   M_r    W=+1: orders 5.913, 5.956, 5.978  (5+W = 6);  |res(1/256)| = 1.935e-13
+   M_x    W=+0: identically 0
+   M_y    W=+0: identically 0
+   S_vrx  W=+0: identically 0
+   P_vrx  W=+0: identically 0
+   S_vry  W=+0: identically 0
+   P_vry  W=+0: identically 0
+   S_vxy  W=+1: identically 0
+   P_vxy  W=+1: identically 0
+   S_rxy  W=-1: identically 0
+   P_rxy  W=-1: identically 0
+WITHOUT the r^4 log r terms: observed order log2|res(r)/res(r/2)| at r = 1/32, 1/64, 1/128  (solved through level 4 <=> order 5 + W)
+   E_vv   W=+2: orders 6.350, 6.154, 6.068  (5+W = 7);  |res(1/256)| = 4.336e-15
+   E_vr   W=+0: orders 4.725, 4.397, 4.202  (5+W = 5);  |res(1/256)| = 1.128e-10
+   E_vx   W=+1: identically 0
+   E_vy   W=+1: identically 0
+   E_rr   W=-2: orders 3.057, 3.029, 3.015  (5+W = 3);  |res(1/256)| = 1.093e-05
+   E_rx   W=-1: identically 0
+   E_ry   W=-1: identically 0
+   E_xx   W=+0: orders 4.886, 4.776, 4.628  (5+W = 5);  |res(1/256)| = 2.020e-09
+   E_xy   W=+0: identically 0
+   E_yy   W=+0: orders 5.083, 5.221, 5.612  (5+W = 5);  |res(1/256)| = 8.624e-10
+   M_v    W=-1: orders 3.899, 3.814, 3.686  (5+W = 4);  |res(1/256)| = 7.397e-08
+   M_r    W=+1: orders 6.818, 6.367, 3.477  (5+W = 6);  |res(1/256)| = 3.296e-13
+   M_x    W=+0: identically 0
+   M_y    W=+0: identically 0
+   S_vrx  W=+0: identically 0
+   P_vrx  W=+0: identically 0
+   S_vry  W=+0: identically 0
+   P_vry  W=+0: identically 0
+   S_vxy  W=+1: identically 0
+   P_vxy  W=+1: identically 0
+   S_rxy  W=-1: identically 0
+   P_rxy  W=-1: identically 0
+   F_mn F^mn: [F2(L+1) - F2(L)]/r^4 at r = 2^-8..2^-12: -2.4055735144, -2.4148404464, -2.4195245178, -2.4218792370, -2.4230597716
+      Richardson limit = -2.424242424242;  predicted coefficient of r^4 log r = -80/33 = -2.424242424242

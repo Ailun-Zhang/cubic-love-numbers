@@ -1,0 +1,54 @@
+{
+  "4": {
+    "weight_multiplicities": [
+      8,
+      6
+    ],
+    "number_of_covariants": 2,
+    "tensor_basis": [
+      "I2 Pi4(Q B)",
+      "I3 Pi4(Q^2)"
+    ],
+    "tensor_coefficients": [
+      "-4881344/8085825",
+      "4881344/8085825"
+    ],
+    "principal_axis_values_q1": [
+      "4881344*(t - 1)*(t + 2)*(2*t + 1)**2/56600775",
+      "-4881344*t*(t - 1)*(t + 2)**2*(2*t + 1)/56600775",
+      "4881344*(t - 1)**2*(t + 1)*(t + 2)*(2*t + 1)/56600775"
+    ],
+    "first_axis_constant": "4881344/56600775",
+    "monic_gcd_for_shape_zeros": "(t - 1)*(t + 2)*(2*t + 1)/2",
+    "all_angular_coefficients_match_Wolfram_sources": true,
+    "all_angular_coefficients_match_second_solver_for_symbolic_t": true,
+    "t0_checks_at_U_zero_and_minus_one": true
+  },
+  "6": {
+    "weight_multiplicities": [
+      5,
+      3
+    ],
+    "number_of_covariants": 2,
+    "tensor_basis": [
+      "Pi6(Q B^2)",
+      "I2 Pi6(Q^3)"
+    ],
+    "tensor_coefficients": [
+      "-2142784/117975",
+      "1071392/353925"
+    ],
+    "principal_axis_values_q1": [
+      "-2142784*(t - 1)*(t + 2)*(2*t + 1)**2/3893175",
+      "2142784*t*(t - 1)*(t + 2)**2*(2*t + 1)/3893175",
+      "-2142784*(t - 1)**2*(t + 1)*(t + 2)*(2*t + 1)/3893175"
+    ],
+    "first_axis_constant": "-2142784/3893175",
+    "monic_gcd_for_shape_zeros": "(t - 1)*(t + 2)*(2*t + 1)/2",
+    "all_angular_coefficients_match_Wolfram_sources": true,
+    "all_angular_coefficients_match_second_solver_for_symbolic_t": true,
+    "t0_checks_at_U_zero_and_minus_one": true
+  },
+  "invariant_at_first_axis_divided_by_q5_delta_2t_plus_1": "248384512/22297275",
+  "electric_gauge_horizon_check": "F_rA = partial_A Q in both stereographic directions"
+}

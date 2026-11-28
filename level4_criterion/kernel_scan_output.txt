@@ -1,0 +1,12 @@
+Real orthonormal harmonics, 18 rows x 10 columns; relative rank threshold 1e-10
+P2(z): 1.000, 1.000, 0.667, 0.667, 0.297, 0.297, 0.193, 0.193, 0.000, 0.000; rank 8
+  kernel = span{(D=z, O=0), (D=0, O=P3(z))}
+(x^2-y^2)/2: 1.000, 0.896, 0.896, 0.686, 0.272, 0.272, 0.243, 0.129, 0.114, 0.114; rank 10
+Random traceless symmetric Q (seed 42): 1.000, 0.981, 0.761, 0.678, 0.316, 0.259, 0.170, 0.166, 0.158, 0.045; rank 10
+diag(1,t,-1-t): 201 points, -3 <= t <= 2, step 1/40; rank 8 at [-2.0, -0.5, 1.0], rank 10 elsewhere
+Sym^2(V2): {0: 1, 2: 1, 4: 1}
+Sym^3(V2): {0: 1, 2: 1, 3: 1, 4: 1, 6: 1}
+Sym^5(V2): {0: 1, 2: 2, 3: 1, 4: 2, 5: 1, 6: 2, 7: 1, 8: 1, 10: 1}
+Triangle, O = sin(theta)^3 cos(3 phi): lambda_3/O = -1/14, lambda_5/O = -19*(3*z - 1)*(3*z + 1)/44
+Tilted dipole, D = sin(beta) x: lambda_3/D = -(5*z**2 - 1)/7, lambda_5 = 0
+Integral of lambda_3^2 = (32*pi/1029) sin(beta)^2

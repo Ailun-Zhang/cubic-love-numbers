@@ -1,0 +1,17 @@
+Flat harmonic difference and sourced potential, all integer l>=2  PASS
+Gaussian null radial transformation, analytic V' and full electric profile  PASS
+Tidal moments, raw leading slow and fast amplitudes  PASS
+Moment determinant is nonzero on l>=2  PASS
+Two-axis elementary flatness requires zero independent dipole  PASS
+Weyl radial and angular quadratures, l=2  PASS
+Scalar and spin-two tensor projections, l=2  PASS
+Weyl radial and angular quadratures, l=3  PASS
+Scalar and spin-two tensor projections, l=3  PASS
+Weyl radial and angular quadratures, l=4  PASS
+Scalar and spin-two tensor projections, l=4  PASS
+Weyl radial and angular quadratures, l=5  PASS
+Scalar and spin-two tensor projections, l=5  PASS
+4D Einstein (10), Maxwell (4), l=1, balanced fast  PASS
+4D Einstein (10), Maxwell (4), l=2, arbitrary mixture  PASS
+4D Einstein (10), Maxwell (4), l=3, arbitrary mixture  PASS
+4D Einstein (10), Maxwell (4), l=4, arbitrary mixture  PASS

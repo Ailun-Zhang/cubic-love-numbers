@@ -1,0 +1,2 @@
+Wolfram Language MCP, Get[regularity_check.wl]
+<|"lambda3_m0" -> -1/63, "lambda5_m0" -> 95/693, "lambda5_cos4_in_basis" -> -19/49896, "F_squared_log_north" -> -80/33, "test_results" -> {True, True, True, True, True}|>

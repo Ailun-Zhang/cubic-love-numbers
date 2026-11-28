@@ -1,0 +1,9 @@
+lambda3 = -P3(z)/63
+lambda5 = 95 P5(z)/693 - (95/264) z Re[(x+i y)^4]
+F^2 log coefficient at the north pole = -80/33
+All 9 rational functions match the independent 4-D tensor solver export.
+At u=w=1/3, [r^3 log r] F_ru = -5526/48125
+At u=w=1/3, [r^2 log r] R_ruru = -59049/240625
+ell=3: all 10 Einstein + 4 Maxwell residuals identically zero; R_r mu r mu, F_r mu and F^2 agree.
+ell=5: all 10 Einstein + 4 Maxwell residuals identically zero; R_r mu r mu, F_r mu and F^2 agree.
+PASS

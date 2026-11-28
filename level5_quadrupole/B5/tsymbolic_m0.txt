@@ -1,0 +1,24 @@
+B independent stereographic recursion: t=t, monopole=0, q=1
+level 1: D=2, unknowns=37, equations=104, rank=33, kernel dim=4 (l values [0, 2]; multiplicities [1, 3]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 4 lambda vanish)
+level 2: D=4, unknowns=109, equations=272, rank=105, kernel dim=4 (l values [1, 3]; multiplicities [1, 3]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.1s, solve 0.1s]
+   level 2: no logarithm (all 4 lambda vanish)
+level 3: D=6, unknowns=217, equations=536, rank=209, kernel dim=8 (l values [2, 4]; multiplicities [3, 5]), solvable without logs: True, max l of solution=6 [source 0.2s, operator 0.2s, solve 2.3s]
+   level 3: no logarithm (all 8 lambda vanish)
+level 4: D=8, unknowns=361, equations=888, rank=353, kernel dim=8 (l values [3, 5]; multiplicities [3, 5]), solvable without logs: True, max l of solution=8 [source 1.2s, operator 0.4s, solve 61.3s]
+   level 4: no logarithm (all 8 lambda vanish)
+level 5: D=10, unknowns=541, equations=1328, rank=529, kernel dim=12 (l values [4, 6]; multiplicities [5, 7]), solvable without logs: False, max l of solution=10 [source 4.9s, operator 0.5s, solve 469.6s]
+   level 5: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^5 log r e_lm in a):
+      (4, -4): -610168*t**5/849011625 - 305084*t**4/283003875 + 305084*t**3/169802325 + 305084*t**2/169802325 - 305084*t/283003875 - 610168/849011625
+      (4, -2): -4881344*t**5/849011625 - 2440672*t**4/77182875 - 2440672*t**3/77182875 + 2440672*t**2/77182875 + 2440672*t/77182875 + 4881344/849011625
+      (4, 0): 9762688*t**5/56600775 + 4881344*t**4/18866925 - 4881344*t**3/11320155 - 4881344*t**2/11320155 + 4881344*t/18866925 + 9762688/56600775
+      (4, 2): -4881344*t**5/849011625 - 2440672*t**4/77182875 - 2440672*t**3/77182875 + 2440672*t**2/77182875 + 2440672*t/77182875 + 4881344/849011625
+      (4, 4): -610168*t**5/849011625 - 305084*t**4/283003875 + 305084*t**3/169802325 + 305084*t**2/169802325 - 305084*t/283003875 - 610168/849011625
+      (6, -6): 9566*t**5/525578625 - 4783*t**4/525578625 - 33481*t**3/525578625 + 33481*t**2/525578625 + 4783*t/525578625 - 9566/525578625
+      (6, -4): -38264*t**5/175192875 - 19132*t**4/58397625 + 19132*t**3/35038575 + 19132*t**2/35038575 - 19132*t/58397625 - 38264/175192875
+      (6, -2): -76528*t**5/2162875 - 38264*t**4/353925 - 38264*t**3/589875 + 38264*t**2/589875 + 38264*t/353925 + 76528/2162875
+      (6, 0): -4285568*t**5/3893175 - 2142784*t**4/1297725 + 2142784*t**3/778635 + 2142784*t**2/778635 - 2142784*t/1297725 - 4285568/3893175
+      (6, 2): -76528*t**5/2162875 - 38264*t**4/353925 - 38264*t**3/589875 + 38264*t**2/589875 + 38264*t/353925 + 76528/2162875
+      (6, 4): -38264*t**5/175192875 - 19132*t**4/58397625 + 19132*t**3/35038575 + 19132*t**2/35038575 - 19132*t/58397625 - 38264/175192875
+      (6, 6): 9566*t**5/525578625 - 4783*t**4/525578625 - 33481*t**3/525578625 + 33481*t**2/525578625 + 4783*t/525578625 - 9566/525578625
+F2 = -24*lambda checked on all computed kernel harmonics. Time 542.59s.

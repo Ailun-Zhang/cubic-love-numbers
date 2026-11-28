@@ -1,0 +1,84 @@
+{
+  "determinant": "(z + 1)*(-H + z**2 - z)*(-H + z**2 + 3*z + 2)",
+  "adjugate_row": [
+    "-H + z**2 + 3*z + 2",
+    "-2*H",
+    "-(z + 1)*(-H + z**2 + z - 2)",
+    "(z + 1)*(z + 2)"
+  ],
+  "levels": [
+    {
+      "n": 2,
+      "checks": [
+        {
+          "ell": 1,
+          "indicial_slope": 90,
+          "checked_component_polynomials": 3,
+          "recovered_nonzero_terms_m0": 0
+        },
+        {
+          "ell": 3,
+          "indicial_slope": -210,
+          "checked_component_polynomials": 7,
+          "recovered_nonzero_terms_m0": 0
+        }
+      ],
+      "seconds": 0.052
+    },
+    {
+      "n": 3,
+      "checks": [
+        {
+          "ell": 2,
+          "indicial_slope": 280,
+          "checked_component_polynomials": 5,
+          "recovered_nonzero_terms_m0": 0
+        },
+        {
+          "ell": 4,
+          "indicial_slope": -504,
+          "checked_component_polynomials": 9,
+          "recovered_nonzero_terms_m0": 0
+        }
+      ],
+      "seconds": 0.05
+    },
+    {
+      "n": 4,
+      "checks": [
+        {
+          "ell": 3,
+          "indicial_slope": 630,
+          "checked_component_polynomials": 7,
+          "recovered_nonzero_terms_m0": 18
+        },
+        {
+          "ell": 5,
+          "indicial_slope": -990,
+          "checked_component_polynomials": 11,
+          "recovered_nonzero_terms_m0": 12
+        }
+      ],
+      "seconds": 0.06
+    },
+    {
+      "n": 5,
+      "checks": [
+        {
+          "ell": 4,
+          "indicial_slope": 1188,
+          "checked_component_polynomials": 18,
+          "recovered_nonzero_terms_m0": 69
+        },
+        {
+          "ell": 6,
+          "indicial_slope": -1716,
+          "checked_component_polynomials": 26,
+          "recovered_nonzero_terms_m0": 37
+        }
+      ],
+      "seconds": 0.196
+    }
+  ],
+  "seconds": 0.564
+}

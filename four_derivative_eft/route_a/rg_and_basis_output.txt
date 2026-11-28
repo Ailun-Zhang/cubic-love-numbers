@@ -1,0 +1,2 @@
+"full radial equation, stripped beta, resonant limit, matching, finite scheme change, and two 4D field identities" -> {0, 0, 0, 0, 0, 0, 0}
+"common small-shift series after division by lambda exp(4t)" -> (t*(6 + 3*h*t*u + h^2*t^2*u^2 + 3*h*t*v + h^2*t^2*u*v + h^2*t^2*v^2))/6

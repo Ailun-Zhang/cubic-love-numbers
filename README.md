@@ -3,25 +3,57 @@
 Reproducibility package for the Letter
 
 > **Extremal Reissner-Nordström Horizons Are Not Smooth under Generic Tides**
-> Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics) and Ye Zhou (Institute of Systems and Physical Biology, Shenzhen Bay Laboratory)
+> Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics)
 > arXiv: *number to be assigned* · archived release: *Zenodo DOI to be assigned*
 
-The repository contains the scripts, stored outputs and run logs for the computed results of the Letter: the theorem on axisymmetric tides, the level-four logarithms of non-axisymmetric tides and the scalar control. The routes are independent: a Gaussian-null-coordinate series, two Weyl-coordinate recursions, two implementations of the matrix factorization, two convergence checks with different data, and a separate non-axisymmetric solver. The companion paper *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* has its own repository, https://github.com/Ailun-Zhang/horizon-resonances.
+The calculations give the cancellation at level three, the two level-four logarithms and their common-axis criterion, the equilateral-triangle Maxwell invariant, and the level-five obstruction from a pure quadrupole. They check the analytic common-axis solution by near-horizon series, Weyl recursions, matrix factorization and convergence. The exterior records connect the horizon data to applied moments and give the regularity of the fields. Two further pairs of calculations give the four-derivative linear logarithm and the induced multipoles at small temperature. The scalar coupling provides a control for integrability.
 
-Run each Python command from its folder with `python -B` and the packages of [requirements.txt](requirements.txt). Several scripts import a module from their own folder, which `python -I` would hide. The stored outputs were produced with Python 3.12, SymPy 1.14.0 and mpmath 1.4.1; the Wolfram files ran in Wolfram Language 15.0. [SMOKE_TESTS.md](SMOKE_TESTS.md) lists the reruns of every Python entry point and their comparison with the stored outputs, [PATCHES.md](PATCHES.md) the edits made to the original records, and `MANIFEST.sha256` the SHA-256 of every file (check with `python -I make_manifest.py --check`).
+The companion paper *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* has a [separate repository](https://github.com/Ailun-Zhang/horizon-resonances).
+
+Run each command from the directory in its row. Python 3.12.13 with `-B` allows imports from that directory. Symbolic checks also use Wolfram Language 15.0.0. The package pins, measured timings, output comparisons and path changes are in [requirements.txt](requirements.txt), [SMOKE_TESTS.md](SMOKE_TESTS.md) and [PATCHES.md](PATCHES.md). From the root of an archived release, `python -I make_manifest.py --check` verifies `MANIFEST.sha256`.
+
+## Letter and Supplemental Material → record → command → expected output
+
+| Letter and Supplemental Material | Record | Command | Expected output |
+|---|---|---|---|
+| Level-three cancellation, SM S1 and Table S1 | `non_axisymmetric/implementation_b` | `python -B level3_general.py` | All 14 level-three log coefficients vanish for symbolic free data. |
+| Level-four forms, Eq. (3), SM S2 and Table S1 | `non_axisymmetric/implementation_b` | `python -B check_formula.py` | All 18 components of $\lambda_3,\lambda_5$ agree exactly with an independent field-equation solve. |
+| Triangle invariant, Eq. (4), SM S2 and Fig. 1(b) | [figures](figures/README.md) | `python -B check_examples.py` | $\lambda_3=-\mathcal O/14$, $\lambda_5=(19/44)(1-9\cos^2\theta)\mathcal O$ for the unit triangle. The plotted coefficient is $-20(\lambda_3+\lambda_5)$. |
+| Level-four criterion, Appendix B, SM S3 and Table S1 | [level4_criterion](level4_criterion/README.md) | `python -B kernel_scan.py` | Rank 8 at the three repeated-eigenvalue shapes and 10 at the other 198 grid points. For an axial quadrupole the kernel is the coaxial dipole and octupole. |
+| Pure quadrupole at level five, SM S2 and Table S1 | [level5_quadrupole](level5_quadrupole/README.md) | `python -B quadrupole_covariants.py` | `cartesian_quadrupole.json` gives both quintic covariants and zeros at $t=-2,-1/2,1$. |
+| Common-axis theorem, Eq. (6), Appendix A, SM S4 and Table S1 | `near_horizon_series`, `weyl_recursion`, `factorization`, `convergence` | `python -B gnc_series.py 9`, `python -B rn_tides.py --catalog channels.txt --mode B2 B2 B2`, `python -B check_factorization.py --order 6 --ell-max 5`, `python -B check_series.py --order 64`, respectively | All logs vanish through level 9. The Weyl recursion lists 9,747 candidate channels. The factorization checks 8,007 monomials and the second convergence series reaches weight 64. |
+| Sources and transfer map, Eq. (5), SM S5 and Table S1 | [exterior_sources](exterior_sources/README.md) | `wolframscript -file linear_weyl_check.wl`, `python -B exterior_cubic_check.py`, `python -B balance_check.py` | Transfer determinant $-(\ell+1)/(2\ell-1)$ for $\ell\ge2$, $E_1=G_1$, half-turn invariant $-20/(189\sqrt3)$ on the diagonal ray, and the shell pressure check. |
+| Horizon regularity, SM S6 | [exterior_sources](exterior_sources/README.md) | `python -B regularity_check.py` | Nine angular coefficients match the independent solution. The curvature contains $-6T_{AB}r^2\log r$ and the scalar contains $-20(\lambda_3+\lambda_5)r^4\log r$. |
+| Four-derivative terms, Eq. (7), SM S7 and Table S1 | [route A](four_derivative_eft/route_a/README.md), [route B](four_derivative_eft/route_b/README.md) | `wolframscript -file verify_eft.wl`, `wolframscript -file eft_linear_log_action.wl` | Zero first-order exponent shifts. $\kappa_2=-24(20c_1+31c_2)/35$ gives $192(20c_1+31c_2)\mathcal Q/35$ in the Maxwell invariant. |
+| Scalar control, SM S7 | `near_horizon_series`, `scalar_control` | `python -B kappaF.py`, `python -B weyl_series.py` | Independent radial expansions give the invariant ratio $-24/5$. |
+| Induced multipoles, Eq. (8), SM S8 and Table S1 | [route A](small_temperature/route_a/README.md), [route B](small_temperature/route_b/README.md) | `python -B verify_coefficients.py`, `python -B fit_k2.py` | 87 exact projections and the two gauge-corrected $\Xi$ forms. The common degree-five moment is $-(16/2205)\lambda_5 k^9\varrho^{-6}$. |
+| Fig. 1, towers and resonant channels in Eqs. (1)–(2), triangle map in Eq. (4) | [figures](figures/README.md) | `python -B level4_map.py` then `python -B figRN1.py` | `level4_map.npz`, `figRN1_tides.pdf`, 300- and 600-dpi PNGs and the layout check. |
 
 Notation. In the Gaussian null computations $M=Q=1$ and "level $n$" is the coefficient of $r^n$. The Weyl computations use $s$, $x=\cos\theta$, the potentials $u=A_t+N$, $w=A_t-N$ (or $h=1/u$, $q=w$) and the throat $u=s$, $w=0$ of the Letter, except where a file states the Reissner–Nordström normalization. The coupling $b$ of the scalar control is called `beta` in `scalar_control/` and enters as `FQUAD` $=-b$ in `near_horizon_series/`.
 
 ## Layout
 
-```
+```text
 extremal-rn-tides/
-├── near_horizon_series/   Gaussian-null-coordinate series, residual and structure checks, controls
-├── weyl_recursion/        two exact recursions in Weyl coordinates
-├── factorization/         two implementations of the matrix factorization
-├── convergence/           convergence checks with two data sets
-├── non_axisymmetric/      level-four logarithms of non-axisymmetric tides (implementations A and B)
-└── scalar_control/        the f(ψ)F² control in Weyl coordinates
+├── near_horizon_series/   Gaussian-null series for tides with a common axis and scalar controls
+├── weyl_recursion/        two exact Weyl-coordinate recursions
+├── factorization/         two matrix factorization checks
+├── convergence/           convergence checks with two sets of axis data
+├── non_axisymmetric/      independent full-angular solvers in implementation_a/ and implementation_b/
+├── scalar_control/        scalar coupling in Weyl coordinates
+├── level4_criterion/      projected level-four map, singular values and kernel
+├── level5_quadrupole/     pure-quadrupole obstruction and Cartesian checks
+│   ├── A5/               spin-weighted solution and lower-order sources
+│   ├── B5/               stereographic solution and residuals
+│   └── C5/               cubic couplings and Gaunt integrals
+├── exterior_sources/      applied moments, force balance, shell and regularity
+├── four_derivative_eft/
+│   ├── route_a/          Frobenius, Green pairing and independent tensor checks
+│   └── route_b/          throat action, nonlinear electrodynamics and operator basis
+├── small_temperature/
+│   ├── route_a/          non-extremal solution at cubic tidal order
+│   └── route_b/          matched expansion in the inner radial variable
+└── figures/              Letter Fig. 1, plotting modules and angular data
 ```
 
 ## Near-horizon series in Gaussian null coordinates (`near_horizon_series/`)
@@ -34,7 +66,7 @@ extremal-rn-tides/
 | `python -B control_cubic.py 2` | Positive control: a scalar with a cubic potential forces $r^2\log r$, coefficient $\lambda=3q_{1,3}^2/10$. | 2 s. |
 | `python -B control_scalar.py 5` | A minimally coupled massless scalar: no logarithm through level 5. | 22 s. |
 | `python -B control_fF2.py 3` | The coupling $f(\psi)F^2$ with $f=1-2\psi^2$: $r^3\log r$ with $\lambda=-8q_{1,2}q_{1,3}^2/5$ on the $c=3$ quadrupole of the Majumdar–Papapetrou tower. | 4 s. |
-| `python -B kappaF.py` | The invariant ratio of $`[F_{\mu\nu}F^{\mu\nu}]_{r^3\log r,P_2}`$ to $`[F_{\mu\nu}F^{\mu\nu}]_{r,P_2}\psi_1^2`$: $\kappa_F=-24/5$, the coefficient in the Letter. | 4 s. |
+| `python -B kappaF.py` | The invariant ratio of $`[F_{\mu\nu}F^{\mu\nu}]_{r^3\log r,P_2}`$ to $`[F_{\mu\nu}F^{\mu\nu}]_{r,P_2}\psi_1^2`$: $\kappa_F=-24/5$, the coefficient in SM S7. | 4 s. |
 
 ## Weyl recursions (`weyl_recursion/`)
 
@@ -91,6 +123,30 @@ Implementation B (`implementation_b/`, complex stereographic coordinates; static
 |---|---|---|
 | `python -B weyl_series.py` | Exact Frobenius calculation for $R-f(\psi)F_{\mu\nu}F^{\mu\nu}-2(\partial\psi)^2$ through $R^3$, with general $f'''(0)$ and $f''''(0)$. Writes `series.wl` and `weyl_output.txt`, which gives the $r^3\log r$ term of the Maxwell invariant. | 1 s. |
 | `wolframscript -file verify_4d.wl` | Rebuilds the four-dimensional metric from `series.wl` and checks every Einstein, Maxwell and scalar equation through $R^3$, including all powers of the logarithm. Output `four_dimensional_check.txt` (all residuals zero). | Seconds. |
+
+## Level-four criterion (`level4_criterion/`)
+
+The 18-by-10 map at fixed quadrupole tests the analytic criterion of Appendix B. Two least-squares calculations check the individual maps and parity sectors. The scan includes the exact symmetric-power counts and the triangle and tilted-dipole projections. [Methods, numerical conventions and commands](level4_criterion/README.md)
+
+## Level-five quadrupole (`level5_quadrupole/`)
+
+A triaxial pure quadrupole produces both degree-four and degree-six logarithms. Two independent recursions, Cartesian projection and direct sphere integrals give their coefficients. The stored data distinguish a zero free monopole from the full RN monopole $U=-1$. [Coefficients and reproduction commands](level5_quadrupole/README.md)
+
+## Exterior sources (`exterior_sources/`)
+
+The linear Weyl and polar solutions give the transfer map from applied fields. The cubic exterior recurrence evaluates the half-turn example. The same record gives the shell pressure calculation and the sharp regularity of the Maxwell field, scalar and curvature. [Derivations and checks](exterior_sources/README.md)
+
+## Four-derivative EFT (`four_derivative_eft/`)
+
+At first order the static exponents retain their Einstein–Maxwell values. A second-tower tide sources the first-tower solution two radial powers later. The two routes give the operator conventions and the quadrupole and octupole conversions. [Route A](four_derivative_eft/route_a/README.md) · [Route B](four_derivative_eft/route_b/README.md)
+
+## Small temperature (`small_temperature/`)
+
+The odd part of the cubic response starts at $k^7$ in degrees one and three. In degree five it starts at $k^9$ and measures $\lambda_5$. Direct non-extremal perturbation theory and inner-region matching give the same coefficients in the overlap of the two calculations. [Route A](small_temperature/route_a/README.md) · [Route B](small_temperature/route_b/README.md)
+
+## Figure (`figures/`)
+
+The cache contains two functions on the sphere. Fig. 1(b) uses `coefF2_tri`, the unit equilateral triangle. The other array is the non-symmetric example from SM S2. [Figure, closed forms and reproduction commands](figures/README.md)
 
 ## License and citation
 

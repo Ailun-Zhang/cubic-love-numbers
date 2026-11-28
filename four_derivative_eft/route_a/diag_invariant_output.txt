@@ -1,0 +1,3 @@
+Official WolframLanguageEvaluator, Get[diag_invariant.wl] // InputForm.
+Local context prefixes omitted for legibility.
+Out[6]= <|"GNC background and all first metric/field variations" -> {-2*ee^2, -4*de*ee}, "static orbit metric route" -> -2*ee^2 - (2*fa^2)/q1 - (2*fb^2)/q2, "hypothetical fourth derivative factor" -> (-2 + d)*(-1 + d)*d*(1 + d), "conditional factor at first order in delta" -> 2, "fourth derivative for potential/r = l x^4 log x" -> -1096*l - 480*l*Log[x], "fourth derivative for potential/r = k x^3 log x" -> (-96*k)/x, "fast quadrupole metric angular trace term, Hessian term, F_rA gradient" -> {-2, -2/3, 2}, "detuned forcing residual" -> 0, "resonant limit" -> x^(4 + w)*Log[x], "all identities" -> True|>

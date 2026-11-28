@@ -1,0 +1,60 @@
+[
+  {
+    "point": [
+      "1/3",
+      "-2/5"
+    ],
+    "t": 0,
+    "with_log": "all 22 components zero through weight 5 at L=0 and L=1",
+    "lambda": "4126429401402869504/81713013972816572775",
+    "F2_log": "-33011435211222956032/27237671324272190925",
+    "without_log_nonzero_at_5": [
+      "E_vv",
+      "E_vr",
+      "E_vx",
+      "E_vy",
+      "E_rx",
+      "E_ry",
+      "E_xx",
+      "E_xy",
+      "E_yy",
+      "M_v",
+      "M_r",
+      "M_x",
+      "M_y",
+      "S_vrx",
+      "P_vrx",
+      "S_vry",
+      "P_vry"
+    ]
+  },
+  {
+    "point": [
+      "-3/4",
+      "1/7"
+    ],
+    "t": 0,
+    "with_log": "all 22 components zero through weight 5 at L=0 and L=1",
+    "lambda": "-1028920023944153528812288/3016606864789207628763825",
+    "F2_log": "8231360191553228230498304/1005535621596402542921275",
+    "without_log_nonzero_at_5": [
+      "E_vv",
+      "E_vr",
+      "E_vx",
+      "E_vy",
+      "E_rx",
+      "E_ry",
+      "E_xx",
+      "E_xy",
+      "E_yy",
+      "M_v",
+      "M_r",
+      "M_x",
+      "M_y",
+      "S_vrx",
+      "P_vrx",
+      "S_vry",
+      "P_vry"
+    ]
+  }
+]

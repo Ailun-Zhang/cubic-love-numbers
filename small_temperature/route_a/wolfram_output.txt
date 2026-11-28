@@ -1,0 +1,5 @@
+Official WolframLanguageEvaluator; Get["wolfram_checks.wl"]
+Out[2]= <|"RN residual" -> {0, 0}, "Fermi metric residual" -> {{0, 0}, {0, 0}}, "regular radial equations" -> {0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0}, "{degree,order,tail/log,residual}" -> {{1, 1, -2/3, 0}, {2, 1, -2/15, 0}, {2, 2, 8/15, 0}, {3, 1, -16/525, 0}, {3, 2, 8/105, 0}, {4, 1, -16/2205, 0}, {4, 2, 32/2205, 0}, {5, 1, -128/72765, 0}, {5, 2, 32/10395, 0}, {6, 1, -128/297297, 0}, {6, 2, 1024/1486485, 0}, {7, 1, -2048/19324305, 0}, {7, 2, 1024/6441435, 0}, {8, 1, -2048/78217425, 0}, {8, 2, 4096/109504395, 0}, {9, 1, -32768/5052845655, 0}, {9, 2, 4096/459349605, 0}}, "triangle F3 projections" -> {-1/14, 19/44}|>
+
+Official WolframLanguageEvaluator; Get["geometry_check.wl"]
+Out[3]= <|"independent coordinate Ricci vs. lapse, angular trace, two momentum equations" -> {0, 0, 0, 0}, "nonzero shear norm at check point" -> 45764129/87120000|>

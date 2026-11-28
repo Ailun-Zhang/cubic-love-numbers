@@ -1,0 +1,12 @@
+triangle second tower degree 3 N = 12*k**9*o**3/245 - 599*k**9*o*q**2/1470 - 18*k**7*o*q**2/49 Phi = 12*k**9*o**3/245 - 481*k**9*o*q**2/1470 - 18*k**7*o*q**2/49
+triangle second tower degree 5 N = -76*k**9*o*q**2/24255 Phi = -76*k**9*o*q**2/24255
+triangle gravity only degree 3 N = 12*k**9*o**3/245 - 142*k**9*o*q**2/245 - 18*k**7*o*q**2/49 Phi = 12*k**9*o**3/245 - 367*k**9*o*q**2/735 - 18*k**7*o*q**2/49
+triangle gravity only degree 5 N = -76*k**9*o*q**2/24255 Phi = -76*k**9*o*q**2/24255
+half turn second tower degree 3 N = -8*k**9*o**3/2205 - 796*k**9*o*q**2/6615 - 16*k**7*o*q**2/147 Phi = -8*k**9*o**3/2205 - 92*k**9*o*q**2/945 - 16*k**7*o*q**2/147
+half turn second tower degree 5 N = 304*k**9*o*q**2/218295 Phi = 304*k**9*o*q**2/218295
+half turn gravity only degree 3 N = -8*k**9*o**3/2205 - 352*k**9*o*q**2/2205 - 16*k**7*o*q**2/147 Phi = -8*k**9*o**3/2205 - 904*k**9*o*q**2/6615 - 16*k**7*o*q**2/147
+half turn gravity only degree 5 N = 304*k**9*o*q**2/218295 Phi = 304*k**9*o*q**2/218295
+axis second tower degree 3 N = 0 Phi = 0
+axis second tower degree 5 N = 0 Phi = 0
+axis gravity only degree 3 N = 0 Phi = 0
+axis gravity only degree 5 N = 0 Phi = 0

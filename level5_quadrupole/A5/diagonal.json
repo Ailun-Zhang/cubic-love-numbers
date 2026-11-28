@@ -1,0 +1,35 @@
+{
+  "q_normalization": "unit; multiply by q^5",
+  "L": {
+    "4": {
+      "common_constant": "4881344/56600775",
+      "common_factor": "(t - 1)*(t + 2)*(2*t + 1)",
+      "B_m_divided_by_constant_and_common_factor": {
+        "0": "(t - 1)*(t + 1)",
+        "2": "-t**2 - 4*t - 1",
+        "4": "-7*(t - 1)*(t + 1)"
+      },
+      "value_at_e1": "4881344*(t - 1)*(t + 2)*(2*t + 1)**2/56600775",
+      "value_at_e3": "4881344*(t - 1)**2*(t + 1)*(t + 2)*(2*t + 1)/56600775"
+    },
+    "6": {
+      "common_constant": "-2142784/3893175",
+      "common_factor": "(t - 1)*(t + 2)*(2*t + 1)",
+      "B_m_divided_by_constant_and_common_factor": {
+        "0": "(t - 1)*(t + 1)",
+        "2": "(9*t**2 + 14*t + 9)/5",
+        "4": "(t - 1)*(t + 1)",
+        "6": "-11*(t - 1)**2"
+      },
+      "value_at_e1": "-2142784*(t - 1)*(t + 2)*(2*t + 1)**2/3893175",
+      "value_at_e3": "-2142784*(t - 1)**2*(t + 1)*(t + 2)*(2*t + 1)/3893175"
+    }
+  },
+  "field": "B0 P_L(cos(theta)) + 2 sum_{m=2,4,...} L!/(L+m)! B_m P_L^m(cos(theta)) cos(m phi)",
+  "angular_convention": "finite-spin stereographic rotation checked exactly for each even m",
+  "all_roots_in_t": [
+    "-2",
+    "-1/2",
+    "1"
+  ]
+}

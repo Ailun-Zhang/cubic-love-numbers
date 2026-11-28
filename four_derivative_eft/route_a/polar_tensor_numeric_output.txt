@@ -1,0 +1,8 @@
+4D coordinate Riemann-action check, 24-point Gauss-Legendre quadrature.
+Finite differences in real/imaginary mode amplitudes and Wilson coefficients; radius q=1.
+ell c    GR relative smallest singular value     dc/da               dc/dd
+ 2  1         4.005470e-13                 +2.203492e-08       +1.478408e-09
+ 1  2         4.875175e-14                 +2.062675e-09       +6.271027e-09
+ 3  2         1.752300e-13                 +2.155295e-08       -1.251965e-09
+ 3  4         2.448981e-13                 +1.158779e-08       +1.899849e-09
+ 5  4         4.465007e-13                 +2.590901e-08       -2.904846e-09

@@ -1,0 +1,8 @@
+﻿D2 force witness
+H2 = (x**2 + y**2 - 2*z**2)/21 H4 = (19*x**4 - 102*x**2*y**2 - 12*x**2*z**2 + 19*y**4 - 12*y**2*z**2 + 4*z**4)/140
+lambda3 = x*y*z/63 lambda5 = -19*x*y*z*(x**2 + y**2 - 2*z**2)/99
+F^2 log at (1,1,1)/sqrt(3) = -20*sqrt(3)/567
+ell 1, scaled Newtonian moment = 0
+ell 2, scaled Newtonian moment = 3*d*(x**2 - y**2)
+ell 3, scaled Newtonian moment = 20*sqrt(3)*t*x*y*z/3
+All independent polynomial checks passed.

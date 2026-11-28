@@ -1,0 +1,5 @@
+triangle_second through degree 9; scalar, metric, axial and three flux checks PASS; 15 cubic harmonics
+half_source through degree 9; scalar, metric, axial and three flux checks PASS; 12 cubic harmonics
+axis_second through degree 9; scalar, metric, axial and three flux checks PASS; 10 cubic harmonics
+balanced_crossed_dipole through degree 9; scalar, metric, axial and three flux checks PASS; 13 cubic harmonics
+independent_mixed_towers through degree 9; scalar, metric, axial and three flux checks PASS; 88 cubic harmonics

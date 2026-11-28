@@ -1,0 +1,8 @@
+PASS  exterior, flux and independent product geometry
+PASS  both polar towers and separate physical dipole
+PASS  all four exterior Euler equations at both multipoles
+PASS  two independent conversions including both Wilson coefficients
+PASS  independent four-dimensional Euler-Heisenberg quadrupole
+PASS  affine scalar, classical and linear derivatives, hypothetical detuning
+PASS  level-three pure-a cubics and full field-equation residuals
+PASS  flow solution, coincident powers, finite changes of source and invariant basis

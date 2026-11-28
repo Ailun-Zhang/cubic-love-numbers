@@ -17,10 +17,6 @@ authors:
     given-names: Alan
     affiliation: "Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics"
     orcid: "https://orcid.org/0009-0000-1187-0755"
-  - family-names: Zhou
-    given-names: Ye
-    affiliation: "Institute of Systems and Physical Biology, Shenzhen Bay Laboratory"
-    orcid: "https://orcid.org/0009-0004-7050-7736"
 keywords:
   - extremal black holes
   - Reissner-Nordström
@@ -33,8 +29,6 @@ preferred-citation:
   authors:
     - family-names: Zhang
       given-names: Alan
-    - family-names: Zhou
-      given-names: Ye
   year: 2026
   # identifiers:
   #   - type: other

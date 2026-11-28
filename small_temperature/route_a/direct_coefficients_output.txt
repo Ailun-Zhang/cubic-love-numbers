@@ -1,0 +1,21 @@
+L 1 QQD rank 2 strong field projections 4 PASS
+L 1 QQO rank 2 strong field projections 4 PASS
+L 1 DDD rank 2 strong field projections 4 PASS
+L 1 DDO rank 1 strong field projections 3 PASS
+L 1 OOD rank 2 strong field projections 4 PASS
+L 1 OOO rank 2 strong field projections 4 PASS
+L 1 QAD rank 3 strong field projections 5 PASS
+L 1 QAO rank 3 strong field projections 5 PASS
+L 1 QQB rank 2 strong field projections 4 PASS
+L 3 QQD rank 2 strong field projections 4 PASS
+L 3 QQO rank 3 strong field projections 5 PASS
+L 3 DDD rank 1 strong field projections 3 PASS
+L 3 DDO rank 2 strong field projections 4 PASS
+L 3 OOD rank 2 strong field projections 4 PASS
+L 3 OOO rank 4 strong field projections 6 PASS
+L 3 QAD rank 3 strong field projections 5 PASS
+L 3 QAO rank 5 strong field projections 7 PASS
+L 3 QQB rank 3 strong field projections 5 PASS
+L 5 QQD rank 1 strong field projections 3 PASS
+L 5 QQO rank 2 strong field projections 4 PASS
+87 polarized field-equation projections reproduce the table
