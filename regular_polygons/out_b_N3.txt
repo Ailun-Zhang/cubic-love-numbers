@@ -1,0 +1,18 @@
+N=3: level-1 data A(1,0,0)=-1, A(1,2,0)=1; level-2 data A(3,+-3) = 1/30; harmonics m = 0 mod 3
+level 1: D=2, unknowns=19, equations=56, rank=17, kernel dim=2 (l values [0, 2]; multiplicities [1, 1]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 2 lambda vanish)
+level 2: D=4, unknowns=73, equations=184, rank=69, kernel dim=4 (l values [1, 3]; multiplicities [1, 3]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.1s, solve 0.1s]
+   level 2: no logarithm (all 4 lambda vanish)
+level 3: D=6, unknowns=145, equations=360, rank=141, kernel dim=4 (l values [2, 4]; multiplicities [1, 3]), solvable without logs: True, max l of solution=6 [source 0.0s, operator 0.1s, solve 0.3s]
+   level 3: no logarithm (all 4 lambda vanish)
+level 4: D=8, unknowns=235, equations=580, rank=229, kernel dim=6 (l values [3, 5]; multiplicities [3, 3]), solvable without logs: False, max l of solution=8 [source 0.1s, operator 0.2s, solve 1.7s]
+   level 4: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^4 log r e_lm in a):
+      (3, -3): -1/420
+      (3, 3): -1/420
+      (5, -3): -19/4620
+      (5, 3): -19/4620
+level 4 nonzero lambda (B basis): {(3, -3): -1/420, (3, 3): -1/420, (5, -3): -19/4620, (5, 3): -19/4620}
+alpha_3 = -1/14,  alpha_5 = -19/44
+F^2 log coefficient (B basis): {(3, -3): 1/21, (3, 3): 1/21, (5, -3): 19/231, (5, 3): 19/231}
+F^2 / a ratios per harmonic: {(3, -3): -20, (3, 3): -20, (5, -3): -20, (5, 3): -20}  (expected -4(n+1) = -20)
+total time 3s

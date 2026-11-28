@@ -1,0 +1,22 @@
+N=5: level-1 data A(1,0,0)=-1, A(1,2,0)=1; level-4 data A(5,+-5) = 1/1890; harmonics m = 0 mod 5
+level 1: D=2, unknowns=19, equations=56, rank=17, kernel dim=2 (l values [0, 2]; multiplicities [1, 1]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 2 lambda vanish)
+level 2: D=4, unknowns=37, equations=96, rank=35, kernel dim=2 (l values [1, 3]; multiplicities [1, 1]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 2: no logarithm (all 2 lambda vanish)
+level 3: D=6, unknowns=91, equations=228, rank=89, kernel dim=2 (l values [2, 4]; multiplicities [1, 1]), solvable without logs: True, max l of solution=6 [source 0.0s, operator 0.1s, solve 0.1s]
+   level 3: no logarithm (all 2 lambda vanish)
+level 4: D=8, unknowns=145, equations=360, rank=141, kernel dim=4 (l values [3, 5]; multiplicities [1, 3]), solvable without logs: True, max l of solution=8 [source 0.0s, operator 0.1s, solve 0.5s]
+   level 4: no logarithm (all 4 lambda vanish)
+level 5: D=10, unknowns=217, equations=536, rank=213, kernel dim=4 (l values [4, 6]; multiplicities [1, 3]), solvable without logs: True, max l of solution=10 [source 0.1s, operator 0.2s, solve 2.8s]
+   level 5: no logarithm (all 4 lambda vanish)
+level 6: D=12, unknowns=307, equations=756, rank=301, kernel dim=6 (l values [5, 7]; multiplicities [3, 3]), solvable without logs: False, max l of solution=12 [source 0.3s, operator 0.3s, solve 15.7s]
+   level 6: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^6 log r e_lm in a):
+      (5, -5): -8/117117
+      (5, 5): -8/117117
+      (7, -5): -4/50193
+      (7, 5): -4/50193
+level 6 nonzero lambda (B basis): {(5, -5): -8/117117, (5, 5): -8/117117, (7, -5): -4/50193, (7, 5): -4/50193}
+alpha_5 = -240/1859,  alpha_7 = -140/169
+F^2 log coefficient (B basis): {(5, -5): 32/16731, (5, 5): 32/16731, (7, -5): 112/50193, (7, 5): 112/50193}
+F^2 / a ratios per harmonic: {(5, -5): -28, (5, 5): -28, (7, -5): -28, (7, 5): -28}  (expected -4(n+1) = -28)
+total time 20s

@@ -18,6 +18,9 @@ The folders of this repository are copies of the original computation records wi
 | `level5_quadrupole/C5/verify_gaunt.wl` | Prefer the adjacent A5/full_logs.json as before. Use the local C5/exact_logs.json archive as the fallback. |
 | `exterior_sources/exterior_4d_residual.py` | Resolve the two independent Python drivers from the repository root. Stage the local solution_examplenum.json in the per-run temporary directory. |
 | `exterior_sources/regularity_check.py` | Read solution_examplenum.json from the script directory. |
+| `higher_levels/extract_maps_A.py`, `level5_level3_data.py`, `regular_polygons/ngon_logs_A.py` | Default path of implementation A: `../non_axisymmetric/implementation_a`. |
+| `higher_levels/solver_B.py`, `regular_polygons/ngon_B.py` | Default path of implementation B: `../non_axisymmetric/implementation_b`; runs written to `runs_B/` and to the script directory. |
+| `higher_levels/derivation/` | The derivation used `inputs/implementation_a`, `inputs/coaxial_maps_A.json`, `inputs/coaxial_b_runs/`, `inputs/coaxial_b_jobs.txt` and `inputs/out_closed_forms.txt`; these now resolve to `../non_axisymmetric/implementation_a`, `maps_A.json`, `runs_B/`, `jobs_B.txt` and `../regular_polygons/out_closed_forms.txt`. Command lines in docstrings and in `REPORT.md` refer to `derivation/` instead of the original working folder. `jobs_B.txt` also lists the six runs at $c=9$. |
 | `small_temperature/route_a/coefficients.py`, `verify_coefficients.py`, `extremal_axis.py` | Anchor writes and reads of angular_coefficients.json to each script’s resolved parent. |
 | `small_temperature/route_a/reconstruct.py` | Anchor solution_examples.json to the script directory. |
 | `small_temperature/route_b/lin_inner.py`, `lin_solve.py`, `fit_k2.py` | Anchor the intermediate lin_inner.pkl and the generated fit_results.pkl to the script directory. |

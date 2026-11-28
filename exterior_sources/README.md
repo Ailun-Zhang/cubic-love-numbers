@@ -1,6 +1,6 @@
 # Static exterior tides and the extremal Reissner–Nordström horizon
 
-Letter Eq. (5), SM S5 and the “Sources” row of Table S1 use the linear transfer, cubic exterior check and shell construction. SM S6 uses the logarithmic metric, field and curvature components below. The existence argument uses estimates in weighted spaces. The executable checks test the equations and examples used in that argument.
+Letter Eq. (3), SM S5 and the “Sources” row of Table S1 use the linear transfer, cubic exterior check and shell construction. SM S6 uses the logarithmic metric, field and curvature components below. The existence argument uses estimates in weighted spaces. The executable checks test the equations and examples used in that argument.
 
 In four-dimensional electrostatic Einstein–Maxwell theory, the level-four obstruction **is realized by actual small exterior solutions**. On a finite electrovacuum buffer one may prescribe two tidal moments for each harmonic of degree at least two, and one balanced dipolar moment. The resulting map onto the leading horizon quadrupole, dipole and octupole is a submersion at RN. Its cubic logarithmic coefficient is nonzero on an open dense set of these data. A family with three discrete rotation symmetries has exactly zero force vector and a nonzero coefficient. The buffer can be completed to an asymptotically flat exterior with smooth, compactly supported, individually chosen material stress and current satisfying the dominant energy condition on the stress. No equation of state for that matter is prescribed.
 
@@ -261,7 +261,7 @@ Use $M=Q=1$, $s=R_{\rm RN}-1>0$, $R=1+s$, $N_0=\Phi_0=s/R$, and the Killing time
 
 ### Weyl derivation and completeness
 
-For one axisymmetric seed write the metric as $-N^2dt^2+N^{-2}[e^{2\kappa}(ds^2+s^2d\theta^2)+s^2\sin^2\theta\,d\phi^2]$ and $A=\Phi\,dt$. Put $h=2/(N+\Phi)-1$ and $q=(\Phi-N)/(2-\Phi+N)$. The RN fields are $h_0=1/s,\ q_0=\kappa_0=0$. Substitution in Letter Eq. (6) gives
+For one axisymmetric seed write the metric as $-N^2dt^2+N^{-2}[e^{2\kappa}(ds^2+s^2d\theta^2)+s^2\sin^2\theta\,d\phi^2]$ and $A=\Phi\,dt$. Put $h=2/(N+\Phi)-1$ and $q=(\Phi-N)/(2-\Phi+N)$. The RN fields are $h_0=1/s,\ q_0=\kappa_0=0$. Substitution in Letter Eq. (4) gives
 $$
 \Delta_0\delta q=0,\qquad \Delta_0\delta h=-2\delta q/s^4 .
 $$

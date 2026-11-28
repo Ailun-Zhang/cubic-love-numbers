@@ -1,0 +1,38 @@
+{
+  "symbolic_residuals_against_equations_1_2_in_order_GNC_polar_fit": {
+    "M11": [
+      "0",
+      "0",
+      "0"
+    ],
+    "M21": [
+      "0",
+      "0",
+      "0"
+    ],
+    "M12": [
+      "0",
+      "0",
+      "0"
+    ],
+    "M22": [
+      "0",
+      "0",
+      "0"
+    ]
+  },
+  "two_sectoral_symbolic_residuals": [
+    0,
+    0
+  ],
+  "finite_polar_entries_checked_by_c": {
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "7": 28,
+    "8": 32,
+    "10": 40
+  }
+}

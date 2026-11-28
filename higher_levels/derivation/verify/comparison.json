@@ -1,0 +1,52 @@
+{
+  "positive_m_A_scalar_entries": {
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24
+  },
+  "B_run_count": 72,
+  "B_manifest_count": 72,
+  "B_runs_filenames_and_bytes_sha256": "5a0f466aad0cf0ec474f3c01033b38f2512ec9fb227e1516ae41bf2a6c74cd70",
+  "B_scalar_entries": {
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "7": 28,
+    "8": 32,
+    "9": 12
+  },
+  "A_B_overlap_scalar_entries": {
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24
+  },
+  "unique_matrix_entries_by_level": {
+    "2": 8,
+    "3": 12,
+    "4": 16,
+    "5": 20,
+    "6": 24,
+    "7": 28,
+    "8": 32,
+    "9": 12
+  },
+  "ngon_reference_N_checked": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "single_channel_c5_m5": [
+    "0",
+    "-4860/5831"
+  ],
+  "pending_B_runs": []
+}

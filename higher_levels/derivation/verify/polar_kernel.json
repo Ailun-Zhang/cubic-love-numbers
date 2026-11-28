@@ -1,0 +1,27 @@
+{
+  "admissible": "integer n>=4 for the claimed application",
+  "modes": {
+    "MP": {
+      "angular_degree": "n - 1",
+      "polar_lapse": "1",
+      "gnc_angular_metric_tf": "-4/(n*(n - 1))",
+      "gnc_F_rA": "(n + 1)/(n - 1)",
+      "r4_coefficients": [
+        "-1/3",
+        "5/3"
+      ],
+      "symbolic_indicial_rows_checked": 16
+    },
+    "second": {
+      "angular_degree": "n + 1",
+      "polar_lapse": "(1 - n)/(n + 2)",
+      "gnc_angular_metric_tf": "4/(n*(n + 2))",
+      "gnc_F_rA": "n/(n + 2)",
+      "r4_coefficients": [
+        "1/6",
+        "2/3"
+      ],
+      "symbolic_indicial_rows_checked": 16
+    }
+  }
+}

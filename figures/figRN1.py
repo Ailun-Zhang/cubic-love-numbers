@@ -3,9 +3,16 @@
 (a) Static tidal modes of extremal Reissner-Nordstrom on the (l, c) lattice: the Majumdar-Papapetrou tower c = l + 1 and
     the second tower c = l - 1. At level n (order r^n) the channels l = n - 1 and l = n + 1 have c = n. The level-3
     channels (l = 2, 4) cancel for all static tides; the level-4 channels (l = 3, 5) receive Q^2 D and Q^2 O.
-(b) Coefficient of r^4 log r in F_{mu nu}F^{mu nu} on the horizon sphere (Mollweide projection) for the tide
-    Q = P2(n3), O = sin(theta)^3 cos(3 phi), D = 0 (the equilateral triangle, Eq. (4)).
+(b) First logarithm for N equal masses at the vertices of a regular polygon in the equatorial plane, N = 3..7, and the
+    uniform ring. Coefficient of r^(N+1) log r in F_{mu nu}F^{mu nu} at unit amplitudes,
+        G_N = -4(N+2) [alpha_N + alpha_{N+2} ((2N+3) cos^2 th - 1)] sin^N th cos(N phi),
+    alpha_N = -18 N(N-1)(N-2)(N+3) / [(N+1)^2 (2N+1)(2N+3)^2],
+    alpha_{N+2} = -6 N(N-2)(N+3)(2N^2+8N+15) / [(N+1)^2 (2N+3)^2 (2N+5)],
+    exact for these N (../regular_polygons/); N = 3 is Eq. (2) of the Letter. Northern hemisphere seen
+    from above in the polar equal-area projection rho = sin(th/2)/sin(pi/4) (the southern hemisphere is its mirror
+    image), each map normalized to its maximum, dark curves the zeros, dots the directions of the masses.
 """
+from fractions import Fraction as Fr
 from math import pi
 from pathlib import Path
 
@@ -16,18 +23,17 @@ import numpy as np
 
 HERE = Path(__file__).resolve().parent
 import pubstyle
-from figcheck import check_and_save
 
 pubstyle.apply(8.0)
 P = pubstyle.PALETTE
 RED, BLUE, GREY = P["vermillion"], P["blue"], "#8C8C8C"
 FS = 7.3
 
-W, H = pubstyle.WIDTH["aps2"], 2.45
+W, H = pubstyle.WIDTH["aps2"], 2.05
 fig = plt.figure(figsize=(W, H))
 
 # ---------------- (a) the two towers and the resonant channels ----------------
-ax = fig.add_axes([0.062, 0.165, 0.335, 0.78])
+ax = fig.add_axes([0.062, 0.197, 0.335, 0.74])
 ax.set_xlim(-0.45, 5.55)
 ax.set_ylim(0.45, 5.45)
 ax.set_xticks(range(6))
@@ -68,31 +74,63 @@ for l in (3, 5):
 ax.text(5.5, 4.62, r"level 4: $1+1+2$", fontsize=FS, color=RED, ha="right", va="center")
 pubstyle.panel_label(ax, "a", x=-0.15, y=1.0)
 
-# ---------------- (b) the logarithm on the horizon sphere ----------------
-d = np.load(HERE / "level4_map.npz")
-lat, lon, coef = d["lat"], d["lon"], d["coefF2_tri"]
-axm = fig.add_axes([0.445, 0.08, 0.455, 0.84], projection="mollweide")
-vmax = 12.0
-pc = axm.pcolormesh(lon, lat, coef, cmap="RdBu_r", vmin=-vmax, vmax=vmax, shading="auto", rasterized=True)
-axm.contour(lon, lat, coef, levels=[0.0], colors="0.25", linewidths=0.5)
-axm.set_xticks(np.radians([-120, -60, 0, 60, 120]))
-axm.set_yticks(np.radians([-60, -30, 0, 30, 60]))
-axm.set_xticklabels([])
-axm.set_yticklabels([])
-axm.grid(True, color="0.55", lw=0.3, alpha=0.6)
-# directions of the three masses (equilateral triangle in the equatorial plane)
-for phi0 in (0.0, 2 * pi / 3, -2 * pi / 3):
-    axm.plot([phi0], [0.0], marker="o", ms=5.0, mfc="white", mec="black", mew=0.9, zorder=5)
-pubstyle.panel_label(axm, "b", x=-0.03, y=1.0)
 
-cax = fig.add_axes([0.925, 0.2, 0.012, 0.6])
-cb = fig.colorbar(pc, cax=cax, ticks=[-10, -5, 0, 5, 10])
-cb.ax.tick_params(labelsize=FS, length=2, width=0.5)
-cb.outline.set_linewidth(0.5)
-cb.set_label(r"$[F_{\mu\nu}F^{\mu\nu}]_{r^4\log r}$", fontsize=FS + 0.5, labelpad=2)
+# ---------------- (b) regular polygons: the first logarithm on the horizon ----------------
+def alphas(N):
+    aN = Fr(-18 * N * (N - 1) * (N - 2) * (N + 3), (N + 1) ** 2 * (2 * N + 1) * (2 * N + 3) ** 2)
+    aN2 = Fr(-6 * N * (N - 2) * (N + 3) * (2 * N * N + 8 * N + 15), (N + 1) ** 2 * (2 * N + 3) ** 2 * (2 * N + 5))
+    return aN, aN2
+
+
+EXACT = {3: (Fr(-1, 14), Fr(-19, 44)), 4: (Fr(-336, 3025), Fr(-26544, 39325)), 5: (Fr(-240, 1859), Fr(-140, 169)),
+         6: (Fr(-432, 3185), Fr(-3888, 4165)), 7: (Fr(-315, 2312), Fr(-88725, 87856))}
+assert all(alphas(N) == v for N, v in EXACT.items())     # closed forms = exact solver values
+
+
+def G(N, th, ph):
+    a, b = (float(x) for x in alphas(N))
+    return -4 * (N + 2) * (a + b * ((2 * N + 3) * np.cos(th) ** 2 - 1)) * np.sin(th) ** N * np.cos(N * ph)
+
+
+th = np.linspace(0, pi / 2, 181)
+ph = np.linspace(-pi, pi, 721)
+TH, PH = np.meshgrid(th, ph, indexing="ij")
+RHO = np.sin(TH / 2) / np.sin(pi / 4)          # polar equal-area projection, equator at rho = 1
+Xg, Yg = RHO * np.cos(PH), RHO * np.sin(PH)
+RM, LIM = 1.2, 1.3                             # radius of the mass dots, half-width of each map
+
+x0, x1, y0, y1 = 0.44, 0.995, 0.015, 0.985
+ncol, nrow = 3, 2
+cw, ch = (x1 - x0) / ncol, (y1 - y0) / nrow
+LABH = 0.105                                   # label strip at the top of each tile (figure fraction)
+for k, N in enumerate([3, 4, 5, 6, 7, "ring"]):
+    r, c = divmod(k, ncol)
+    top = y1 - r * ch
+    t = fig.add_axes([x0 + c * cw, top - ch, cw, ch - LABH])
+    t.set_aspect("equal")
+    t.set_xlim(-LIM, LIM)
+    t.set_ylim(-LIM, LIM)
+    t.axis("off")
+    if N == "ring":
+        t.add_patch(plt.Circle((0, 0), 1.0, fc="white", ec="black", lw=0.6, zorder=2))
+        t.add_patch(plt.Circle((0, 0), RM, fc="none", ec="0.35", lw=1.6, zorder=3))
+        lab = "uniform ring: analytic"
+    else:
+        Z = G(N, TH, PH)
+        Z = Z / np.max(np.abs(Z))
+        t.pcolormesh(Xg, Yg, Z, cmap="RdBu_r", vmin=-1, vmax=1, shading="gouraud", rasterized=True, zorder=1)
+        t.contour(Xg, Yg, Z, levels=[0.0], colors="0.25", linewidths=0.4, zorder=2)
+        t.add_patch(plt.Circle((0, 0), 1.0, fc="none", ec="black", lw=0.6, zorder=3))
+        for j in range(N):
+            phi = 2 * pi * j / N
+            t.plot([RM * np.cos(phi)], [RM * np.sin(phi)], marker="o", ms=3.0, mfc="0.12", mec="0.12", zorder=4)
+        lab = rf"$N={N}$:  $r^{{{N+1}}}\,\log r$"
+    fig.text(x0 + (c + 0.5) * cw, top - 0.01, lab, fontsize=FS, ha="center", va="top")
+fig.text(0.418, 0.985, "(b)", fontsize=9, fontweight="bold", ha="left", va="top")
+
 
 def check_and_save_mixed(fig, name, outdir):
-    """figcheck's text checks on the whole figure; its data-fill check only on Cartesian axes (not Mollweide)."""
+    """figcheck's text checks on the whole figure; its data-fill check only on axes with plotted lines."""
     import itertools
     outdir = Path(outdir)
     outdir.mkdir(parents=True, exist_ok=True)
@@ -118,7 +156,7 @@ def check_and_save_mixed(fig, name, outdir):
     fig.savefig(outdir / f"{name}.pdf", dpi=600)
     fig.savefig(outdir / f"{name}_300dpi.png", dpi=300)
     fig.savefig(outdir / f"{name}_600dpi.png", dpi=600)
-    rep = [f"figure {name}: size {fig.get_size_inches()} in", f"data fill per Cartesian axes: {fill}"]
+    rep = [f"figure {name}: size {fig.get_size_inches()} in", f"data fill per axes with lines: {fill}"]
     rep += problems or ["no automatic problems found"]
     (outdir / f"{name}_check.txt").write_text("\n".join(rep), encoding="utf-8")
     print("\n".join(rep))

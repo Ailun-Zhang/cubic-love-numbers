@@ -1,6 +1,6 @@
 # Induced moments at small temperature
 
-At charge one and fixed applied moments, both the lapse and electric potential have a degree-five cubic term $-(16/2205)\lambda_5 k^9\varrho^{-6}$, Eq. (8). The independent degree-one and degree-three responses already appear at $k^7$. SM S8 and Table S1 give the matching conventions and the comparison of methods.
+At charge one and fixed applied moments, both the lapse and electric potential have a degree-five cubic term $-(16/2205)\lambda_5 k^9\varrho^{-6}$, Eq. (6). The independent degree-one and degree-three responses already appear at $k^7$. SM S8 and Table S1 give the matching conventions and the comparison of methods.
 
 | Route | Calculation | Command from the route folder |
 |---|---|---|

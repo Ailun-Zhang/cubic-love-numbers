@@ -1,10 +1,10 @@
 # Matched static response at small temperature, route B
 
-Letter Eq. (8), SM S8 and Table S1 use the odd parts of the cubic dipole, octupole and degree-five multipole. This calculation matches regular near-horizon modes to decaying modes on extremal RN. Route A evaluates the moments directly on the full non-extremal background. The free-energy analysis below is additional to the Letter.
+Letter Eq. (6), SM S8 and Table S1 use the odd parts of the cubic dipole, octupole and degree-five multipole. This calculation matches regular near-horizon modes to decaying modes on extremal RN. Route A evaluates the moments directly on the full non-extremal background. The free-energy analysis below is additional to the Letter.
 
 ## Matching and gauge
 
-Units are $G=1$, charge $Q=1$, extremal radius 1, $s=\rho=r_{\rm areal}-M$, $k=\sqrt{M^2-Q^2}=2TS$ and $\theta=2\pi QT=k/Q$ to leading order. The harmonic data $\mathcal Q,\mathcal D,\mathcal O$ and the projections $H_j=\Pi_j(\mathcal Q^2)$ have the normalization of Letter Eq. (3). Inner products and squared norms use $d\Omega$ on the unit sphere.
+Units are $G=1$, charge $Q=1$, extremal radius 1, $s=\rho=r_{\rm areal}-M$, $k=\sqrt{M^2-Q^2}=2TS$ and $\theta=2\pi QT=k/Q$ to leading order. The harmonic data $\mathcal Q,\mathcal D,\mathcal O$ and the projections $H_j=\Pi_j(\mathcal Q^2)$ have the normalization of Letter Eq. (1). Inner products and squared norms use $d\Omega$ on the unit sphere.
 
 At $t=\rho/k$ the leading fields are $V_0=N_0^2=t^2-1$, $\Phi_0=t$ and $\bar g_0=dt^2+(t^2-1)d\Omega^2$. A level-$n$ field at order $k^n$ is a polynomial of degree at most $n$ in the absence of resonance. The regular MP-type modes have $\delta V=2(t^2-1)^2P_\ell'$, $\delta\Phi=t(t^2-1)P_\ell'$ and $\delta\bar g=0$. For the second tower the angular trace perturbation is $(t^2-1)P_\ell'Y$. In the combinations of definite $\mathfrak{sl}(2)$ Casimir, $c=\ell\pm1$, $\delta F^2=-4\partial_t\delta\Phi\propto P_c(t)$, checked at $\ell=1,2,3$. For $\ell=1$, $c=2$ is physical and $c=0$ is an angular diffeomorphism.
 
@@ -36,7 +36,7 @@ The MP decaying mode has $\delta h=m s^{-\ell-1}Y$, $\delta b=0$, $\delta F^2\si
 |---|---|---|
 | 1 | $\delta b=(\mu_1/36)\theta^7 s^{-2}$, hence $\delta\Phi-\delta N=(\mu_1/18)\theta^7s^{-2}$ | The relative displacement of the charge and mass centres gives the mass-centred electric dipole. QQD coefficients $(-160/63,40/9)$ and QQO $(80/63,-20/21)$ agree. For $\mathcal D=n_x,\mathcal Q=P_2(n_z)$ the coefficient is $-16/21$. |
 | 3 | $\delta h=-(\mu_3/90)\theta^7s^{-4}$ and the $c=4$ contribution is $\delta b=-(8/735)\lambda_3\theta^9s^{-4}$ | At order $k^7$, $N$ and $\Phi$ have common coefficient $D_7=\mu_3/90$. For QQD the coefficients at $j=(2,4)$ are $(64/147,-16/49)$, and for QQO at $j=(0,2,4)$ they are $(-8/7,93/49,44/49)$. At $k^9$, $E_9-N_9+(3/14)D_7=-(16/735)\lambda_3$. |
-| 5 | $\delta h=(16/2205)\lambda_5\theta^9s^{-6}$ | Both $\delta N$ and $\delta\Phi$ have coefficient $-(16/2205)\lambda_5$ at $k^9s^{-6}$, Eq. (8). |
+| 5 | $\delta h=(16/2205)\lambda_5\theta^9s^{-6}$ | Both $\delta N$ and $\delta\Phi$ have coefficient $-(16/2205)\lambda_5$ at $k^9s^{-6}$, Eq. (6). |
 
 For the triangle, $\mathcal Q=qP_2$, $\mathcal O=o\sin^3\vartheta\cos3\phi$, the results are $\lambda_3=-q^2\mathcal O/14$, $\lambda_5=-(19/44)q^2(9\cos^2\vartheta-1)\mathcal O$, $\mu_1=0$, $\mu_3=-(1620/49)q^2\mathcal O$. The three corresponding coefficients in $\delta h_3,\delta b_3,\delta h_5$ are $(18/49)q^2\mathcal O$, $(4/5145)q^2\mathcal O$ and $-(76/24255)q^2(9\cos^2\vartheta-1)\mathcal O$.
 

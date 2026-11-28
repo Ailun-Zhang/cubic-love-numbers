@@ -1,6 +1,6 @@
 # Cubic electrostatic tidal response of near-extremal RN
 
-Route A supports Letter Eq. (8), SM S8 and the “Small temperature” row of Table S1. A charging transformation of the full non-extremal solution gives the response exactly in $k$ at cubic tidal order. The tables give its expansion through $k^9$. Route B uses inner-region matching. The force-balance relation $MG_1=QE_1$ is exact at linear tidal order. With $Q=1$ and $D=E_1$, the equality $E_1-G_1=k^2D/2$ in SM S8 is its expansion through $k^2$.
+Route A supports Letter Eq. (6), SM S8 and the “Small temperature” row of Table S1. A charging transformation of the full non-extremal solution gives the response exactly in $k$ at cubic tidal order. The tables give its expansion through $k^9$. Route B uses inner-region matching. The force-balance relation $MG_1=QE_1$ is exact at linear tidal order. With $Q=1$ and $D=E_1$, the equality $E_1-G_1=k^2D/2$ in SM S8 is its expansion through $k^2$.
 
 The mass-centred, horizon-generated response first appears at third order in the tidal amplitude. For general data the physical electric dipole and both degree-three moments start at $k^7$. At degree five both moments are
 $$

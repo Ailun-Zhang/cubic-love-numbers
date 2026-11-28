@@ -1,0 +1,24 @@
+N=6: level-1 data A(1,0,0)=-1, A(1,2,0)=1; level-5 data A(6,+-6) = 1/20790; harmonics m = 0 mod 6
+level 1: D=2, unknowns=19, equations=56, rank=17, kernel dim=2 (l values [0, 2]; multiplicities [1, 1]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 2 lambda vanish)
+level 2: D=4, unknowns=37, equations=96, rank=35, kernel dim=2 (l values [1, 3]; multiplicities [1, 1]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 2: no logarithm (all 2 lambda vanish)
+level 3: D=6, unknowns=73, equations=184, rank=71, kernel dim=2 (l values [2, 4]; multiplicities [1, 1]), solvable without logs: True, max l of solution=6 [source 0.0s, operator 0.1s, solve 0.1s]
+   level 3: no logarithm (all 2 lambda vanish)
+level 4: D=8, unknowns=127, equations=316, rank=125, kernel dim=2 (l values [3, 5]; multiplicities [1, 1]), solvable without logs: True, max l of solution=8 [source 0.0s, operator 0.1s, solve 0.3s]
+   level 4: no logarithm (all 2 lambda vanish)
+level 5: D=10, unknowns=181, equations=448, rank=177, kernel dim=4 (l values [4, 6]; multiplicities [1, 3]), solvable without logs: True, max l of solution=10 [source 0.1s, operator 0.2s, solve 1.4s]
+   level 5: no logarithm (all 4 lambda vanish)
+level 6: D=12, unknowns=253, equations=624, rank=249, kernel dim=4 (l values [5, 7]; multiplicities [1, 3]), solvable without logs: True, max l of solution=12 [source 0.2s, operator 0.2s, solve 11.0s]
+   level 6: no logarithm (all 4 lambda vanish)
+level 7: D=14, unknowns=343, equations=844, rank=337, kernel dim=6 (l values [6, 8]; multiplicities [3, 3]), solvable without logs: False, max l of solution=14 [source 0.4s, operator 0.3s, solve 33.6s]
+   level 7: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^7 log r e_lm in a):
+      (6, -6): -8/1226225
+      (6, 6): -8/1226225
+      (8, -6): -144/20845825
+      (8, 6): -144/20845825
+level 7 nonzero lambda (B basis): {(6, -6): -8/1226225, (6, 6): -8/1226225, (8, -6): -144/20845825, (8, 6): -144/20845825}
+alpha_6 = -432/3185,  alpha_8 = -3888/4165
+F^2 log coefficient (B basis): {(6, -6): 256/1226225, (6, 6): 256/1226225, (8, -6): 4608/20845825, (8, 6): 4608/20845825}
+F^2 / a ratios per harmonic: {(6, -6): -32, (6, 6): -32, (8, -6): -32, (8, 6): -32}  (expected -4(n+1) = -32)
+total time 48s

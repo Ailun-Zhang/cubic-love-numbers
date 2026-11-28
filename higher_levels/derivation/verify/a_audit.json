@@ -1,0 +1,50 @@
+{
+  "full_polynomial_sha256": "8930cfc8cbf8894b70e569c62112ac96c304f6135abac3186849db85451ad9b5",
+  "levels_in_full_file": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "log_powers_in_full_file": [
+    1,
+    2,
+    3
+  ],
+  "total_polynomials": 336,
+  "total_nonzero_monomials": 77229,
+  "by_lowest_noncoaxial_level": {
+    "2": {
+      "compared_positive_m_entries": 8,
+      "nonzero_terms_both_m_signs": 14
+    },
+    "3": {
+      "compared_positive_m_entries": 12,
+      "nonzero_terms_both_m_signs": 20
+    },
+    "4": {
+      "compared_positive_m_entries": 16,
+      "nonzero_terms_both_m_signs": 26
+    },
+    "5": {
+      "compared_positive_m_entries": 20,
+      "nonzero_terms_both_m_signs": 30
+    },
+    "6": {
+      "compared_positive_m_entries": 24,
+      "nonzero_terms_both_m_signs": 38
+    }
+  },
+  "checks": [
+    "each monomial has stated weight, azimuth and odd amplitude degree",
+    "log-free through c+1 under full lower-level coaxial restriction",
+    "only q^2 times one level-c datum at c+2, both m signs",
+    "all log powers above one vanish under that restriction",
+    "no s, no level-(c+1) data, no mixed zonal lower-weight background terms",
+    "all positive and negative m values agree; positive m matches compact A"
+  ]
+}

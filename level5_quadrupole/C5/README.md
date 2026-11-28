@@ -2,7 +2,7 @@
 
 These calculations extend the pure-quadrupole result of SM S2 to the other free modes at level five. The numerical logs and compressed jet used for the separate coefficient and field-equation checks are the stored level-eight data of [implementation A](../../non_axisymmetric/implementation_a/solve.py), restricted to the coefficients through level five.
 
-Let $S=\Pi_2a_{3,0}$ and $T=\Pi_4a_{3,0}$ be the two independent projections of the ordinary $r^3$ coefficient of $a=\Phi/r$. The first is the level-three Majumdar–Papapetrou quadrupole. Write $U=\Pi_0a_{1,0}$, and use $Q,D,O$ for the three tidal potentials of Letter Eq. (3). All projections below use the unit round sphere and all products are pointwise. Let
+Let $S=\Pi_2a_{3,0}$ and $T=\Pi_4a_{3,0}$ be the two independent projections of the ordinary $r^3$ coefficient of $a=\Phi/r$. The first is the level-three Majumdar–Papapetrou quadrupole. Write $U=\Pi_0a_{1,0}$, and use $Q,D,O$ for the three tidal potentials of Letter Eq. (1). All projections below use the unit round sphere and all products are pointwise. Let
 
 $$
 H_k=\Pi_k(Q^2),\qquad J_k=\Pi_k(O^2),\qquad K_k=\Pi_k(DO).

@@ -1,6 +1,6 @@
 # Four-derivative terms
 
-Letter Eq. (7), SM S7 and Table S1 use $c_1(F^2)^2+c_2RFF+c_3(F\tilde F)^2$. The two electrostatic towers have zero first-order shift. The quadrupolar invariant acquires $(192/35)(20c_1+31c_2)\mathcal Qr^3\log r$. The octupole has $\kappa_3=-(10/21)(44c_1+67c_2)$ in horizon units.
+Letter Eq. (5), SM S7 and Table S1 use $c_1(F^2)^2+c_2RFF+c_3(F\tilde F)^2$. The two electrostatic towers have zero first-order shift. The quadrupolar invariant acquires $(192/35)(20c_1+31c_2)\mathcal Qr^3\log r$. The octupole has $\kappa_3=-(10/21)(44c_1+67c_2)$ in horizon units.
 
 | Route | Calculation | Command from the route folder |
 |---|---|---|

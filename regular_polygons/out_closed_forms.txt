@@ -1,0 +1,10 @@
+N=3: alpha_N -1/14 ok, alpha_N+2 -19/44 ok
+N=4: alpha_N -336/3025 ok, alpha_N+2 -26544/39325 ok
+N=5: alpha_N -240/1859 ok, alpha_N+2 -140/169 ok
+N=6: alpha_N -432/3185 ok, alpha_N+2 -3888/4165 ok
+N=7: alpha_N -315/2312 ok, alpha_N+2 -88725/87856 ok
+N=8: alpha_N -2464/18411 ok, alpha_N+2 -8096/7581 ok
+N=9: alpha_N -432/3325 ok, alpha_N+2 -4482/4025 ok
+N=10: alpha_N -56160/448063 ok, alpha_N+2 -73632/64009 ok
+at N = 2: 0 0
+large N: -9/4 /N and -3/2

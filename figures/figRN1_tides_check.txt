@@ -1,3 +1,3 @@
-figure figRN1_tides: size [7.   2.45] in
-data fill per Cartesian axes: {'axes0': (0.833, 0.8)}
+figure figRN1_tides: size [7.   2.05] in
+data fill per axes with lines: {'axes0': (0.833, 0.8), 'axes1': (0.692, 0.799), 'axes2': (0.923, 0.923), 'axes3': (0.835, 0.878), 'axes4': (0.923, 0.799), 'axes5': (0.877, 0.9)}
 no automatic problems found

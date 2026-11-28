@@ -1,6 +1,6 @@
 # Four-derivative Einstein–Maxwell theory and the extremal RN tidal resonance
 
-Route A supports Letter Eq. (7), SM S7 and the “Four-derivative terms” row of Table S1. Equations (1)–(15) below use local numbering, with $a=c_1$, $d=c_2$ and $b=c_3$. The secular equation gives both exponent shifts, and two radial calculations give the linear conversion for degrees two and three. The nonlinear pure-quartic example, radial flow and fourth-derivative crossover are additional results. The crossover plotted here concerns the fourth derivative of the invariant. SM S7 also compares the coefficients of the logarithms in the invariant itself.
+Route A supports Letter Eq. (5), SM S7 and the “Four-derivative terms” row of Table S1. Equations (1)–(15) below use local numbering, with $a=c_1$, $d=c_2$ and $b=c_3$. The secular equation gives both exponent shifts, and two radial calculations give the linear conversion for degrees two and three. The nonlinear pure-quartic example, radial flow and fourth-derivative crossover are additional results. The crossover plotted here concerns the fourth derivative of the invariant. SM S7 also compares the coefficients of the logarithms in the invariant itself.
 
 In four spacetime dimensions, both electrostatic towers retain their Einstein–Maxwell exponents to first order in all parity-even four-derivative coefficients. The level-four cubic resonance survives. At fixed multipole the exponents differ by two, which permits a second resonance once the radial variation of the spherical exterior is included.
 

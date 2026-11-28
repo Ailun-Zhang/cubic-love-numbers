@@ -189,7 +189,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
-| G01 | `figures` | `python -B level4_map.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. Eq. (4) map residual 6.7e-13; non-symmetric pole -80/33. | Pass |
+| G01 | `figures` | `python -B level4_map.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. Eq. (2) map residual 6.7e-13; non-symmetric pole -80/33. | Pass |
 | G02 | `figures` | `python -B check_examples.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. three example families agree within 3.2e-14. | Pass |
 | G03 | `figures` | `python -B figRN1.py` | 3.3 | 0 | `figRN1_tides.pdf` — PDF creation date only. `figRN1_tides_300dpi.png`, `figRN1_tides_600dpi.png`, `figRN1_tides_check.txt` — byte-identical. | Pass |
 | G04 | `figures` | `python -B figcheck.py` | 0.1 | 0 | No archived output file. import-only module; exercised by its record driver. | Pass |
@@ -200,3 +200,32 @@ The degree-six factorization checks 8,007 monomials cumulatively over degrees on
 In a separate symbolic comparison, substitution of the returned expressions into the two forms of $\kappa_2$, the NLED ratios at degrees 2–5 and the NLED characteristic polynomial gave exact zero residuals. For the kernel scan, integration of the real Legendre-derivative modes on $-1\le z\le1$ gave $-1/14$, $19(1-9z^2)/44$, $(1-5z^2)/7$ and $32\pi/1029$ after removing the stated angular factors. The weight-count differences at spins 4 and 6 were both 2.
 
 The unmodified route-B action file selects `lval=2`. The additional Weyl-coupling value quoted for degree five in its README was not rerun with a changed parameter. The NLED file checks the quartic electromagnetic coupling at degrees 2–5. SM S8 gives the cubic common-axis cancellation; higher tidal orders and an independent absolute free-energy normalization remain open.
+
+## Records added on 2026-11-27: higher levels, regular polygons and Fig. 1(b)
+
+Same conditions as above; every command run with `python -B` from the folder in its row.
+
+| ID | Folder | Command | Time (s) | Exit | Compared outputs |
+|---|---|---|---:|---:|---|
+| H1 | `higher_levels` | `python -B extract_maps_A.py` | 0.6 | 0 | identical: stdout and `out_maps_A.txt`, `maps_A.json` |
+| H2 | `higher_levels` | `python -B solver_B.py 4 2 mp` | 38.5 | 0 | `runs_B/c4_m2_mp.json` identical except the run time |
+| H3 | `higher_levels` | `python -B compare_A_B.py` | 0.3 | 0 | 22 maps agree with A; 39 maps injective |
+| H4 | `higher_levels` | `python -B check_closed_form_c9.py` | 0.3 | 0 | 12 entries at $c=9$ agree with the closed form |
+| H5 | `higher_levels` | `python -B level5_level3_data.py` | 465.4 | 0 | common factor $(t-1)^2(t+2)^2(2t+1)^2$ for $s=0$ and $s=-1$ |
+| D1 | `higher_levels/derivation` | `python -B derive_field/all_m.py` | 3.6 | 0 | identical: `derive_field/all_m.json` |
+| D2 | `higher_levels/derivation` | `python -B derive_field/check_recurrence.py` | 46.9 | 0 | identical: `derive_field/residual_checks.json` |
+| D3 | `higher_levels/derivation` | `python -B polar/quotient.py` | 8.6 | 0 | identical: `polar/polar_check.json` |
+| D4 | `higher_levels/derivation` | `python -B polar/quotient.py --finite` | 1.8 | 0 | identical: `polar/polar_finite.json` |
+| D5 | `higher_levels/derivation` | `python -B verify/symbolic_polar.py` | 6.9 | 0 | `verify/symbolic_polar.json` identical except the computation times |
+| D6 | `higher_levels/derivation` | `python -B verify/polar_kernel.py` | 0.5 | 0 | identical: `verify/polar_kernel.json` |
+| D7 | `higher_levels/derivation` | `python -B fit_entries/fit.py` | 0.4 | 0 | identical: `fit_entries/result.json` |
+| D8 | `higher_levels/derivation` | `python -B fit_entries/fit.py --test` | 0.4 | 0 | `fit_entries/held_out_checks.json` now also checks the 12 entries at $c=9$ (144 in total, all agree) |
+| D9 | `higher_levels/derivation` | `python -B verify/extract_a.py` | 0.5 | 0 | identical: `verify/a_extract.json`, `verify/a_audit.json` |
+| D10 | `higher_levels/derivation` | `python -B verify/compare.py --require-complete` | 0.1 | 0 | all 72 runs of `jobs_B.txt`; 152 distinct entries for $c=2,\ldots,9$ agree with the closed form |
+| D11 | `higher_levels/derivation` | `python -B check_identity.py` | 0.5 | 0 | identical: `identity_checks.json` |
+| P1 | `regular_polygons` | `python -B ngon_logs_A.py` | 1.5 | 0 | identical: stdout and `out_a_ngon.txt` |
+| P2 | `regular_polygons` | `python -B fit_closed_forms.py` | 0.5 | 0 | identical: stdout and `out_closed_forms.txt` |
+| P3 | `regular_polygons` | `python -B ngon_B.py 4` | 8.6 | 0 | `out_b_N4.txt`, `res_b_N4.json` identical except the run times |
+| F1 | `figures` | `python -B figRN1.py` | 7.8 | 0 | both PNGs identical to the Letter files; layout report without problems |
+
+The implementation-B runs in `runs_B/` took between 1 s ($c=3$) and 1340 s ($c=9$, $m=1$) each, and those of `regular_polygons` between 3 s ($N=3$) and 369 s ($N=10$).

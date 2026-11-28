@@ -1,0 +1,12 @@
+{
+  "mp": {
+    "generic_c_six_groups_of_16_zero_residuals": true,
+    "sQT_and_s2T_identically_absent_generic_c": true,
+    "integer_c_2_to_10_direct_raising_entries_including_m0": 108
+  },
+  "black": {
+    "generic_c_six_groups_of_16_zero_residuals": true,
+    "sQT_and_s2T_identically_absent_generic_c": true,
+    "integer_c_2_to_10_direct_raising_entries_including_m0": 144
+  }
+}

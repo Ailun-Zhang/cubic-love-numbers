@@ -1,0 +1,30 @@
+N=9: level-1 data A(1,0,0)=-1, A(1,2,0)=1; level-8 data A(9,+-9) = 1/68918850; harmonics m = 0 mod 9
+level 1: D=2, unknowns=19, equations=56, rank=17, kernel dim=2 (l values [0, 2]; multiplicities [1, 1]), solvable without logs: True, max l of solution=2 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 1: no logarithm (all 2 lambda vanish)
+level 2: D=4, unknowns=37, equations=96, rank=35, kernel dim=2 (l values [1, 3]; multiplicities [1, 1]), solvable without logs: True, max l of solution=4 [source 0.0s, operator 0.0s, solve 0.0s]
+   level 2: no logarithm (all 2 lambda vanish)
+level 3: D=6, unknowns=55, equations=140, rank=53, kernel dim=2 (l values [2, 4]; multiplicities [1, 1]), solvable without logs: True, max l of solution=6 [source 0.0s, operator 0.0s, solve 0.1s]
+   level 3: no logarithm (all 2 lambda vanish)
+level 4: D=8, unknowns=73, equations=184, rank=71, kernel dim=2 (l values [3, 5]; multiplicities [1, 1]), solvable without logs: True, max l of solution=8 [source 0.0s, operator 0.1s, solve 0.2s]
+   level 4: no logarithm (all 2 lambda vanish)
+level 5: D=10, unknowns=127, equations=316, rank=125, kernel dim=2 (l values [4, 6]; multiplicities [1, 1]), solvable without logs: True, max l of solution=10 [source 0.1s, operator 0.1s, solve 0.5s]
+   level 5: no logarithm (all 2 lambda vanish)
+level 6: D=12, unknowns=181, equations=448, rank=179, kernel dim=2 (l values [5, 7]; multiplicities [1, 1]), solvable without logs: True, max l of solution=12 [source 0.2s, operator 0.2s, solve 3.1s]
+   level 6: no logarithm (all 2 lambda vanish)
+level 7: D=14, unknowns=235, equations=580, rank=233, kernel dim=2 (l values [6, 8]; multiplicities [1, 1]), solvable without logs: True, max l of solution=14 [source 0.3s, operator 0.2s, solve 10.9s]
+   level 7: no logarithm (all 2 lambda vanish)
+level 8: D=16, unknowns=289, equations=712, rank=285, kernel dim=4 (l values [7, 9]; multiplicities [1, 3]), solvable without logs: True, max l of solution=16 [source 0.5s, operator 0.3s, solve 18.6s]
+   level 8: no logarithm (all 4 lambda vanish)
+level 9: D=18, unknowns=361, equations=888, rank=357, kernel dim=4 (l values [8, 10]; multiplicities [1, 3]), solvable without logs: True, max l of solution=18 [source 0.9s, operator 0.3s, solve 56.5s]
+   level 9: no logarithm (all 4 lambda vanish)
+level 10: D=20, unknowns=451, equations=1108, rank=445, kernel dim=6 (l values [9, 11]; multiplicities [3, 3]), solvable without logs: False, max l of solution=20 [source 1.5s, operator 0.4s, solve 124.6s]
+   level 10: LOGARITHM FORCED; lambda_(l,m) (coefficient of r^10 log r e_lm in a):
+      (9, -9): -8/4243614375
+      (9, 9): -8/4243614375
+      (11, -9): -166/97603130625
+      (11, 9): -166/97603130625
+level 10 nonzero lambda (B basis): {(9, -9): -8/4243614375, (9, 9): -8/4243614375, (11, -9): -166/97603130625, (11, 9): -166/97603130625}
+alpha_9 = -432/3325,  alpha_11 = -4482/4025
+F^2 log coefficient (B basis): {(9, -9): 32/385783125, (9, 9): 32/385783125, (11, -9): 664/8873011875, (11, 9): 664/8873011875}
+F^2 / a ratios per harmonic: {(9, -9): -44, (9, 9): -44, (11, -9): -44, (11, 9): -44}  (expected -4(n+1) = -44)
+total time 220s

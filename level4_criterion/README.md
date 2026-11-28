@@ -1,10 +1,10 @@
 # The level-four criterion
 
-For a real, nonzero, traceless symmetric quadrupole $S$, Letter Eq. (3) defines a linear map $V_1\oplus V_3\to V_3\oplus V_5$ in $(\mathcal D,\mathcal O)$, with $\mathcal Q=\boldsymbol n^\mathsf{T}S\boldsymbol n$ held fixed. SM S3 proves that the map is injective for three distinct eigenvalues. At a repeated eigenvalue its kernel consists of the dipole and octupole about the symmetry axis. Table S1 lists the singular-value and intermediate-formula checks.
+For a real, nonzero, traceless symmetric quadrupole $S$, Letter Eq. (1) defines a linear map $V_1\oplus V_3\to V_3\oplus V_5$ in $(\mathcal D,\mathcal O)$, with $\mathcal Q=\boldsymbol n^\mathsf{T}S\boldsymbol n$ held fixed. SM S3 proves that the map is injective for three distinct eigenvalues. At a repeated eigenvalue its kernel consists of the dipole and octupole about the symmetry axis. Table S1 lists the singular-value and intermediate-formula checks.
 
 `check_criterion.py` fits real harmonics through degree 8 at 4000 points (seed 1). It checks the formula for $\lambda_3(\mathcal D=z)$ and the ranks of the two diagonal blocks. `check_criterion2.py` uses degree 9 and 5000 points (seed 7) to check $H_0,H_2$, both alternative expressions for $L_5$, $L_{3D}$, the $xyz$ sector and the two-column sector matrix.
 
-`kernel_scan.py` constructs all 18 rows and 10 columns of Eq. (3) in real $L^2(d\Omega)$-orthonormal bases. It integrates products by 16-point Gauss–Legendre quadrature in $z=\cos\theta$ and 32 equally spaced azimuths. The singular values below are divided by their largest value. A relative threshold of $10^{-10}$ defines the numerical rank. The two-dimensional right nullspace is checked by its orthogonal projector, independently of how the SVD orders its null vectors.
+`kernel_scan.py` constructs all 18 rows and 10 columns of Eq. (1) in real $L^2(d\Omega)$-orthonormal bases. It integrates products by 16-point Gauss–Legendre quadrature in $z=\cos\theta$ and 32 equally spaced azimuths. The singular values below are divided by their largest value. A relative threshold of $10^{-10}$ defines the numerical rank. The two-dimensional right nullspace is checked by its orthogonal projector, independently of how the SVD orders its null vectors.
 
 | $\mathcal Q$ | Normalized singular values | Rank |
 |---|---|---:|
@@ -16,7 +16,7 @@ The two specified spectra reproduce the original numerical values to all three d
 
 Weight multiplicities are counted by enumerating multisets of the five weights $-2,-1,0,1,2$. The multiplicity of $V_j$ is the difference of the weight counts at $j$ and $j+1$. This gives $V_0+V_2+V_4$ for $\mathrm{Sym}^2 V_2$ and $V_0+V_2+V_3+V_4+V_6$ for $\mathrm{Sym}^3 V_2$ (SM S1). In $\mathrm{Sym}^5 V_2$ the nonzero multiplicities at $j=(0,2,3,4,5,6,7,8,10)$ are $(1,2,1,2,1,2,1,1,1)$. Both level-five channels therefore occur twice (SM S2).
 
-The last check projects the exact Legendre derivatives at fixed azimuthal number $m$ using the polynomial weight $(1-z^2)^m$. For $\mathcal Q=P_2(z)$ the triangle has $\lambda_3=-\mathcal O/14$ and $\lambda_5=(19/44)(1-9z^2)\mathcal O$ with $\mathcal O=\sin^3\theta\cos3\phi$. For $\mathcal D=x\sin\beta$, $\mathcal O=0$, it gives $\lambda_3=-(5z^2-1)x\sin\beta/7$, $\lambda_5=0$ and $\int\lambda_3^2d\Omega=(32\pi/1029)\sin^2\beta$. Both identities agree with the original numerical record. The first is the input to Letter Eq. (4).
+The last check projects the exact Legendre derivatives at fixed azimuthal number $m$ using the polynomial weight $(1-z^2)^m$. For $\mathcal Q=P_2(z)$ the triangle has $\lambda_3=-\mathcal O/14$ and $\lambda_5=(19/44)(1-9z^2)\mathcal O$ with $\mathcal O=\sin^3\theta\cos3\phi$. For $\mathcal D=x\sin\beta$, $\mathcal O=0$, it gives $\lambda_3=-(5z^2-1)x\sin\beta/7$, $\lambda_5=0$ and $\int\lambda_3^2d\Omega=(32\pi/1029)\sin^2\beta$. Both identities agree with the original numerical record. The first is the input to Letter Eq. (2).
 
 ## Commands and expected outputs
 
