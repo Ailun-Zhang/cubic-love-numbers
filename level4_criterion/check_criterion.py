@@ -1,4 +1,4 @@
-"""Numerical check of two formulas used in the End Matter proof of the level-four criterion.
+"""Numerical check of two formulas used in the proof of the level-four criterion (SM S3).
 
 lambda_3 = Pi_3[ D(-20/21 H2 + 5/7 H4) + O(15/28 H2 - 55/126 H4) ],  lambda_5 = Pi_5[ O(-57/22 H2 + 1235/396 H4) ],
 H_k = Pi_k(Q^2), with Q = mu1 x^2 + mu2 y^2 + mu3 z^2 (mu1+mu2+mu3 = 0) on the unit sphere.

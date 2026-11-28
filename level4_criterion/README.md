@@ -1,6 +1,6 @@
 # The level-four criterion
 
-For a real, nonzero, traceless symmetric quadrupole $S$, Letter Eq. (3) defines a linear map $V_1\oplus V_3\to V_3\oplus V_5$ in $(\mathcal D,\mathcal O)$, with $\mathcal Q=\boldsymbol n^\mathsf{T}S\boldsymbol n$ held fixed. Appendix B and SM S3 prove that the map is injective for three distinct eigenvalues. At a repeated eigenvalue its kernel consists of the dipole and octupole about the symmetry axis. Table S1 lists the singular-value and intermediate-formula checks.
+For a real, nonzero, traceless symmetric quadrupole $S$, Letter Eq. (3) defines a linear map $V_1\oplus V_3\to V_3\oplus V_5$ in $(\mathcal D,\mathcal O)$, with $\mathcal Q=\boldsymbol n^\mathsf{T}S\boldsymbol n$ held fixed. SM S3 proves that the map is injective for three distinct eigenvalues. At a repeated eigenvalue its kernel consists of the dipole and octupole about the symmetry axis. Table S1 lists the singular-value and intermediate-formula checks.
 
 `check_criterion.py` fits real harmonics through degree 8 at 4000 points (seed 1). It checks the formula for $\lambda_3(\mathcal D=z)$ and the ranks of the two diagonal blocks. `check_criterion2.py` uses degree 9 and 5000 points (seed 7) to check $H_0,H_2$, both alternative expressions for $L_5$, $L_{3D}$, the $xyz$ sector and the two-column sector matrix.
 
