@@ -34,7 +34,7 @@ In the Gaussian null computations $M=Q=1$ and "level $n$" is the coefficient of 
 ## Layout
 
 ```text
-extremal-rn-tides/
+cubic-love-numbers/
 ├── near_horizon_series/   Gaussian-null series for tides with a common axis and scalar controls
 ├── weyl_recursion/        two exact Weyl-coordinate recursions
 ├── factorization/         two matrix factorization checks

@@ -37,8 +37,8 @@ Every folder has its own `README.md`. At the top level, [`REPRODUCING.md`](REPRO
 ## Quick start
 
 ```sh
-git clone https://github.com/Ailun-Zhang/extremal-rn-tides.git
-cd extremal-rn-tides
+git clone https://github.com/Ailun-Zhang/cubic-love-numbers.git
+cd cubic-love-numbers
 python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
 python -I make_manifest.py --check                  # every file matches MANIFEST.sha256
@@ -80,7 +80,7 @@ If you use the code or data, please cite the Letter and this repository; [`CITAT
   title   = {Horizon Resonances Give Black Holes Cubic {Love} Numbers: code and data},
   version = {1.0.0},
   year    = {2026},
-  url     = {https://github.com/Ailun-Zhang/extremal-rn-tides}
+  url     = {https://github.com/Ailun-Zhang/cubic-love-numbers}
 }
 ```
 

@@ -8,8 +8,8 @@ abstract: >-
   independent reimplementations of the key results.
 version: 1.0.0
 license: MIT
-repository-code: "https://github.com/Ailun-Zhang/extremal-rn-tides"
-url: "https://github.com/Ailun-Zhang/extremal-rn-tides"
+repository-code: "https://github.com/Ailun-Zhang/cubic-love-numbers"
+url: "https://github.com/Ailun-Zhang/cubic-love-numbers"
 # doi: 10.5281/zenodo.XXXXXXX   (placeholder: add the DOI minted by Zenodo for the first GitHub release)
 authors:
   - family-names: Zhang
