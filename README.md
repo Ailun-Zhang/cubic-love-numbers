@@ -8,7 +8,7 @@ Reproducibility package for the Letter
 
 The calculations give the cancellation at level three, the two level-four logarithms and their common-axis criterion, the equilateral-triangle Maxwell invariant, the level-five obstruction from a pure quadrupole, which no level-three data cancel, and the first obstruction of the lowest non-coaxial multipole at every level, with the regular polygons as examples. They check the analytic common-axis solution by near-horizon series, Weyl recursions, matrix factorization and convergence. The exterior records connect the horizon data to applied moments and give the regularity of the fields. Two further pairs of calculations give the four-derivative linear logarithm and the induced multipoles at small temperature. The scalar coupling provides a control for integrability.
 
-The companion paper *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* has a [separate repository](https://github.com/Ailun-Zhang/horizon-resonances).
+The companion paper *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* (A. Zhang and Y. Zhou, [arXiv:2611.39093](https://arxiv.org/abs/2611.39093)) has a [separate repository](https://github.com/Ailun-Zhang/horizon-resonances).
 
 Run each command from the directory in its row. Python 3.12.13 with `-B` allows imports from that directory. Symbolic checks also use Wolfram Language 15.0.0. The package pins, measured timings, output comparisons and path changes are in [requirements.txt](requirements.txt), [SMOKE_TESTS.md](SMOKE_TESTS.md) and [PATCHES.md](PATCHES.md). From the root of an archived release, `python -I make_manifest.py --check` verifies `MANIFEST.sha256`.
 
