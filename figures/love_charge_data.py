@@ -1,4 +1,4 @@
-"""Exact data for Fig. 2 of the Letter: the cubic response of a black hole of mass M and charge Q to three equal neutral
+"""Exact data for Fig. 4 of the Letter: the cubic response of a black hole of mass M and charge Q to three equal neutral
 masses on a triangle, from Schwarzschild to extremality.
 
 Tide: quadrupole G2 q(n) and octupole G3 o(n) of the lapse, q = P2(cos th), o = sin^3 th cos 3 phi, and no growing

@@ -1,6 +1,6 @@
 # Cubic Love numbers at every charge
 
-Letter Eqs. (6) and (7), Fig. 2, SM S8 (Eqs. S28–S34) and the "Cubic Love numbers" row of Table S1.
+Letter Eqs. (6) and (7), Figs. 3 and 4, SM S8 (Eqs. S28–S34) and the "Cubic Love numbers" row of Table S1.
 
 A Möbius transformation of the two potentials $\Phi\pm N$ maps a Schwarzschild black hole of mass $k=\sqrt{M^2-Q^2}$, with gravitational and electric tides, to Reissner–Nordström with mass $M$ and charge $Q$ and keeps the quotient three-metric. The cubic couplings of the Schwarzschild problem are rational numbers that do not depend on $k$, so they give the response at every charge. The scripts take these couplings from [route A](../route_a/README.md) (`response.seed_kernel`) and assemble the response. An independent calculation of the Schwarzschild values is in [`../schwarzschild_check`](../schwarzschild_check/README.md).
 
@@ -11,7 +11,7 @@ Run from this folder. Each command reproduces its stored output file (`<script>_
 | Command | Check | Time |
 |---|---|---|
 | `python -B verify_text_numbers.py` | Recomputes the numbers of Eq. (6) of the Letter and of SM S8: Eqs. (S28), (S29), (S31), (S32) and (S34), the coefficient $448/1287$ of arXiv:2611.25059, the two examples, the dipole terms and the charging map. Ends with `37 of 37 checks passed`. | 3 s |
-| `python -B verify_fig2_and_couplings.py` | Recomputes the numbers of Eq. (7) of the Letter, of the paragraph on the worldline couplings in SM S8 and of Eq. (S33), the polynomials behind Fig. 2, and checks the statements of its caption. Ends with `19 of 19 checks passed`. | 1 s |
+| `python -B verify_charge_response_and_couplings.py` | Recomputes the numbers of Eq. (7) of the Letter, of the paragraph on the worldline couplings in SM S8 and of Eq. (S33), the polynomials behind Fig. 4, and checks the statements of its caption. Ends with `19 of 19 checks passed`. | 1 s |
 | `python -B eft_matching.py` | Matching to the worldline effective theory, Eq. (S30): the two couplings of three octupoles, which are those of arXiv:2611.25059; the three couplings of two quadrupoles and two octupoles; the quadrupole induced by one quadrupole and two octupoles from the same three couplings; no response for a common axis. | 1 s |
 | `python -B all_charge.py` | The six couplings of two quadrupoles and an octupole in the channels $\ell=3$ and $5$ for the triangle and the half-turn configuration; the exact moments of second-tower tides at any charge, compared with the expansion of route A at $Q=1$; the general angular maps, fitted on random harmonics and checked on further ones. | 2 s |
 | `python -B all_charge_extra.py` | The maps of second-tower tides at any charge; no response to three quadrupoles; the two couplings of the octupole sector, fixed by the complex octupole of arXiv:2611.25059 and by the axisymmetric octupole. | 2 s |
@@ -22,9 +22,9 @@ Run from this folder. Each command reproduces its stored output file (`<script>_
 
 With $t=\varrho/k$ and $\varrho$ the areal radius minus $M$, the regular linear modes around Schwarzschild are $\delta\log N=g_\ell T_\ell(t)Y$ and $\delta\Phi=e_\ell(t-1)P_\ell'(t)Y/(\ell p_\ell)$, where $T_\ell=(t^2-1)P_\ell''/[\ell(\ell-1)p_\ell]$ and $p_\ell=2^{-\ell}\binom{2\ell}{\ell}$. The growing moments $G_\ell$, $E_\ell$ of the lapse and of the electric potential of Reissner–Nordström correspond to $g_\ell=k^{\ell-1}(MG_\ell-QE_\ell)$ and $e_\ell=k^{\ell-1}(ME_\ell-QG_\ell)$.
 
-At third order the solution regular at the horizon grows as $L^G_\ell t^\ell\log t$ in $\delta\log N$ and $L^E_\ell t^\ell\log t$ in $\delta\Phi$ and contains the decaying harmonics $R_{\ell2}L^G_\ell t^{-\ell-1}$ and $R_{\ell1}L^E_\ell t^{-\ell-1}$. The outputs call the first "log" and the second "tail". Coefficients multiply the stated angular function itself, with no normalization of the harmonics.
+At third order the solution regular at the horizon grows as $L^G_\ell t^\ell\log t$ in $\delta\log N$ and $L^E_\ell t^\ell\log t$ in $\delta\Phi$ and contains the decaying harmonics $R_{\ell2}L^G_\ell t^{-\ell-1}$ and $R_{\ell1}L^E_\ell t^{-\ell-1}$. The outputs call the first "log" and the second "tail". Coefficients multiply the stated angular function itself, with no normalization of the harmonics. For $\delta\log N$ the regular solution is $L^G_\ell\,\partial_\nu T_\nu$ at $\nu=\ell$; Fig. 3 of the Letter shows it for $\ell=3$ together with its tail and its tail-free part ([`../../figures`](../../figures/README.md)).
 
-In the worldline theory the tidal tensors are $E_L=-\partial_LU$ with $U=\log N$ in the weak field, a term $\int d\tau\,\mathcal L(E)$ of the action induces the moments $I_L=\ell!\,\partial\mathcal L/\partial E_L$, and their field is $U=-\frac{(2\ell-1)!!}{\ell!}I_Ln^L/r^{\ell+1}$, as in arXiv:2611.25059.
+In the worldline theory the tidal tensors are $E_L=-\partial_LU$ with $U=\log N$ in the weak field, a term $\int d\tau\,\mathcal L(E)$ of the action induces the moments $I_L=\ell!\,\partial\mathcal L/\partial E_L$, and their field is $U=-\frac{(2\ell-1)!!}{\ell!}I_Ln^L/\varrho^{\ell+1}$, as in arXiv:2611.25059.
 
 ## Results
 
@@ -47,4 +47,4 @@ $$
 
 Tides with a common axis probe only $30\kappa_1+14\kappa_2+5\kappa_3$, which vanishes.
 
-For second-tower tides ($E_\ell=-G_\ell$) at any charge, the $2^5$-pole parts of the lapse and of the electric potential are $-\tfrac{2}{24255}(M+Q)^3(7M+4Q,\ 4M+7Q)\,\lambda_5\,k^9\varrho^{-6}$, which is Eq. (6) of the Letter. For three equal neutral masses on a triangle the octupole and $2^5$-pole parts are those of Eq. (S33), the curves of Fig. 2. All couplings vanish for tides with a common axis.
+For second-tower tides ($E_\ell=-G_\ell$) at any charge, the $2^5$-pole parts of the lapse and of the electric potential are $-\tfrac{2}{24255}(M+Q)^3(7M+4Q,\ 4M+7Q)\,\lambda_5\,k^9\varrho^{-6}$, which is Eq. (6) of the Letter. For three equal neutral masses on a triangle the octupole and $2^5$-pole parts are those of Eq. (S33), the curves of Fig. 4. All couplings vanish for tides with a common axis.

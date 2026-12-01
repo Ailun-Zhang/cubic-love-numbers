@@ -1,0 +1,3 @@
+figure figRN2_polygons: size [7.         1.40783784] in
+15 text items checked
+no automatic problems found

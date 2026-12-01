@@ -1,3 +1,0 @@
-figure figRN2_love: size [3.375 2.42 ] in
-data fill per axes: {'axes0': (1.0, 0.83)}
-no automatic problems found

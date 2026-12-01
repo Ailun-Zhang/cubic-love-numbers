@@ -1,13 +1,13 @@
-"""Numbers added to the Letter and to Sec. S8 of the Supplemental Material with the worldline couplings and Fig. 2:
+"""Numbers added to the Letter and to Sec. S8 of the Supplemental Material with the worldline couplings and Fig. 4:
 recomputed from the cubic couplings of route A and compared with the values printed in the text.
 
   Letter Eq. (7):   (kappa_1, kappa_2, kappa_3) = (64/1002375) (18, -35, -10), and 30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
   SM, paragraph "Worldline couplings": k_a = -16/2413125, k_b = 32/289575; the fourth contraction is (-1/2, 2, 1)
       times the three of Eq. (7); reciprocity (the quadrupole induced by one quadrupole and two octupoles)
-  SM Eq. (S33) and Fig. 2: the response to three neutral masses on a triangle at every charge
-  Fig. 2 and its caption: values at Q = 0, decrease with the charge, orders k^7 and k^9 at extremality
+  SM Eq. (S33) and Fig. 4: the response to three neutral masses on a triangle at every charge
+  Fig. 4 and its caption: values at Q = 0, decrease with the charge, orders k^7 and k^9 at extremality
 
-Run from this folder:  python -B verify_fig2_and_couplings.py
+Run from this folder:  python -B verify_charge_response_and_couplings.py
 """
 import json
 import os
@@ -76,7 +76,7 @@ for l, h in ((3, octu), (5, test5)):
     check(f"SM Eq. (S33), l = {l}, lapse", N, sp.expand(TEXT[l][0]))
     check(f"SM Eq. (S33), l = {l}, potential", P, sp.expand(TEXT[l][1]))
     d = fig[f"l{l}"]
-    check(f"data of Fig. 2, l = {l}", sp.Matrix([N.coeff(M, 4), N.coeff(M, 2).coeff(Qc, 2), N.coeff(Qc, 4),
+    check(f"data of Fig. 4, l = {l}", sp.Matrix([N.coeff(M, 4), N.coeff(M, 2).coeff(Qc, 2), N.coeff(Qc, 4),
                                                 P.coeff(M, 3).coeff(Qc, 1), P.coeff(M, 1).coeff(Qc, 3)]),
           sp.Matrix([Rat(s) for s in d["N"] + d["P"]]))
 
@@ -85,7 +85,7 @@ R32, R52 = R.legendre_ratio(3, "G"), R.legendre_ratio(5, "G")
 check("Q = 0, l = 3: R_32 * 392/165", calN[3].subs({M: 1, Qc: 0}), R32*Rat(392, 165))
 check("Q = 0, l = 5: R_52 * 392/715", calN[5].subs({M: 1, Qc: 0}), R52*Rat(392, 715))
 
-# Fig. 2: at fixed M the lapse moments decrease monotonically with the charge and vanish as k^7 and k^9
+# Fig. 4: at fixed M the lapse moments decrease monotonically with the charge and vanish as k^7 and k^9
 q = sp.Symbol("q", positive=True)
 for l in (3, 5):
     poly = calN[l].subs({M: 1, Qc: q})
@@ -94,14 +94,14 @@ for l in (3, 5):
     bracket = sp.expand((1 - q*q)*sp.diff(poly, q) - (l + 4)*q*poly)
     roots = [r for r in sp.Poly(bracket/q, q).nroots() if abs(sp.im(r)) < 1e-12 and 0 < sp.re(r) < 1]
     neg = (bracket/q).subs(q, Rat(1, 2)) < 0
-    check(f"Fig. 2, l = {l}: the lapse moment decreases from Q = 0 to Q = M", int(len(roots) == 0 and bool(neg)), 1)
-    check(f"Fig. 2, l = {l}: nonzero polynomial at Q = M, so the moment vanishes as k^{l + 4}", int(poly.subs(q, 1) != 0), 1)
+    check(f"Fig. 4, l = {l}: the lapse moment decreases from Q = 0 to Q = M", int(len(roots) == 0 and bool(neg)), 1)
+    check(f"Fig. 4, l = {l}: nonzero polynomial at Q = M, so the moment vanishes as k^{l + 4}", int(poly.subs(q, 1) != 0), 1)
 pmax = {}
 for l in (3, 5):
     Pq = TEXT[l][1].subs({M: 1, Qc: q})*(1 - q*q)**Rat(l + 4, 2)/calN[l].subs({M: 1, Qc: 0})
     crit = sp.nsolve(sp.diff(Pq, q), q, 0.3)
     pmax[l] = (float(crit), float(Pq.subs(q, crit)))
-print(f"     potential curves of Fig. 2: maximum {pmax[3][1]:.3f} at Q/M = {pmax[3][0]:.3f} (l = 3), "
+print(f"     potential curves of Fig. 4: maximum {pmax[3][1]:.3f} at Q/M = {pmax[3][0]:.3f} (l = 3), "
       f"{pmax[5][1]:.3f} at Q/M = {pmax[5][0]:.3f} (l = 5), in units of the lapse moment at Q = 0")
 
 print(f"\n{sum(checks)} of {len(checks)} checks passed")

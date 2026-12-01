@@ -20,16 +20,16 @@ ok   common axis: the contractions are proportional to (30, 14, 5)
 ok   30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
 ok   SM Eq. (S33), l = 3, lapse
 ok   SM Eq. (S33), l = 3, potential
-ok   data of Fig. 2, l = 3
+ok   data of Fig. 4, l = 3
 ok   SM Eq. (S33), l = 5, lapse
 ok   SM Eq. (S33), l = 5, potential
-ok   data of Fig. 2, l = 5
+ok   data of Fig. 4, l = 5
 ok   Q = 0, l = 3: R_32 * 392/165
 ok   Q = 0, l = 5: R_52 * 392/715
-ok   Fig. 2, l = 3: the lapse moment decreases from Q = 0 to Q = M
-ok   Fig. 2, l = 3: nonzero polynomial at Q = M, so the moment vanishes as k^7
-ok   Fig. 2, l = 5: the lapse moment decreases from Q = 0 to Q = M
-ok   Fig. 2, l = 5: nonzero polynomial at Q = M, so the moment vanishes as k^9
-     potential curves of Fig. 2: maximum 0.316 at Q/M = 0.360 (l = 3), 0.320 at Q/M = 0.314 (l = 5), in units of the lapse moment at Q = 0
+ok   Fig. 4, l = 3: the lapse moment decreases from Q = 0 to Q = M
+ok   Fig. 4, l = 3: nonzero polynomial at Q = M, so the moment vanishes as k^7
+ok   Fig. 4, l = 5: the lapse moment decreases from Q = 0 to Q = M
+ok   Fig. 4, l = 5: nonzero polynomial at Q = M, so the moment vanishes as k^9
+     potential curves of Fig. 4: maximum 0.316 at Q/M = 0.360 (l = 3), 0.320 at Q/M = 0.314 (l = 5), in units of the lapse moment at Q = 0
 
 19 of 19 checks passed

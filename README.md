@@ -20,12 +20,12 @@ The companion paper, *Horizon resonances, near-extremal thermodynamics and singu
 |---|---|---|
 | [`non_axisymmetric/`](non_axisymmetric/) | Two independent solvers for static tides without symmetry: the cancellation at level three and the logarithms at level four | Eqs. (1) and (2), SM S1–S2 |
 | [`level4_criterion/`](level4_criterion/) | The criterion: the level-four logarithms vanish only for tides with a common axis | SM S3 |
-| [`level5_quadrupole/`](level5_quadrupole/), [`higher_levels/`](higher_levels/), [`regular_polygons/`](regular_polygons/) | Logarithms beyond level four: a pure quadrupole, the lowest non-coaxial multipole at every level, and masses on a regular polygon | SM S2–S3, Fig. 1(b) |
+| [`level5_quadrupole/`](level5_quadrupole/), [`higher_levels/`](higher_levels/), [`regular_polygons/`](regular_polygons/) | Logarithms beyond level four: a pure quadrupole, the lowest non-coaxial multipole at every level, and masses on a regular polygon | SM S2–S3, Fig. 2 |
 | [`near_horizon_series/`](near_horizon_series/), [`weyl_recursion/`](weyl_recursion/), [`factorization/`](factorization/), [`convergence/`](convergence/) | Tides with a common axis: no logarithm at any order, checked by four methods | Eq. (4), SM S4 |
 | [`exterior_sources/`](exterior_sources/) | The matter that produces the tides, the map from applied moments to horizon data, and the regularity of the fields | Eq. (3), SM S5–S6 |
 | [`four_derivative_eft/`](four_derivative_eft/), [`scalar_control/`](scalar_control/) | Four-derivative corrections and a scalar coupling, both of which break integrability | Eq. (5), SM S7 |
-| [`away_from_extremality/`](away_from_extremality/) | The cubic Love numbers at every charge, their Schwarzschild limit with an independent check, the worldline couplings, and the expansion near extremality | Eqs. (6) and (7), Fig. 2, SM S8 |
-| [`figures/`](figures/) | Figs. 1 and 2 and their data | Figs. 1 and 2 |
+| [`away_from_extremality/`](away_from_extremality/) | The cubic Love numbers at every charge, their Schwarzschild limit with an independent check, the worldline couplings, and the expansion near extremality | Eqs. (6) and (7), Figs. 3 and 4, SM S8 |
+| [`figures/`](figures/) | The four figures and their data | Figs. 1–4 |
 
 Every folder has its own `README.md`. At the top level, [`REPRODUCING.md`](REPRODUCING.md) maps each result of the Letter and SM to its script, command and expected output; [`SMOKE_TESTS.md`](SMOKE_TESTS.md) lists the commands run from this copy with their times; [`PATCHES.md`](PATCHES.md) lists the edits made to the original records; and `MANIFEST.sha256` holds the SHA-256 of every file.
 

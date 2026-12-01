@@ -243,19 +243,21 @@ The folder `small_temperature/` was renamed `away_from_extremality/`. The rows o
 | L5 | `away_from_extremality/every_charge` | `python -B mixed_shapes.py` | 0.9 | 0 | `mixed_shapes_output.txt` — byte-identical. | Pass |
 | L6 | `away_from_extremality/schwarzschild_check` | `python -B compute.py --shift-check` | 8.5 | 0 | `compute_output.txt` — byte-identical. $L=1792/1287$ for the calibration; $392/165$, $392/715$, $896/1485$, $-1568/6435$ and zero for the common axis; all eight field equations have zero residual. | Pass |
 
-## Records added on 2026-12-01: worldline couplings and Fig. 2
+## Records added on 2026-12-01: worldline couplings and Figs. 1–4
 
-The equations of SM S8 were renumbered when the matching to the worldline couplings was added, so `verify_text_numbers.py` now carries the new numbers in three comments and two printed labels; the other four earlier scripts of `every_charge` and their outputs are unchanged. Fig. 1(b) now shows $N=3,\ldots,6$ between a single companion and the uniform ring. Each command below was run twice from this copy on 2026-12-01 with the same settings, and the second run reproduced the stored output.
+The equations of SM S8 were renumbered when the matching to the worldline couplings was added, so `verify_text_numbers.py` now carries the new numbers in three comments and two printed labels; the other four earlier scripts of `every_charge` and their outputs are unchanged. The former Fig. 1 of the Letter became Figs. 1 and 2, drawn by `figRN1_towers.py` and `figRN2_polygons.py`, which replace `figRN1.py` of the rows G03 and F1 above; Fig. 2 also shows one and two masses. Figs. 3 and 4 are new. Each command below was run twice from this copy on 2026-12-01 with the same settings, and the second run reproduced the stored output.
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
-| W1 | `away_from_extremality/every_charge` | `python -B verify_text_numbers.py` | 3.0 | 0 | `verify_text_numbers_output.txt` — byte-identical. 37 of 37 checks passed. | Pass |
-| W2 | `away_from_extremality/every_charge` | `python -B all_charge.py` | 2.0 | 0 | `all_charge_output.txt` — byte-identical. | Pass |
+| W1 | `away_from_extremality/every_charge` | `python -B verify_text_numbers.py` | 2.9 | 0 | `verify_text_numbers_output.txt` — byte-identical. 37 of 37 checks passed. | Pass |
+| W2 | `away_from_extremality/every_charge` | `python -B all_charge.py` | 2.1 | 0 | `all_charge_output.txt` — byte-identical. | Pass |
 | W3 | `away_from_extremality/every_charge` | `python -B all_charge_extra.py` | 1.6 | 0 | `all_charge_extra_output.txt` — byte-identical. | Pass |
-| W4 | `away_from_extremality/every_charge` | `python -B channels.py` | 2.7 | 0 | `channels_output.txt` — byte-identical. | Pass |
+| W4 | `away_from_extremality/every_charge` | `python -B channels.py` | 2.9 | 0 | `channels_output.txt` — byte-identical. | Pass |
 | W5 | `away_from_extremality/every_charge` | `python -B mixed_shapes.py` | 0.9 | 0 | `mixed_shapes_output.txt` — byte-identical. | Pass |
-| W6 | `away_from_extremality/every_charge` | `python -B eft_matching.py` | 1.2 | 0 | `eft_matching_output.txt` — byte-identical. $k_a=-16/2413125$ and $k_b=32/289575$; $(\kappa_1,\kappa_2,\kappa_3)=\frac{64}{1002375}(18,-35,-10)$; the induced quadrupole agrees exactly; zero for a common axis. | Pass |
-| W7 | `away_from_extremality/every_charge` | `python -B verify_fig2_and_couplings.py` | 1.2 | 0 | `verify_fig2_and_couplings_output.txt` — byte-identical. 19 of 19 checks passed. | Pass |
+| W6 | `away_from_extremality/every_charge` | `python -B eft_matching.py` | 1.1 | 0 | `eft_matching_output.txt` — byte-identical. $k_a=-16/2413125$ and $k_b=32/289575$; $(\kappa_1,\kappa_2,\kappa_3)=\frac{64}{1002375}(18,-35,-10)$; the induced quadrupole agrees exactly; zero for a common axis. | Pass |
+| W7 | `away_from_extremality/every_charge` | `python -B verify_charge_response_and_couplings.py` | 1.3 | 0 | `verify_charge_response_and_couplings_output.txt` — byte-identical. 19 of 19 checks passed. | Pass |
 | W8 | `figures` | `python -B love_charge_data.py` | 0.6 | 0 | `love_charge.json` — byte-identical, and identical to the file used for the Letter. | Pass |
-| W9 | `figures` | `python -B figRN2.py` | 0.8 | 0 | `figRN2_love_300dpi.png`, `figRN2_love_600dpi.png`, `figRN2_love_check.txt` — identical to the Letter files; layout report without problems. `figRN2_love.pdf` — creation date only. | Pass |
-| W10 | `figures` | `python -B figRN1.py` | 4.9 | 0 | `figRN1_tides_300dpi.png`, `figRN1_tides_600dpi.png`, `figRN1_tides_check.txt` — identical to the Letter files; layout report without problems. `figRN1_tides.pdf` — creation date only. | Pass |
+| W9 | `figures` | `python -B figRN1_towers.py` | 0.7 | 0 | `figRN1_towers_300dpi.png`, `figRN1_towers_600dpi.png`, `figRN1_towers_check.txt` — identical to the Letter files; layout report without problems. `figRN1_towers.pdf` — creation date only. | Pass |
+| W10 | `figures` | `python -B figRN2_polygons.py` | 5.4 | 0 | `figRN2_polygons_300dpi.png`, `figRN2_polygons_600dpi.png`, `figRN2_polygons_check.txt` — identical to the Letter files; layout report without problems. `figRN2_polygons.pdf` — creation date only. | Pass |
+| W11 | `figures` | `python -B figRN3_regularity.py` | 1.8 | 0 | `figRN3_regularity_300dpi.png`, `figRN3_regularity_600dpi.png`, `figRN3_regularity_check.txt` — identical to the Letter files; layout report without problems. `figRN3_regularity.pdf` — creation date only. | Pass |
+| W12 | `figures` | `python -B figRN4_love.py` | 0.7 | 0 | `figRN4_love_300dpi.png`, `figRN4_love_600dpi.png`, `figRN4_love_check.txt` — identical to the Letter files; layout report without problems. `figRN4_love.pdf` — creation date only. | Pass |
