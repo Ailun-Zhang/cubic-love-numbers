@@ -3,8 +3,8 @@
 (a) Static tidal modes of extremal Reissner-Nordstrom on the (l, c) lattice: the Majumdar-Papapetrou tower c = l + 1 and
     the second tower c = l - 1. At level n (order r^n) the channels l = n - 1 and l = n + 1 have c = n. The level-3
     channels (l = 2, 4) cancel for all static tides; the level-4 channels (l = 3, 5) receive Q^2 D and Q^2 O.
-(b) First logarithm for N equal masses at the vertices of a regular polygon in the equatorial plane, N = 3..7, and the
-    uniform ring. Coefficient of r^(N+1) log r in F_{mu nu}F^{mu nu} at unit amplitudes,
+(b) First logarithm for N equal masses at the vertices of a regular polygon in the equatorial plane, N = 3..6, between
+    the two cases with a common axis, a single companion and the uniform ring, for which the horizon stays analytic. Coefficient of r^(N+1) log r in F_{mu nu}F^{mu nu} at unit amplitudes,
         G_N = -4(N+2) [alpha_N + alpha_{N+2} ((2N+3) cos^2 th - 1)] sin^N th cos(N phi),
     alpha_N = -18 N(N-1)(N-2)(N+3) / [(N+1)^2 (2N+1)(2N+3)^2],
     alpha_{N+2} = -6 N(N-2)(N+3)(2N^2+8N+15) / [(N+1)^2 (2N+3)^2 (2N+5)],
@@ -103,7 +103,7 @@ x0, x1, y0, y1 = 0.44, 0.995, 0.015, 0.985
 ncol, nrow = 3, 2
 cw, ch = (x1 - x0) / ncol, (y1 - y0) / nrow
 LABH = 0.105                                   # label strip at the top of each tile (figure fraction)
-for k, N in enumerate([3, 4, 5, 6, 7, "ring"]):
+for k, N in enumerate(["one", 3, 4, 5, 6, "ring"]):
     r, c = divmod(k, ncol)
     top = y1 - r * ch
     t = fig.add_axes([x0 + c * cw, top - ch, cw, ch - LABH])
@@ -111,7 +111,11 @@ for k, N in enumerate([3, 4, 5, 6, 7, "ring"]):
     t.set_xlim(-LIM, LIM)
     t.set_ylim(-LIM, LIM)
     t.axis("off")
-    if N == "ring":
+    if N == "one":
+        t.add_patch(plt.Circle((0, 0), 1.0, fc="white", ec="black", lw=0.6, zorder=2))
+        t.scatter([RM], [0.0], s=9.0, c="0.12", edgecolors="0.12", linewidths=1.0, zorder=4)   # a marker, not a data line
+        lab = "one companion: analytic"
+    elif N == "ring":
         t.add_patch(plt.Circle((0, 0), 1.0, fc="white", ec="black", lw=0.6, zorder=2))
         t.add_patch(plt.Circle((0, 0), RM, fc="none", ec="0.35", lw=1.6, zorder=3))
         lab = "uniform ring: analytic"

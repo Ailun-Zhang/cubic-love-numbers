@@ -23,8 +23,8 @@ ok   second tower: L_3^G + L_3^E = (1/8) k^4 (M+Q)^3 lambda_3
 ok   Letter Eq. (6), lapse: -(2/24255)(7M+4Q) lambda_5
 ok   Letter Eq. (6), potential: -(2/24255)(4M+7Q) lambda_5
 ok   old Eq. (6) at M=Q=1: -(16/2205)
-ok   Eq. (S31), lapse
-ok   Eq. (S31), potential (M and Q exchanged)
+ok   Eq. (S32), lapse
+ok   Eq. (S32), potential (M and Q exchanged)
 ok   triangle and half-turn k^7 coefficients (-18/49, -16/147)
 ok   dipole part at l=3, lapse: (64/147, -16/49)
 ok   dipole part at l=3, potential: (64/147, -16/49)

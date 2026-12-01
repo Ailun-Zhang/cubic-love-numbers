@@ -1,14 +1,14 @@
-# Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons: code and data
+# Horizon Resonances Give Black Holes Cubic Love Numbers: code and data
 
 Code and data for the Letter
 
-> **Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons**
+> **Horizon Resonances Give Black Holes Cubic Love Numbers**
 >
 > Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics)
 >
 > arXiv: *number to be assigned*
 
-Static tides of an extremal Reissner–Nordström black hole decay toward the horizon with integer exponents, so the deformed horizon was expected to stay smooth. The Letter shows that nonlinear couplings decide the question. For a nonzero quadrupole tide the horizon is smooth if and only if the tide has a common symmetry axis. Otherwise the Maxwell invariant acquires a term $r^n\log r$, with $r$ an affine distance from the horizon and $n=4$ for generic tides. Away from extremality the same couplings are nonzero cubic Love numbers at every charge, down to Schwarzschild.
+Static Love numbers of black holes vanish in linear theory, and static tides of an extremal Reissner–Nordström black hole decay toward the horizon with integer exponents, so the deformed horizon was expected to stay smooth. The Letter shows that one resonance at third order in the tide changes both. Away from extremality, regularity at the horizon generates cubic Love numbers at every charge, down to Schwarzschild. At extremality the Maxwell invariant acquires a term $r^n\log r$, with $r$ an affine distance from the horizon and $n=4$ for generic tides, unless the tide has a common symmetry axis, as the static tide of a single companion does; the horizon is then real-analytic.
 
 This repository holds the calculations behind these statements: scripts, stored outputs and run logs, with independent implementations of the main results. Equation, section and figure numbers refer to the arXiv version of the Letter and its Supplemental Material (SM).
 
@@ -24,8 +24,8 @@ The companion paper, *Horizon resonances, near-extremal thermodynamics and singu
 | [`near_horizon_series/`](near_horizon_series/), [`weyl_recursion/`](weyl_recursion/), [`factorization/`](factorization/), [`convergence/`](convergence/) | Tides with a common axis: no logarithm at any order, checked by four methods | Eq. (4), SM S4 |
 | [`exterior_sources/`](exterior_sources/) | The matter that produces the tides, the map from applied moments to horizon data, and the regularity of the fields | Eq. (3), SM S5–S6 |
 | [`four_derivative_eft/`](four_derivative_eft/), [`scalar_control/`](scalar_control/) | Four-derivative corrections and a scalar coupling, both of which break integrability | Eq. (5), SM S7 |
-| [`away_from_extremality/`](away_from_extremality/) | The cubic response at every charge, its Schwarzschild limit with an independent check, and the expansion near extremality | Eq. (6), SM S8 |
-| [`figures/`](figures/) | Fig. 1 and its data | Fig. 1 |
+| [`away_from_extremality/`](away_from_extremality/) | The cubic Love numbers at every charge, their Schwarzschild limit with an independent check, the worldline couplings, and the expansion near extremality | Eqs. (6) and (7), Fig. 2, SM S8 |
+| [`figures/`](figures/) | Figs. 1 and 2 and their data | Figs. 1 and 2 |
 
 Every folder has its own `README.md`. At the top level, [`REPRODUCING.md`](REPRODUCING.md) maps each result of the Letter and SM to its script, command and expected output; [`SMOKE_TESTS.md`](SMOKE_TESTS.md) lists the commands run from this copy with their times; [`PATCHES.md`](PATCHES.md) lists the edits made to the original records; and `MANIFEST.sha256` holds the SHA-256 of every file.
 
@@ -68,16 +68,16 @@ The code and data are released under the MIT License ([`LICENSE`](LICENSE)).
 If you use the code or data, please cite the Letter and this repository; [`CITATION.cff`](CITATION.cff) has the same information in machine-readable form.
 
 ```bibtex
-@article{Zhang2026NonlinearTides,
+@article{Zhang2026CubicLove,
   author = {Zhang, Alan},
-  title  = {Nonlinear Tides Break the Smoothness of Extremal {Reissner-Nordstr{\"o}m} Horizons},
+  title  = {Horizon Resonances Give Black Holes Cubic {Love} Numbers},
   year   = {2026},
   note   = {arXiv number to be assigned}
 }
 
-@software{Zhang2026NonlinearTidesCode,
+@software{Zhang2026CubicLoveCode,
   author  = {Zhang, Alan},
-  title   = {Nonlinear Tides Break the Smoothness of Extremal {Reissner-Nordstr{\"o}m} Horizons: code and data},
+  title   = {Horizon Resonances Give Black Holes Cubic {Love} Numbers: code and data},
   version = {1.0.0},
   year    = {2026},
   url     = {https://github.com/Ailun-Zhang/extremal-rn-tides}

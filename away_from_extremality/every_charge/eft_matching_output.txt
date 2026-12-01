@@ -1,0 +1,12 @@
+pairing identity <A(n)B(n)> = l!/(2l+1)!! A_L B_L: checked for l = 2, 3
+octupole sector: {'k_a': -16/2413125, 'k_b': 32/289575}   expected k_a = -16/2413125, k_b = 32/289575: True
+   50 k_a + 3 k_b = 0    3150 k_b = 448/1287 (c = 448/1287)
+rank of the four contractions O1..O4 on random data: 3  null vector: [1/2, -2, -1, 1]
+mixed sector, from the octupole induced by two quadrupoles and an octupole:
+   kappa_1 = 128/111375 = 1.149270e-03
+   kappa_2 = -448/200475 = -2.234693e-03
+   kappa_3 = -128/200475 = -6.384836e-04
+reciprocity (quadrupole induced by q, o, o with the same couplings): largest mismatch 0
+common axis: O_a(P2,P2;P3,P3) = [540, 252, 90]   sum kappa_a O_a = 0
+   induced octupole and quadrupole on the axis: 0 0
+log map of the channel l = 3 from the three values of the independent calculation: [224/33, -140/11, -112/27]   ours: [224/33, -140/11, -112/27]

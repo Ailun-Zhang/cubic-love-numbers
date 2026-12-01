@@ -1,0 +1,35 @@
+pairing identity <A(n)B(n)> = l!/(2l+1)!! A_L B_L: checked for l = 2, 3
+octupole sector: {'k_a': -16/2413125, 'k_b': 32/289575}   expected k_a = -16/2413125, k_b = 32/289575: True
+   50 k_a + 3 k_b = 0    3150 k_b = 448/1287 (c = 448/1287)
+rank of the four contractions O1..O4 on random data: 3  null vector: [1/2, -2, -1, 1]
+mixed sector, from the octupole induced by two quadrupoles and an octupole:
+   kappa_1 = 128/111375 = 1.149270e-03
+   kappa_2 = -448/200475 = -2.234693e-03
+   kappa_3 = -128/200475 = -6.384836e-04
+reciprocity (quadrupole induced by q, o, o with the same couplings): largest mismatch 0
+common axis: O_a(P2,P2;P3,P3) = [540, 252, 90]   sum kappa_a O_a = 0
+   induced octupole and quadrupole on the axis: 0 0
+log map of the channel l = 3 from the three values of the independent calculation: [224/33, -140/11, -112/27]   ours: [224/33, -140/11, -112/27]
+
+ok   k_a = -16/2413125 (octupole sector, value of arXiv:2611.25059)
+ok   k_b = 32/289575 (octupole sector, value of arXiv:2611.25059)
+ok   Letter Eq. (7): kappa = (64/1002375) (18, -35, -10)
+ok   fourth contraction = (-1/2, 2, 1) times the three of Eq. (7)
+ok   reciprocity: the quadrupole induced by (q, o, o) from the same couplings
+ok   common axis: the contractions are proportional to (30, 14, 5)
+ok   30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
+ok   SM Eq. (S33), l = 3, lapse
+ok   SM Eq. (S33), l = 3, potential
+ok   data of Fig. 2, l = 3
+ok   SM Eq. (S33), l = 5, lapse
+ok   SM Eq. (S33), l = 5, potential
+ok   data of Fig. 2, l = 5
+ok   Q = 0, l = 3: R_32 * 392/165
+ok   Q = 0, l = 5: R_52 * 392/715
+ok   Fig. 2, l = 3: the lapse moment decreases from Q = 0 to Q = M
+ok   Fig. 2, l = 3: nonzero polynomial at Q = M, so the moment vanishes as k^7
+ok   Fig. 2, l = 5: the lapse moment decreases from Q = 0 to Q = M
+ok   Fig. 2, l = 5: nonzero polynomial at Q = M, so the moment vanishes as k^9
+     potential curves of Fig. 2: maximum 0.316 at Q/M = 0.360 (l = 3), 0.320 at Q/M = 0.314 (l = 5), in units of the lapse moment at Q = 0
+
+19 of 19 checks passed

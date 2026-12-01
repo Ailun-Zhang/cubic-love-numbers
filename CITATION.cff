@@ -1,12 +1,11 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the Letter (preferred-citation) and this repository."
 type: software
-title: "Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons: Code and Data"
+title: "Horizon Resonances Give Black Holes Cubic Love Numbers: Code and Data"
 abstract: >-
-  Reproducibility package for the Letter "Nonlinear Tides Break the
-  Smoothness of Extremal Reissner-Nordström Horizons": scripts, stored
-  outputs and run logs for its computed results, with independent
-  reimplementations of the key results.
+  Reproducibility package for the Letter "Horizon Resonances Give Black Holes Cubic Love Numbers":
+  scripts, stored outputs and run logs for its computed results, with
+  independent reimplementations of the key results.
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/Ailun-Zhang/extremal-rn-tides"
@@ -24,9 +23,10 @@ keywords:
   - horizon regularity
   - Einstein-Maxwell theory
   - Love numbers
+  - worldline effective theory
 preferred-citation:
   type: article
-  title: "Nonlinear Tides Break the Smoothness of Extremal Reissner-Nordström Horizons"
+  title: "Horizon Resonances Give Black Holes Cubic Love Numbers"
   authors:
     - family-names: Zhang
       given-names: Alan

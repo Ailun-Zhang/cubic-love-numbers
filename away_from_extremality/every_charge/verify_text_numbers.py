@@ -121,7 +121,7 @@ check("three gravitational quadrupoles: no response in l=4", R.seed_kernel((4, "
 o1 = rand_comb(oct_basis)
 check("three gravitational octupoles: no response in l=5", R.seed_kernel((5, "G", rand_comb(five_basis)), ((3, "G", o1),)*3), 0)
 
-# any charge, Eq. (S30)
+# any charge, Eq. (S31)
 ints = []
 for c, (target, kinds, same) in zip(maps5, COMBOS):
     Rl = R52 if target == "G" else R51
@@ -139,7 +139,7 @@ check("second tower: L_5^E = -L_5^G", sp.Matrix(LE5), -sp.Matrix(LG5))
 LG3 = [sum(amp[o_]*maps3[i][j]/R32 for i, o_ in enumerate(order[:3])) for j in range(3)]
 LE3 = [sum(amp[o_]*maps3[i + 3][j]/R31 for i, o_ in enumerate(order[3:])) for j in range(3)]
 check("second tower: L_3^G + L_3^E = (1/8) k^4 (M+Q)^3 lambda_3", sp.Matrix(LG3) + sp.Matrix(LE3), sp.Matrix([v/8 for v in lam3]))
-# moments: Eq. (6) of the Letter and Eq. (S31)
+# moments: Eq. (6) of the Letter and Eq. (S32)
 N5 = [sp.factor(M*R52*a + Qc*R51*b_) for a, b_ in zip(LG5, LE5)]
 P5 = [sp.factor(Qc*R52*a + M*R51*b_) for a, b_ in zip(LG5, LE5)]
 check("Letter Eq. (6), lapse: -(2/24255)(7M+4Q) lambda_5", sp.Matrix(N5), sp.Matrix([-Rat(2, 24255)*(7*M + 4*Qc)*v for v in lam5]))
@@ -148,8 +148,8 @@ check("old Eq. (6) at M=Q=1: -(16/2205)", -Rat(2, 24255)*8*11, -Rat(16, 2205))
 N3 = [sp.factor(M*R32*a + Qc*R31*b_) for a, b_ in zip(LG3, LE3)]
 P3m = [sp.factor(Qc*R32*a + M*R31*b_) for a, b_ in zip(LG3, LE3)]
 exp3 = [-(5*M + 2*Qc)/49, (67*M + 26*Qc)/392, 11*(19*M + 8*Qc)/2646]
-check("Eq. (S31), lapse", sp.Matrix(N3), sp.Matrix(exp3))
-check("Eq. (S31), potential (M and Q exchanged)", sp.Matrix(P3m), sp.Matrix([e.subs({M: Qc, Qc: M}, simultaneous=True) for e in exp3]))
+check("Eq. (S32), lapse", sp.Matrix(N3), sp.Matrix(exp3))
+check("Eq. (S32), potential (M and Q exchanged)", sp.Matrix(P3m), sp.Matrix([e.subs({M: Qc, Qc: M}, simultaneous=True) for e in exp3]))
 check("triangle and half-turn k^7 coefficients (-18/49, -16/147)",
       sp.Matrix([8*(Rat(-7, 49)*Rat(1, 5) + Rat(93, 392)*Rat(2, 7)*Rat(-1, 3) + Rat(297, 2646)*Rat(18, 35)*Rat(1, 11)), 0]),
       sp.Matrix([Rat(-18, 49), 0]))

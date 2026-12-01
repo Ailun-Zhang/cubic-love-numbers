@@ -21,8 +21,9 @@ Run each command from the folder named in its row. Python 3.12.13 was used, with
 | Horizon regularity, SM S6 | [exterior_sources](exterior_sources/README.md) | `python -B regularity_check.py` | Nine angular coefficients match the independent solution. The curvature contains $-6T_{AB}r^2\log r$ and the scalar contains $-20(\lambda_3+\lambda_5)r^4\log r$. |
 | Four-derivative terms, Eq. (5), SM S7 and Table S1 | [route A](four_derivative_eft/route_a/README.md), [route B](four_derivative_eft/route_b/README.md) | `wolframscript -file verify_eft.wl`, `wolframscript -file eft_linear_log_action.wl` | Zero first-order exponent shifts. $\kappa_2=-24(20c_1+31c_2)/35$ gives $192(20c_1+31c_2)\mathcal Q/35$ in the Maxwell invariant. |
 | Scalar control, SM S7 | `near_horizon_series`, `scalar_control` | `python -B kappaF.py`, `python -B weyl_series.py` | Independent radial expansions give the invariant ratio $-24/5$. |
-| Response away from extremality, Eq. (6), SM S8 and Table S1 | [every charge](away_from_extremality/every_charge/README.md), [route A](away_from_extremality/route_a/README.md), [route B](away_from_extremality/route_b/README.md), [independent check](away_from_extremality/schwarzschild_check/README.md) | `python -B verify_text_numbers.py`, `python -B verify_coefficients.py`, `python -B fit_k2.py`, `python -B compute.py --shift-check` | 37 numbers of the Letter and SM S8 recomputed, including Eq. (6) at every charge and the coefficient $448/1287$ of arXiv:2611.25059; 87 exact projections; the two gauge-corrected forms of the $k^7$ coefficients; for Schwarzschild, the coefficients $392/165$, $392/715$, $896/1485$ and $-1568/6435$ of Eq. (S29) from the independent calculation. |
+| Cubic Love numbers, Eqs. (6) and (7), SM S8 and Table S1 | [every charge](away_from_extremality/every_charge/README.md), [route A](away_from_extremality/route_a/README.md), [route B](away_from_extremality/route_b/README.md), [independent check](away_from_extremality/schwarzschild_check/README.md) | `python -B verify_text_numbers.py`, `python -B verify_fig2_and_couplings.py`, `python -B verify_coefficients.py`, `python -B fit_k2.py`, `python -B compute.py --shift-check` | 37 numbers of the Letter and SM S8 recomputed, including Eq. (6) at every charge and the coefficient $448/1287$ of arXiv:2611.25059; 19 further numbers, including the worldline couplings of Eq. (7), the two octupolar couplings of arXiv:2611.25059 and the polynomials of Eq. (S33); 87 exact projections; the two gauge-corrected forms of the $k^7$ coefficients; for Schwarzschild, the coefficients $392/165$, $392/715$, $896/1485$ and $-1568/6435$ of Eq. (S29) from the independent calculation. |
 | Fig. 1, towers and resonant channels (“Static tides”), regular polygons in (b) | [figures](figures/README.md) | `python -B figRN1.py` | `figRN1_tides.pdf`, 300- and 600-dpi PNGs and the layout check; the closed forms are checked against the exact values. |
+| Fig. 2, cubic response from Schwarzschild to extremality, Eq. (S33) | [figures](figures/README.md) | `python -B love_charge_data.py`, `python -B figRN2.py` | `love_charge.json` with the four exact polynomials; `figRN2_love.pdf`, 300- and 600-dpi PNGs and the layout check. |
 
 ## Notation
 
@@ -52,9 +53,9 @@ extremal-rn-tides/
 ├── away_from_extremality/
 │   ├── route_a/              non-extremal solution at cubic tidal order, exact in k
 │   ├── route_b/              matched expansion in the inner radial variable
-│   ├── every_charge/         response for any mass and charge, and for Schwarzschild
+│   ├── every_charge/         response for any mass and charge, Schwarzschild values, worldline couplings
 │   └── schwarzschild_check/  independent third-order solution of the vacuum equations
-└── figures/              Letter Fig. 1, plotting modules and angular data
+└── figures/              Letter Figs. 1 and 2, plotting modules and data
 ```
 
 ## Near-horizon series in Gaussian null coordinates (`near_horizon_series/`)
@@ -143,8 +144,8 @@ At first order the static exponents retain their Einstein–Maxwell values. A se
 
 ## Away from extremality (`away_from_extremality/`)
 
-The cubic response is exact in $k=\sqrt{M^2-Q^2}$ and holds at every charge. A Möbius transformation of the potentials $\Phi\pm N$ charges a Schwarzschild solution of mass $k$ and keeps the quotient three-metric, so one set of rational couplings gives the response of Reissner–Nordström for any $M$ and $Q$. At $Q=0$ the couplings reproduce the octupole coefficient of arXiv:2611.25059 and give the response to two quadrupoles and an octupole, which an independent third-order solution of the vacuum equations confirms. Near extremality the odd part of the response starts at $k^7$ in degrees one and three; in degree five it starts at $k^9$ and measures $\lambda_5$. Direct perturbation theory and inner-region matching give the same coefficients there. [Every charge](away_from_extremality/every_charge/README.md) · [Route A](away_from_extremality/route_a/README.md) · [Route B](away_from_extremality/route_b/README.md) · [Independent check](away_from_extremality/schwarzschild_check/README.md)
+The cubic response is exact in $k=\sqrt{M^2-Q^2}$ and holds at every charge. A Möbius transformation of the potentials $\Phi\pm N$ charges a Schwarzschild solution of mass $k$ and keeps the quotient three-metric, so one set of rational couplings gives the response of Reissner–Nordström for any $M$ and $Q$. At $Q=0$ the couplings reproduce the octupole coefficient of arXiv:2611.25059 and give the response to two quadrupoles and an octupole, which an independent third-order solution of the vacuum equations confirms. Matching to the worldline effective theory turns this response into the three couplings of Eq. (7), and the same matching reproduces the two octupolar couplings of arXiv:2611.25059. Near extremality the odd part of the response starts at $k^7$ in degrees one and three; in degree five it starts at $k^9$ and measures $\lambda_5$. Direct perturbation theory and inner-region matching give the same coefficients there. [Every charge](away_from_extremality/every_charge/README.md) · [Route A](away_from_extremality/route_a/README.md) · [Route B](away_from_extremality/route_b/README.md) · [Independent check](away_from_extremality/schwarzschild_check/README.md)
 
-## Figure (`figures/`)
+## Figures (`figures/`)
 
-The cache contains two functions on the sphere. Fig. 1(b) uses `coefF2_tri`, the unit equilateral triangle. The other array is the non-symmetric example from SM S2. [Figure, closed forms and reproduction commands](figures/README.md)
+The cache contains two functions on the sphere. Fig. 1(b) uses `coefF2_tri`, the unit equilateral triangle. The other array is the non-symmetric example from SM S2. Fig. 2 uses the exact polynomials of `love_charge.json`, which `love_charge_data.py` computes from the couplings of route A. [Figure, closed forms and reproduction commands](figures/README.md)
