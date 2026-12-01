@@ -1,3 +1,3 @@
-figure figRN4_love: size [3.375 2.1  ] in
+figure figRN4_love: size [3.375 2.2  ] in
 data fill per axes: {'axes0': (1.0, 0.943)}
 no automatic problems found

@@ -42,7 +42,7 @@ def curves(l):
 n3, p3 = curves(3)
 n5, p5 = curves(5)
 
-W_IN, H_IN = pubstyle.WIDTH["aps1"], 2.10
+W_IN, H_IN = pubstyle.WIDTH["aps1"], 2.20
 AX = [0.132, 0.205, 0.845, 0.775]
 fig = plt.figure(figsize=(W_IN, H_IN))
 ax = fig.add_axes(AX)
@@ -90,7 +90,7 @@ def glyph(x0, y0, size, n_masses):
     return a
 
 
-glyph(0.775, 0.60, 0.205, 3)
-ax.text(0.8775, 0.555, r"$N=3$", color=DARK, fontsize=FS, ha="center", va="center", transform=ax.transAxes)
+glyph(0.785, 0.62, 0.195, 3)
+ax.text(0.8825, 0.575, r"$N=3$", color=DARK, fontsize=FS, ha="center", va="center", transform=ax.transAxes)
 
 problems = figcheck.check_and_save(fig, "figRN4_love", HERE)

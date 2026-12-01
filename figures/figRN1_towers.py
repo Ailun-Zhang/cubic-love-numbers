@@ -21,7 +21,7 @@ P = pubstyle.PALETTE
 RED, BLUE, GREY = P["vermillion"], P["blue"], "#8C8C8C"
 FS = 7.4
 
-W, H = pubstyle.WIDTH["aps1"], 2.04
+W, H = pubstyle.WIDTH["aps1"], 2.26
 fig = plt.figure(figsize=(W, H))
 ax = fig.add_axes([0.118, 0.172, 0.868, 0.808])
 ax.set_xlim(-0.45, 5.6)

@@ -65,7 +65,7 @@ w = np.array([float(W_reg(t)/t**3) for t in t_mp])
 o = np.array([float(O_tail(t)/t**3) for t in t_mp])
 e = w - o
 
-W_IN, H_IN = pubstyle.WIDTH["aps1"], 1.92
+W_IN, H_IN = pubstyle.WIDTH["aps1"], 2.20
 fig = plt.figure(figsize=(W_IN, H_IN))
 ax = fig.add_axes([0.128, 0.19, 0.855, 0.79])
 ax.set_xscale("log")

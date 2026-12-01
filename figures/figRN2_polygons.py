@@ -58,6 +58,7 @@ TH, PH = np.meshgrid(th, ph, indexing="ij")
 RHO = np.sin(TH / 2) / np.sin(pi / 4)          # polar equal-area projection, equator at rho = 1
 Xg, Yg = RHO * np.cos(PH), RHO * np.sin(PH)
 RM, LIM = 1.2, 1.46                            # radius of the mass dots, half-width of each tile
+YLIM = LIM                                     # half-height of each tile
 PHI0 = pi / 2                                  # the first mass is drawn at the top
 
 # ---- layout in inches ------------------------------------------------------------------------------------------
@@ -68,7 +69,8 @@ MARGIN = 0.03
 TILE = (W - 2 * MARGIN) / (7 + GAP)
 BOTTOM = 0.28                                  # strip below the tiles: the N axis and its labels
 TOP = 0.19                                     # strip above the tiles: the result
-H = BOTTOM + TILE + TOP
+TILE_H = TILE * YLIM / LIM                     # height of a tile
+H = BOTTOM + TILE_H + TOP
 fig = plt.figure(figsize=(W, H))
 
 
@@ -85,17 +87,17 @@ for case in CASES:
     w = GAP * TILE if case == "gap" else TILE
     centers[case] = x + w / 2
     x += w
-YC = BOTTOM + TILE / 2
+YC = BOTTOM + TILE_H / 2
 
 for case in CASES:
     xc = centers[case]
     if case == "gap":
         fig.text(fx(xc), fy(YC), r"$\cdots$", fontsize=12, ha="center", va="center", color=DARK)
         continue
-    t = fig.add_axes([fx(xc - TILE / 2), fy(BOTTOM), fx(TILE), fy(TILE)])
+    t = fig.add_axes([fx(xc - TILE / 2), fy(BOTTOM), fx(TILE), fy(TILE_H)])
     t.set_aspect("equal")
     t.set_xlim(-LIM, LIM)
-    t.set_ylim(-LIM, LIM)
+    t.set_ylim(-YLIM, YLIM)
     t.axis("off")
     if case == "ring":
         t.add_patch(plt.Circle((0, 0), 1.0, fc="white", ec="black", lw=0.6, zorder=2))
@@ -123,7 +125,7 @@ for case in CASES:
             result, analytic = rf"$r^{{{N + 1}}}\,\log r$", False
         t.scatter([RM * np.cos(p) for p in phis], [RM * np.sin(p) for p in phis], s=9.0, c=DARK, edgecolors=DARK,
                   linewidths=1.0, zorder=5)
-    fig.text(fx(xc), fy(BOTTOM + TILE + 0.105), result, fontsize=FS, ha="center", va="center",
+    fig.text(fx(xc), fy(BOTTOM + TILE_H + 0.105), result, fontsize=FS, ha="center", va="center",
              color=MUTED if analytic else "black")
 
 # the axis of N below the tiles
