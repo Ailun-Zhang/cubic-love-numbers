@@ -21,9 +21,12 @@ The folders of this repository are copies of the original computation records wi
 | `higher_levels/extract_maps_A.py`, `level5_level3_data.py`, `regular_polygons/ngon_logs_A.py` | Default path of implementation A: `../non_axisymmetric/implementation_a`. |
 | `higher_levels/solver_B.py`, `regular_polygons/ngon_B.py` | Default path of implementation B: `../non_axisymmetric/implementation_b`; runs written to `runs_B/` and to the script directory. |
 | `higher_levels/derivation/` | The derivation used `inputs/implementation_a`, `inputs/coaxial_maps_A.json`, `inputs/coaxial_b_runs/`, `inputs/coaxial_b_jobs.txt` and `inputs/out_closed_forms.txt`; these now resolve to `../non_axisymmetric/implementation_a`, `maps_A.json`, `runs_B/`, `jobs_B.txt` and `../regular_polygons/out_closed_forms.txt`. Command lines in docstrings and in `REPORT.md` refer to `derivation/` instead of the original working folder. `jobs_B.txt` also lists the six runs at $c=9$. |
-| `small_temperature/route_a/coefficients.py`, `verify_coefficients.py`, `extremal_axis.py` | Anchor writes and reads of angular_coefficients.json to each script’s resolved parent. |
-| `small_temperature/route_a/reconstruct.py` | Anchor solution_examples.json to the script directory. |
-| `small_temperature/route_b/lin_inner.py`, `lin_solve.py`, `fit_k2.py` | Anchor the intermediate lin_inner.pkl and the generated fit_results.pkl to the script directory. |
+| `away_from_extremality/route_a/coefficients.py`, `verify_coefficients.py`, `extremal_axis.py` | Anchor writes and reads of angular_coefficients.json to each script’s resolved parent. |
+| `away_from_extremality/route_a/reconstruct.py` | Anchor solution_examples.json to the script directory. |
+| `away_from_extremality/route_b/lin_inner.py`, `lin_solve.py`, `fit_k2.py` | Anchor the intermediate lin_inner.pkl and the generated fit_results.pkl to the script directory. |
+| `away_from_extremality/` | Renamed from `small_temperature/` on 2026-12-01, when the response was extended to every charge. The scripts of routes A and B are unchanged. |
+| `away_from_extremality/every_charge/*.py` | Written for this release. They import `response.py` from the sibling folder `route_a`. The printed run times of the working copies were removed, so the stored outputs are reproduced byte for byte. |
+| `away_from_extremality/schwarzschild_check/` | Scripts copied unchanged. `README.md` is the method note of the calculation with its first-person sentences reworded; `compute_output.txt` is the output of `python -B compute.py --shift-check`. |
 | `figures/figRN1.py` | Resolve the two plotting imports locally and save in the script directory. The opening description now identifies the triangle in panel (b), matching the selected array coefF2_tri. The plotted data and output filenames are unchanged; panel (a) starts the second tower at $(\ell,c)=(2,1)$ and shows $1\le c\le5$, as in the Letter. |
 | `figures/check_examples.py` | The opening description and printed labels name the three examples (half-turn, triangle, tilted dipole). |
 

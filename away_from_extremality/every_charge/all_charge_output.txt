@@ -1,0 +1,74 @@
+PART 1. Seed vertices (tail coefficients; log amplitude = tail/R_l) and exact all-charge moments
+
+triangle, l=3
+   a1: g2^2 g3 -> G: tail 448/2475,  log 392/165
+   a2: e2^2 g3 -> G: tail 1912/40425,  log 239/385
+   a3: g2 e2 e3 -> G: tail -416/24255,  log -52/231
+   b1: g2^2 e3 -> E: tail -512/5775,  log 32/11
+   b2: g2 e2 g3 -> E: tail 416/24255,  log -130/231
+   b3: e2^2 e3 -> E: tail -272/24255,  log 85/231
+   second-tower tide, exact:  delta N   = -k**7*o*q**2*(M + Q)**3*(97*M + 38*Q)/2940
+                              delta Phi = -k**7*o*q**2*(M + Q)**3*(38*M + 97*Q)/2940
+   Q=1 expansion: -599*k**9*o*q**2/1470 - 18*k**7*o*q**2/49 | -481*k**9*o*q**2/1470 - 18*k**7*o*q**2/49
+   agrees with response.moment (q^2 o part): True
+   Q=0, gravity only: delta N = 448*M**4*g2**2*g3/2475  delta Phi = 0
+
+triangle, l=5
+   a1: g2^2 g3 -> G: tail 1792/1061775,  log 392/715
+   a2: e2^2 g3 -> G: tail -1616/2477475,  log -303/1430
+   a3: g2 e2 e3 -> G: tail 64/114345,  log 2/11
+   b1: g2^2 e3 -> E: tail -4352/3468465,  log 102/143
+   b2: g2 e2 g3 -> E: tail 64/363825,  log -1/10
+   b3: e2^2 e3 -> E: tail 8704/52026975,  log -68/715
+   second-tower tide, exact:  delta N   = -19*k**9*o*q**2*(M + Q)**3*(7*M + 4*Q)/533610
+                              delta Phi = -19*k**9*o*q**2*(M + Q)**3*(4*M + 7*Q)/533610
+   Q=1 expansion: -76*k**9*o*q**2/24255 | -76*k**9*o*q**2/24255
+   agrees with response.moment (q^2 o part): True
+   Q=0, gravity only: delta N = 1792*M**6*g2**2*g3/1061775  delta Phi = 0
+
+half turn, l=3
+   a1: g2^2 g3 -> G: tail 1024/22275,  log 896/1485
+   a2: e2^2 g3 -> G: tail 128/13475,  log 48/385
+   a3: g2 e2 e3 -> G: tail 128/19845,  log 16/189
+   b1: g2^2 e3 -> E: tail -4864/363825,  log 304/693
+   b2: g2 e2 g3 -> E: tail -128/19845,  log 40/189
+   b3: e2^2 e3 -> E: tail -832/155925,  log 52/297
+   second-tower tide, exact:  delta N   = -2*k**7*o*q**2*(M + Q)**3*(32*M + 13*Q)/6615
+                              delta Phi = -2*k**7*o*q**2*(M + Q)**3*(13*M + 32*Q)/6615
+   Q=1 expansion: -796*k**9*o*q**2/6615 - 16*k**7*o*q**2/147 | -92*k**9*o*q**2/945 - 16*k**7*o*q**2/147
+   agrees with response.moment (q^2 o part): True
+   Q=0, gravity only: delta N = 1024*M**4*g2**2*g3/22275  delta Phi = 0
+
+half turn, l=5
+   a1: g2^2 g3 -> G: tail -7168/9555975,  log -1568/6435
+   a2: e2^2 g3 -> G: tail 6464/22297275,  log 202/2145
+   a3: g2 e2 e3 -> G: tail -256/1029105,  log -8/99
+   b1: g2^2 e3 -> E: tail 17408/31216185,  log -136/429
+   b2: g2 e2 g3 -> E: tail -256/3274425,  log 2/45
+   b3: e2^2 e3 -> E: tail -34816/468242775,  log 272/6435
+   second-tower tide, exact:  delta N   = 38*k**9*o*q**2*(M + Q)**3*(7*M + 4*Q)/2401245
+                              delta Phi = 38*k**9*o*q**2*(M + Q)**3*(4*M + 7*Q)/2401245
+   Q=1 expansion: 304*k**9*o*q**2/218295 | 304*k**9*o*q**2/218295
+   agrees with response.moment (q^2 o part): True
+   Q=0, gravity only: delta N = -7168*M**6*g2**2*g3/9555975  delta Phi = 0
+
+PART 2. General angular maps: d = Pi_l[ o * sum_j c_j Pi_j(q^2) ]
+
+l=3, tail coefficients (j=0,2,4) and log coefficients:
+   a1: g2^2 g3 -> G: tail [256/495, -32/33, -128/405],  log [224/33, -140/11, -112/27]
+   a2: e2^2 g3 -> G: tail [416/3465, -428/1617, -272/6615],  log [52/33, -535/154, -34/63]
+   a3: g2 e2 e3 -> G: tail [128/8085, 1136/8085, -2944/19845],  log [16/77, 142/77, -368/189]
+   b1: g2^2 e3 -> E: tail [-24064/121275, 20864/40425, 128/33075],  log [1504/231, -1304/77, -8/63]
+   b2: g2 e2 g3 -> E: tail [-128/8085, -1136/8085, 2944/19845],  log [40/77, 355/77, -920/189]
+   b3: e2^2 e3 -> E: tail [-5696/121275, 1976/40425, 6016/99225],  log [356/231, -247/154, -376/189]
+
+l=5, tail coefficients (j=2,4), log coefficients, and ratio to lambda_5 = (-57/22, 1235/396):
+   a1: g2^2 g3 -> G: tail [-3584/353925, 1792/147015],  log [-2352/715, 392/99],  ratios [7168/1833975, 7168/1833975]
+   a2: e2^2 g3 -> G: tail [3232/825825, -1616/343035],  log [909/715, -101/66],  ratios [-6464/4279275, -6464/4279275]
+   a3: g2 e2 e3 -> G: tail [-128/38115, 832/205821],  log [-12/11, 130/99],  ratios [256/197505, 256/197505]
+   b1: g2^2 e3 -> E: tail [8704/1156155, -4352/480249],  log [-612/143, 170/33],  ratios [-17408/5990985, -17408/5990985]
+   b2: g2 e2 g3 -> E: tail [-128/121275, 832/654885],  log [3/5, -13/18],  ratios [256/628425, 256/628425]
+   b3: e2^2 e3 -> E: tail [-17408/17342325, 8704/7203735],  log [408/715, -68/99],  ratios [34816/89864775, 34816/89864775]
+
+l=3 k^7 map at Q=1 for second-tower data: [-8/7, 93/49, 44/49]  expected [-8/7, 93/49, 44/49]
+l=5 k^9 map at Q=1 for second-tower data: [152/8085, -988/43659]  expected [152/8085, -988/43659]

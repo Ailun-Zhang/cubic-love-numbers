@@ -1,0 +1,14 @@
+inputs (2, 2, 2) -> l=6: all vertices vanish
+inputs (2, 2, 2) -> l=4: nonzero: EEG>G, EGE>G, EGG>E, GEE>G, GEG>E, GGE>E
+inputs (2, 2, 2) -> l=2: nonzero: EEG>G, EGE>G, EGG>E, GEE>G, GEG>E, GGE>E
+inputs (2, 2, 3) -> l=7: all vertices vanish
+inputs (2, 2, 3) -> l=5: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)
+inputs (2, 2, 3) -> l=3: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)
+inputs (2, 3, 3) -> l=8: all vertices vanish
+inputs (2, 3, 3) -> l=6: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)
+inputs (2, 3, 3) -> l=4: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)
+inputs (2, 3, 3) -> l=2: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)
+inputs (3, 3, 3) -> l=9: all vertices vanish
+inputs (3, 3, 3) -> l=7: nonzero: EEG>G, EGE>G, EGG>E, GEE>G, GEG>E, GGE>E
+inputs (3, 3, 3) -> l=5: nonzero: EEG>G, EGE>G, EGG>E, GEE>G, GEG>E, GGE>E
+inputs (3, 3, 3) -> l=3: nonzero: EEE>E, EEE>E (one shape per degree), EEG>G, EEG>G (one shape per degree), EGE>G, EGE>G (one shape per degree), EGG>E, EGG>E (one shape per degree), GEE>G, GEE>G (one shape per degree), GEG>E, GEG>E (one shape per degree), GGE>E, GGE>E (one shape per degree), GGG>G, GGG>G (one shape per degree)

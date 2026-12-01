@@ -1,0 +1,20 @@
+(a) Second-tower tides, E_l = -G_l, with Q_slow = E2 - G2 and O_slow = 4(E3 - G3)/5, at any charge
+   l=3: delta N   = k^7 (M+Q)^3 rho^-4 Pi_3[O * sum_j c_j H_j],  c_j (j=(0, 2, 4)) = [-(5*M + 2*Q)/49, (67*M + 26*Q)/392, 11*(19*M + 8*Q)/2646]
+         delta Phi = same with                                    c_j (j=(0, 2, 4)) = [-(2*M + 5*Q)/49, (26*M + 67*Q)/392, 11*(8*M + 19*Q)/2646]
+         log amplitudes per (M+Q)^3: L_G = [-75/56, 1005/448, 1045/1008],  L_E = [75/56, -975/448, -275/252]
+   l=5: delta N   = k^9 (M+Q)^3 rho^-6 Pi_5[O * sum_j c_j H_j],  c_j (j=(2, 4)) = [19*(7*M + 4*Q)/88935, -247*(7*M + 4*Q)/960498]
+         delta Phi = same with                                    c_j (j=(2, 4)) = [19*(4*M + 7*Q)/88935, -247*(4*M + 7*Q)/960498]
+         log amplitudes per (M+Q)^3: L_G = [171/352, -1235/2112],  L_E = [-171/352, 1235/2112]
+   lambda_3 (O part) = (15/28, -55/126) on (H2, H4);  lambda_5 = (-57/22, 1235/396) on (H2, H4)
+
+(b) Three quadrupoles, channels l=2 and l=4, all kinds, random quadrupoles (three different shapes)
+   largest |vertex| for equal shapes (all kinds) and for three shapes of one kind: 0
+
+(c) Three gravitational octupoles on Schwarzschild, channel l=3
+   rank of the four maps Pi_3[o Pi_j(o^2)], j=0,2,4,6, on random data: 2
+   log amplitude L_3 = Pi_3[o (c0 Pi_0(o^2) + c2 Pi_2(o^2))] g3^3 with (c0, c2) = [3136/2145, -588/143] ; residual on all 8 configurations zero: True
+   axisymmetric octupole: vertex 0 ; two-coupling form gives 0
+   complex octupole of Bucciotti, coefficient on Y33: direct 1792/1287 ; two-coupling form 1792/1287 ; 4c = 1792/1287
+
+(d) l=5 vertices in units of lambda_5/1235 (log amplitudes), order a1 a2 a3 | b1 b2 b3
+   [1568, -606, 520, 2040, -286, -272]   R_52 = 32/10395  R_51 = -128/72765  R_32 = 8/105  R_31 = -16/525

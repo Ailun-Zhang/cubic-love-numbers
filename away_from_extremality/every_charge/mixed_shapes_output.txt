@@ -1,0 +1,6 @@
+channel l=5
+   kinds ('G', 'E', 'E') -> G: largest antisymmetric part 47643968/3470942475; symmetric part differs from the polarized lambda_5 form by 0
+   kinds ('G', 'E', 'G') -> E: largest antisymmetric part 84756352/3343915575; symmetric part differs from the polarized lambda_5 form by 0
+channel l=3
+   kinds ('G', 'E', 'E') -> G: largest antisymmetric part 6440704/19040175
+   kinds ('G', 'E', 'G') -> E: largest antisymmetric part 204206/1819125

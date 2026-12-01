@@ -160,30 +160,30 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | F17 | `four_derivative_eft/route_b` | `wolframscript -file eft_throat_first_order.wl` | 46.7 | 0 | No archived output file. first-order shifts, cosmological and sextic checks. | Pass |
 | F18 | `four_derivative_eft/route_a` | `python -B eft_numbers.py` | 1.1 | 0 | `eft_crossover.png`, `eft_numbers_output.txt` — byte-identical. default BLAS thread settings. | Pass |
 
-#### Small temperature
+#### Away from extremality: routes A and B
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
-| T01 | `small_temperature/route_a` | `python -B coefficients.py` | 1.4 | 0 | `angular_coefficients.json` — byte-identical. printed angular table also stored as JSON. | Pass |
-| T02 | `small_temperature/route_a` | `python -B direct_fields.py` | 1.1 | 0 | No archived output file. triangle strong equations at k=9/40, degrees 3 and 5. | Pass |
-| T03 | `small_temperature/route_a` | `python -B extremal_axis.py` | 5.5 | 0 | `extremal_axis_output.txt` — byte-identical. | Pass |
-| T04 | `small_temperature/route_a` | `wolframscript -file geometry_check.wl` | 4.5 | 0 | `wolfram_output.txt` — same returned expression/text after removing transcript formatting. | Pass |
-| T05 | `small_temperature/route_a` | `python -B numerical_check.py` | 5.3 | 0 | `numerical_output.txt` — byte-identical. | Pass |
-| T06 | `small_temperature/route_a` | `python -B radial_kernel.py` | 0.7 | 0 | `quadratic_output.txt` — byte-identical. | Pass |
-| T07 | `small_temperature/route_a` | `python -B reconstruct.py` | 12.3 | 0 | `solution_examples.json`, `reconstruction_output.txt` — byte-identical. | Pass |
-| T08 | `small_temperature/route_a` | `python -B response.py` | 2.1 | 0 | `example_output.txt` — byte-identical. | Pass |
-| T09 | `small_temperature/route_a` | `python -B verify_coefficients.py` | 7.3 | 0 | `direct_coefficients_output.txt` — byte-identical. | Pass |
-| T10 | `small_temperature/route_a` | `wolframscript -file wolfram_checks.wl` | 8.1 | 0 | `wolfram_output.txt` — same returned expression/text after removing transcript formatting. | Pass |
-| T11 | `small_temperature/route_b` | `python -B lin_inner.py` | 103.1 | 0 | `lin_inner.pkl` — generated locally, no archived copy. linear inner equations; lin_inner.pkl consumed by lin_solve.py. | Pass |
-| T12 | `small_temperature/route_b` | `python -B check_legendre.py` | 1.1 | 0 | No archived output file. R′(2)=4/45 and R′(4)=64/11025; tails 2/15 and 8/315. | Pass |
-| T13 | `small_temperature/route_b` | `python -B eval_forms.py` | 18.5 | 0 | No archived output file. angular examples and common-axis zeros. | Pass |
-| T14 | `small_temperature/route_b` | `python -B ext_k2.py` | 1.6 | 0 | No archived output file. linear profiles Q, O and D. | Pass |
-| T15 | `small_temperature/route_b` | `python -B fit_k2.py` | 211.0 | 0 | `fit_results.pkl` — generated locally, no archived copy. six gauge-subtracted data sets; both level-four forms and both Xi forms. | Pass |
-| T16 | `small_temperature/route_b` | `python -B gauge_log.py` | 0.6 | 0 | No archived output file. library import; angular gauge subtraction exercised by fit_k2.py. | Pass |
-| T17 | `small_temperature/route_b` | `python -B level3_check.py` | 29.4 | 0 | No archived output file. two level-three examples; gauge-subtracted logs zero. | Pass |
-| T18 | `small_temperature/route_b` | `python -B momentum_check.py` | 68.8 | 0 | No archived output file. both momentum-constraint violation lists empty. | Pass |
-| T19 | `small_temperature/route_b` | `python -B run_k2.py` | 28.2 | 0 | No archived output file. unsubtracted degree-five check prints False; degree seven survives in this gauge. | Fail, printed check |
-| T20 | `small_temperature/route_b` | `python -B lin_solve.py` | 2.9 | 0 | No archived output file. regular modes for degrees 1, 2 and 3 from regenerated lin_inner.pkl. | Pass |
+| T01 | `away_from_extremality/route_a` | `python -B coefficients.py` | 1.4 | 0 | `angular_coefficients.json` — byte-identical. printed angular table also stored as JSON. | Pass |
+| T02 | `away_from_extremality/route_a` | `python -B direct_fields.py` | 1.1 | 0 | No archived output file. triangle strong equations at k=9/40, degrees 3 and 5. | Pass |
+| T03 | `away_from_extremality/route_a` | `python -B extremal_axis.py` | 5.5 | 0 | `extremal_axis_output.txt` — byte-identical. | Pass |
+| T04 | `away_from_extremality/route_a` | `wolframscript -file geometry_check.wl` | 4.5 | 0 | `wolfram_output.txt` — same returned expression/text after removing transcript formatting. | Pass |
+| T05 | `away_from_extremality/route_a` | `python -B numerical_check.py` | 5.3 | 0 | `numerical_output.txt` — byte-identical. | Pass |
+| T06 | `away_from_extremality/route_a` | `python -B radial_kernel.py` | 0.7 | 0 | `quadratic_output.txt` — byte-identical. | Pass |
+| T07 | `away_from_extremality/route_a` | `python -B reconstruct.py` | 12.3 | 0 | `solution_examples.json`, `reconstruction_output.txt` — byte-identical. | Pass |
+| T08 | `away_from_extremality/route_a` | `python -B response.py` | 2.1 | 0 | `example_output.txt` — byte-identical. | Pass |
+| T09 | `away_from_extremality/route_a` | `python -B verify_coefficients.py` | 7.3 | 0 | `direct_coefficients_output.txt` — byte-identical. | Pass |
+| T10 | `away_from_extremality/route_a` | `wolframscript -file wolfram_checks.wl` | 8.1 | 0 | `wolfram_output.txt` — same returned expression/text after removing transcript formatting. | Pass |
+| T11 | `away_from_extremality/route_b` | `python -B lin_inner.py` | 103.1 | 0 | `lin_inner.pkl` — generated locally, no archived copy. linear inner equations; lin_inner.pkl consumed by lin_solve.py. | Pass |
+| T12 | `away_from_extremality/route_b` | `python -B check_legendre.py` | 1.1 | 0 | No archived output file. R′(2)=4/45 and R′(4)=64/11025; tails 2/15 and 8/315. | Pass |
+| T13 | `away_from_extremality/route_b` | `python -B eval_forms.py` | 18.5 | 0 | No archived output file. angular examples and common-axis zeros. | Pass |
+| T14 | `away_from_extremality/route_b` | `python -B ext_k2.py` | 1.6 | 0 | No archived output file. linear profiles Q, O and D. | Pass |
+| T15 | `away_from_extremality/route_b` | `python -B fit_k2.py` | 211.0 | 0 | `fit_results.pkl` — generated locally, no archived copy. six gauge-subtracted data sets; both level-four forms and both Xi forms. | Pass |
+| T16 | `away_from_extremality/route_b` | `python -B gauge_log.py` | 0.6 | 0 | No archived output file. library import; angular gauge subtraction exercised by fit_k2.py. | Pass |
+| T17 | `away_from_extremality/route_b` | `python -B level3_check.py` | 29.4 | 0 | No archived output file. two level-three examples; gauge-subtracted logs zero. | Pass |
+| T18 | `away_from_extremality/route_b` | `python -B momentum_check.py` | 68.8 | 0 | No archived output file. both momentum-constraint violation lists empty. | Pass |
+| T19 | `away_from_extremality/route_b` | `python -B run_k2.py` | 28.2 | 0 | No archived output file. unsubtracted degree-five check prints False; degree seven survives in this gauge. | Fail, printed check |
+| T20 | `away_from_extremality/route_b` | `python -B lin_solve.py` | 2.9 | 0 | No archived output file. regular modes for degrees 1, 2 and 3 from regenerated lin_inner.pkl. | Pass |
 
 #### Figure 1
 
@@ -229,3 +229,16 @@ Same conditions as above; every command run with `python -B` from the folder in 
 | F1 | `figures` | `python -B figRN1.py` | 7.8 | 0 | both PNGs identical to the Letter files; layout report without problems |
 
 The implementation-B runs in `runs_B/` took between 1 s ($c=3$) and 1340 s ($c=9$, $m=1$) each, and those of `regular_polygons` between 3 s ($N=3$) and 369 s ($N=10$).
+
+## Records added on 2026-12-01: every charge and the Schwarzschild check
+
+The folder `small_temperature/` was renamed `away_from_extremality/`. The rows of routes A and B above were run before the renaming, and their scripts were not changed. The commands below were run on 2026-12-01 from this copy with the same settings. Each was run twice, and the second run reproduced the stored output.
+
+| ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
+|---|---|---|---:|---:|---|---|
+| L1 | `away_from_extremality/every_charge` | `python -B verify_text_numbers.py` | 3.0 | 0 | `verify_text_numbers_output.txt` — byte-identical. 37 of 37 checks passed. | Pass |
+| L2 | `away_from_extremality/every_charge` | `python -B all_charge.py` | 2.1 | 0 | `all_charge_output.txt` — byte-identical. | Pass |
+| L3 | `away_from_extremality/every_charge` | `python -B all_charge_extra.py` | 1.6 | 0 | `all_charge_extra_output.txt` — byte-identical. | Pass |
+| L4 | `away_from_extremality/every_charge` | `python -B channels.py` | 2.8 | 0 | `channels_output.txt` — byte-identical. | Pass |
+| L5 | `away_from_extremality/every_charge` | `python -B mixed_shapes.py` | 0.9 | 0 | `mixed_shapes_output.txt` — byte-identical. | Pass |
+| L6 | `away_from_extremality/schwarzschild_check` | `python -B compute.py --shift-check` | 8.5 | 0 | `compute_output.txt` — byte-identical. $L=1792/1287$ for the calibration; $392/165$, $392/715$, $896/1485$, $-1568/6435$ and zero for the common axis; all eight field equations have zero residual. | Pass |

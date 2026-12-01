@@ -1,0 +1,39 @@
+ok   R_32 = 8/105
+ok   R_52 = 32/10395
+ok   R_lm formula at l=3, m=2
+ok   R_lm formula at l=3, m=1
+ok   R_lm formula at l=5, m=2
+ok   R_lm formula at l=5, m=1
+ok   L_3^G quadrupole-quadrupole-octupole (224/33, -140/11, -112/27)
+ok   L_5^G = (1568/1235) lambda_5
+ok   L_3^G octupole (3136/2145, -588/143)
+ok   complex octupole: 1792/1287 = 4c, c = 448/1287
+ok   axisymmetric octupole: zero
+ok   triangle: L_3^G
+ok   triangle: L_5^G
+ok   half-turn: L_3^G
+ok   half-turn: L_5^G
+ok   three gravitational quadrupoles: no response in l=2
+ok   three gravitational quadrupoles: no response in l=4
+ok   three gravitational octupoles: no response in l=5
+ok   l=5 integers (1568, -606, 520 | 2040, -286, -272)
+ok   second tower: L_5^G = -(3/16) k^4 (M+Q)^3 lambda_5
+ok   second tower: L_5^E = -L_5^G
+ok   second tower: L_3^G + L_3^E = (1/8) k^4 (M+Q)^3 lambda_3
+ok   Letter Eq. (6), lapse: -(2/24255)(7M+4Q) lambda_5
+ok   Letter Eq. (6), potential: -(2/24255)(4M+7Q) lambda_5
+ok   old Eq. (6) at M=Q=1: -(16/2205)
+ok   Eq. (S31), lapse
+ok   Eq. (S31), potential (M and Q exchanged)
+ok   triangle and half-turn k^7 coefficients (-18/49, -16/147)
+ok   dipole part at l=3, lapse: (64/147, -16/49)
+ok   dipole part at l=3, potential: (64/147, -16/49)
+ok   electric dipole at l=1: (-160/63, 40/9 | 80/63, -20/21)
+ok   triangle: D7 = -18/49 (times o)
+ok   triangle: E9 - N9 + (3/14) D7 = -(16/735) lambda_3, lambda_3 = -1/14
+ok   half-turn: D7 = -16/147 (times o)
+ok   half-turn: E9 - N9 + (3/14) D7 = -(16/735) lambda_3, lambda_3 = 1/63
+ok   charging map: lapse of Reissner-Nordstrom
+ok   charging map: potential -Q/(rho+M)
+
+37 of 37 checks passed

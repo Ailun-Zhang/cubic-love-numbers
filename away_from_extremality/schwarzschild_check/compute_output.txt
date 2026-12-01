@@ -1,0 +1,44 @@
+calibration
+  second-order axial (p,q,l,m): []
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=3  L=1792/1287  resonant RHS=12544/1287
+  rerun with homogeneous tides
+  second-order axial (p,q,l,m): []
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=3  L=1792/1287  resonant RHS=12544/1287
+  second-order Fourier entries shifted: 3
+triangle
+  second-order axial (p,q,l,m): [(1, 1, 4, -3), (1, 1, 4, 3)]
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=3  L=392/165  resonant RHS=2744/165
+  l=5 m=3  L=392/715  resonant RHS=392/65
+  rerun with homogeneous tides
+  second-order axial (p,q,l,m): [(1, 1, 4, -3), (1, 1, 4, 3)]
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=3  L=392/165  resonant RHS=2744/165
+  l=5 m=3  L=392/715  resonant RHS=392/65
+  second-order Fourier entries shifted: 6
+half
+  second-order axial (p,q,l,m): [(1, 1, 2, 0), (1, 1, 4, -4), (1, 1, 4, 0), (1, 1, 4, 4)]
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=2  L=896/1485  resonant RHS=6272/1485
+  l=5 m=2  L=-1568/6435  resonant RHS=-1568/585
+  rerun with homogeneous tides
+  second-order axial (p,q,l,m): [(1, 1, 2, 0), (1, 1, 4, -4), (1, 1, 4, 0), (1, 1, 4, 4)]
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=2  L=896/1485  resonant RHS=6272/1485
+  l=5 m=2  L=-1568/6435  resonant RHS=-1568/585
+  second-order Fourier entries shifted: 6
+control
+  second-order axial (p,q,l,m): []
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=0  L=0  resonant RHS=0
+  l=5 m=0  L=0  resonant RHS=0
+  rerun with homogeneous tides
+  second-order axial (p,q,l,m): []
+  residuals [orders 1, 2, requested order-3 channels]: scalar, ham, moment_e, tf_e, moment_o, tf_o, normal, angular_trace = 0
+  l=3 m=0  L=0  resonant RHS=0
+  l=5 m=0  L=0  resonant RHS=0
+  second-order Fourier entries shifted: 4
+  l=3  decaying coefficient / L = 8/105
+  l=5  decaying coefficient / L = 32/10395
