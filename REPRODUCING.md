@@ -2,7 +2,7 @@
 
 This page maps every computed result of the Letter and its Supplemental Material (SM) to the record that holds it, the command that checks it and the expected output. The first table is ordered as the Letter; the sections after it list the commands of each folder. Equation, section and table numbers refer to the arXiv version.
 
-Run each command from the folder named in its row. Python 3.12.13 was used, with `-B` so that no bytecode is written next to the records; the symbolic checks also use Wolfram Language 15.0.0. The package pins are in [requirements.txt](requirements.txt), the measured times and output comparisons in [SMOKE_TESTS.md](SMOKE_TESTS.md) and the edits made to the original records in [PATCHES.md](PATCHES.md). From the root, `python -I make_manifest.py --check` verifies `MANIFEST.sha256`.
+Run each command from the folder named in its row. Python 3.12.13 was used, with `-B` so that no bytecode is written next to the records; the symbolic checks also use Wolfram Language 15.0.0. The package pins are in [requirements.txt](requirements.txt), the measured times and output comparisons in [SMOKE_TESTS.md](SMOKE_TESTS.md) and the edits made to the original records in [PATCHES.md](PATCHES.md). From the root, `python -I make_manifest.py --check` verifies `MANIFEST.sha256`; it leaves out the local files that `.gitignore` lists, such as a virtual environment in the folder.
 
 ## Letter and Supplemental Material → record → command → expected output
 

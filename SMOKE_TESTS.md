@@ -261,3 +261,15 @@ The equations of SM S8 were renumbered when the matching to the worldline coupli
 | W10 | `figures` | `python -B figRN2_polygons.py` | 5.4 | 0 | `figRN2_polygons_300dpi.png`, `figRN2_polygons_600dpi.png`, `figRN2_polygons_check.txt` — identical to the Letter files; layout report without problems. `figRN2_polygons.pdf` — creation date only. | Pass |
 | W11 | `figures` | `python -B figRN3_regularity.py` | 1.8 | 0 | `figRN3_regularity_300dpi.png`, `figRN3_regularity_600dpi.png`, `figRN3_regularity_check.txt` — identical to the Letter files; layout report without problems. `figRN3_regularity.pdf` — creation date only. | Pass |
 | W12 | `figures` | `python -B figRN4_love.py` | 0.7 | 0 | `figRN4_love_300dpi.png`, `figRN4_love_600dpi.png`, `figRN4_love_check.txt` — identical to the Letter files; layout report without problems. `figRN4_love.pdf` — creation date only. | Pass |
+
+## Manifest check in a working folder (2026-12-01)
+
+`make_manifest.py` leaves out the local files that `.gitignore` lists: virtual environments, caches, LaTeX build files, and files of operating systems and editors. Before this date the check reported 450 files of the `.venv/` that the Quick start creates as extra and ended with exit code 1. The states below were set up in fresh clones, each followed by `python -I make_manifest.py --check`.
+
+| ID | State of the folder | Result | Exit code |
+|---|---|---|---:|
+| M1 | fresh clone | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M2 | after `python -m venv .venv` | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M3 | M2 plus a second environment `myenv/`, `__pycache__/`, `.DS_Store`, `.vscode/`, `.ipynb_checkpoints/` and a LaTeX `.aux` file | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
+| M4 | M3 plus a stray `notes.txt`, one listed file edited and one deleted | 419 listed, 1 changed, 1 missing, 1 extra | 1 |
+| M5 | fresh clone after the remaining commands of the Quick start | 419 listed, 1 changed, 0 missing, 0 extra: `near_horizon_series/out_gnc_series_N3.txt`, in which only the timings differ | 1 |

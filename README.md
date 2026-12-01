@@ -49,7 +49,7 @@ cd away_from_extremality/every_charge && python -B verify_text_numbers.py && cd 
 cd away_from_extremality/schwarzschild_check && python -B compute.py --shift-check && cd ../..  # independent check
 ```
 
-The four checks take about fifteen seconds in total. Run each command from the folder shown; `-B` keeps Python from writing bytecode next to the records.
+The four checks take about fifteen seconds in total. Run each command from the folder shown; `-B` keeps Python from writing bytecode next to the records. The manifest check skips the virtual environment and the other local files that `.gitignore` lists, so it can be repeated at any time. `gnc_series.py` rewrites its stored output with new timings, which the check then lists as changed; `git restore .` or a fresh clone brings the released file back.
 
 ## Reproducing a specific result
 
