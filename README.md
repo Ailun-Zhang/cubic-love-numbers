@@ -6,7 +6,7 @@ Code and data for the Letter
 >
 > Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics)
 >
-> arXiv: *number to be assigned*
+> [arXiv:2612.01349](https://arxiv.org/abs/2612.01349)
 
 Static Love numbers of black holes vanish in linear theory, and static tides of an extremal Reissner–Nordström black hole decay toward the horizon with integer exponents, so the deformed horizon was expected to stay smooth. The Letter shows that one resonance at third order in the tide changes both. Away from extremality, regularity at the horizon generates cubic Love numbers at every charge, down to Schwarzschild. At extremality the Maxwell invariant acquires a term $r^n\log r$, with $r$ an affine distance from the horizon and $n=4$ for generic tides, unless the tide has a common symmetry axis, as the static tide of a single companion does; the horizon is then real-analytic.
 
@@ -69,10 +69,12 @@ If you use the code or data, please cite the Letter and this repository; [`CITAT
 
 ```bibtex
 @article{Zhang2026CubicLove,
-  author = {Zhang, Alan},
-  title  = {Horizon Resonances Give Black Holes Cubic {Love} Numbers},
-  year   = {2026},
-  note   = {arXiv number to be assigned}
+  author        = {Zhang, Alan},
+  title         = {Horizon Resonances Give Black Holes Cubic {Love} Numbers},
+  year          = {2026},
+  eprint        = {2612.01349},
+  archivePrefix = {arXiv},
+  primaryClass  = {gr-qc}
 }
 
 @software{Zhang2026CubicLoveCode,

@@ -31,6 +31,9 @@ preferred-citation:
     - family-names: Zhang
       given-names: Alan
   year: 2026
-  # identifiers:
-  #   - type: other
-  #     value: "arXiv:XXXX.XXXXX"   (placeholder: add the arXiv identifier once assigned)
+  doi: "10.48550/arXiv.2612.01349"
+  url: "https://arxiv.org/abs/2612.01349"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.01349"
+      description: "arXiv identifier"
