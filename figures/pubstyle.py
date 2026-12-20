@@ -1,6 +1,6 @@
 """Publication style for the horizon-resonance paper.
 
-Widths follow the journal decided at gate G1 (see JOURNAL_SPECS.md). Defaults:
+Widths in inches:
 APS (PRL/PRD) single column 3.375 in (8.6 cm), double column 7.0 in (17.8 cm);
 JHEP text width 5.95 in (151.2 mm = 0.72 x A4 width, jheppub). Fonts are sized for print:
 axis labels 9 pt, tick labels 8 pt, panel letters 9 pt bold, legend 7.5-8 pt.

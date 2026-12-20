@@ -1,4 +1,4 @@
-"""Further exact statements used in Sec. S8 of the Supplemental Material.
+"""Further exact statements used in Secs. S3-S5 of the Supplemental Material.
 
 (a) second-tower tides (E_l = -G_l) at any charge: the l=3 and l=5 moments as angular maps;
 (b) three quadrupoles: the cubic response vanishes in the channels l=2 and l=4 for every assignment of kinds;

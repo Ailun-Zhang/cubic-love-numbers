@@ -13,16 +13,16 @@ log map of the channel l = 3 from the three values of the independent calculatio
 
 ok   k_a = -16/2413125 (octupole sector, value of arXiv:2611.25059)
 ok   k_b = 32/289575 (octupole sector, value of arXiv:2611.25059)
-ok   Letter Eq. (7): kappa = (64/1002375) (18, -35, -10)
-ok   fourth contraction = (-1/2, 2, 1) times the three of Eq. (7)
+ok   End Matter Eq. (17): kappa = (64/1002375) (18, -35, -10)
+ok   fourth contraction = (-1/2, 2, 1) times the three of Eq. (17)
 ok   reciprocity: the quadrupole induced by (q, o, o) from the same couplings
 ok   common axis: the contractions are proportional to (30, 14, 5)
 ok   30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
-ok   SM Eq. (S33), l = 3, lapse
-ok   SM Eq. (S33), l = 3, potential
+ok   SM Eqs. (S43)-(S44), l = 3, lapse
+ok   SM Eqs. (S43)-(S44), l = 3, potential
 ok   data of Fig. 4, l = 3
-ok   SM Eq. (S33), l = 5, lapse
-ok   SM Eq. (S33), l = 5, potential
+ok   SM Eqs. (S43)-(S44), l = 5, lapse
+ok   SM Eqs. (S43)-(S44), l = 5, potential
 ok   data of Fig. 4, l = 5
 ok   Q = 0, l = 3: R_32 * 392/165
 ok   Q = 0, l = 5: R_52 * 392/715

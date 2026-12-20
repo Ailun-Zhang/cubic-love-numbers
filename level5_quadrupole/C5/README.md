@@ -1,8 +1,8 @@
 # Cubic level-five coefficient
 
-These calculations extend the pure-quadrupole result of SM S2 to the other free modes at level five. The numerical logs and compressed jet used for the separate coefficient and field-equation checks are the stored level-eight data of [implementation A](../../non_axisymmetric/implementation_a/solve.py), restricted to the coefficients through level five.
+These calculations extend the pure-quadrupole result of SM Sec. S7 to the other free modes at level five. The numerical logs and compressed jet used for the separate coefficient and field-equation checks are the stored level-eight data of [implementation A](../../non_axisymmetric/implementation_a/solve.py), restricted to the coefficients through level five.
 
-Let $S=\Pi_2a_{3,0}$ and $T=\Pi_4a_{3,0}$ be the two independent projections of the ordinary $r^3$ coefficient of $a=\Phi/r$. The first is the level-three Majumdar–Papapetrou quadrupole. Write $U=\Pi_0a_{1,0}$, and use $Q,D,O$ for the three tidal potentials of Letter Eq. (1). All projections below use the unit round sphere and all products are pointwise. Let
+Let $S=\Pi_2a_{3,0}$ and $T=\Pi_4a_{3,0}$ be the two independent projections of the ordinary $r^3$ coefficient of $a=\Phi/r$. The first is the level-three Majumdar–Papapetrou quadrupole. Write $U=\Pi_0a_{1,0}$, and use $Q,D,O$ for the three tidal potentials of Eq. (S81). All projections below use the unit round sphere and all products are pointwise. Let
 
 $$
 H_k=\Pi_k(Q^2),\qquad J_k=\Pi_k(O^2),\qquad K_k=\Pi_k(DO).
@@ -55,4 +55,4 @@ With all data allowed, the level-five potential also has logarithmic descendants
 | `wolframscript -file verify_gaunt.wl` | 110 integral coefficients; first choice is the A5 log. `gaunt_check.json` | 3.2 |
 | `wolframscript -file verify_gaunt.wl` | same answer with the C5 archive when A5/full_logs.json is absent. `gaunt_check.json` | 3.0 |
 
-Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) gives the exit status and comparison for each command.
+Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) lists the individual comparisons.

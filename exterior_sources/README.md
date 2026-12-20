@@ -1,6 +1,8 @@
 # Static exterior tides and the extremal Reissner–Nordström horizon
 
-Letter Eq. (3), SM S5 and the “Sources” row of Table S1 use the linear transfer, cubic exterior check and shell construction. SM S6 uses the logarithmic metric, field and curvature components below. The existence argument uses estimates in weighted spaces. The executable checks test the equations and examples used in that argument.
+The [Weyl exterior checks](weyl_exterior_checks.wl) test the radial equations, transfer factors and regularity estimates. The [root driver](../verify.wl) runs them together with the near-horizon calculations.
+
+Section S9 and the “Exterior” row of Table S2 use the transfer of the applied moments, the cubic exterior solution and the supporting shell. Equations (S125)–(S134) connect the exterior data to the horizon and its differentiability. The scripts check the field equations, independent gauges and explicit examples. The existence argument uses estimates in weighted spaces.
 
 In four-dimensional electrostatic Einstein–Maxwell theory, the level-four obstruction **is realized by actual small exterior solutions**. On a finite electrovacuum buffer one may prescribe two tidal moments for each harmonic of degree at least two, and one balanced dipolar moment. The resulting map onto the leading horizon quadrupole, dipole and octupole is a submersion at RN. Its cubic logarithmic coefficient is nonzero on an open dense set of these data. A family with three discrete rotation symmetries has exactly zero force vector and a nonzero coefficient. The buffer can be completed to an asymptotically flat exterior with smooth, compactly supported, individually chosen material stress and current satisfying the dominant energy condition on the stress. No equation of state for that matter is prescribed.
 
@@ -41,7 +43,7 @@ At first order $s=r$ in this polar gauge. Put $n=r/(1+r),\ R=1+r$. In the coordi
 $$
  \tau'=2f/n^3,\qquad Z'=-\tau/R^2,\qquad \tau(0)=Z(0)=0 .
 $$
-These conditions give $g_{rr}=g_{rA}=0,\ g_{vr}=1$, fix the round angular labels, and impose the cut of SM S1 $[r^2]g_{vA}=0$. The apparent singularity in $\tau'$ cancels, including for the slow quadrupole. The full linear Gaussian-null fields are
+These conditions give $g_{rr}=g_{rA}=0,\ g_{vr}=1$, fix the round angular labels, and impose the cut of SM Sec. S6 $[r^2]g_{vA}=0$. The apparent singularity in $\tau'$ cancels, including for the slow quadrupole. The full linear Gaussian-null fields are
 $$
  \begin{split}
  \delta g_{vv}&=-2nfY,\quad \delta g_{vA}=-n^2\tau D_A Y,\\
@@ -53,13 +55,13 @@ $$
               -\frac{A_\ell r^2}{(1+r)^2}\right]Y .                           \tag{3}
  \end{split}
 $$
-Integrating $F_{rA}$ from zero recovers $A_A$ in the radial Maxwell gauge of SM S1. These exact profiles also give all near-horizon Taylor coefficients. In particular the three successive coefficients of $\delta a/Y$ starting at $r^{\ell-1}$ are $2(\ell+1)B/(2\ell-1),\ -6B/(2\ell-1),\ 9B/(2\ell-1)-A_\ell$.
+Integrating $F_{rA}$ from zero recovers $A_A$ in the radial Maxwell gauge of SM Sec. S6. These exact profiles also give all near-horizon Taylor coefficients. In particular the three successive coefficients of $\delta a/Y$ starting at $r^{\ell-1}$ are $2(\ell+1)B/(2\ell-1),\ -6B/(2\ell-1),\ 9B/(2\ell-1)-A_\ell$.
 
 Define $G_\ell,E_\ell$ for this $Y$ as the leading $s^\ell$ coefficients of $\delta N,\delta\Phi$. Thus $\delta g_{tt}\sim-2G_\ell s^\ell Y$. Arbitrary harmonic functions of degree $\ell$ can replace the single coefficients times $Y$. Taking the large-radius limit of (2) gives
 $$
  B=(E_\ell-G_\ell)/2,\qquad A_\ell=-(E_\ell+G_\ell)/2 .
 $$
-The slow amplitude and the **raw** fast coefficient in the convention of SM S1 are
+The slow amplitude and the **raw** fast coefficient in the convention of SM Sec. S6 are
 $$
  a_{\ell-1,\ell}=\frac{\ell+1}{2\ell-1}(E_\ell-G_\ell),\qquad
  a_{\ell+1,\ell}=\frac{E_\ell+G_\ell}{2}
@@ -110,7 +112,7 @@ The Banach implicit function theorem now yields existence, local uniqueness in t
 
 ### Asymptotic control and the horizon chart
 
-The weighted solution has the finite, differentiable power-log expansions required to apply the Gaussian-null calculation of SM S2. The argument matters because pointwise $O(s^\delta)$ alone would not justify differentiating four times. Set $z=b/s,\ P=sh-1$. Relative to the limiting throat, $z,P,K,y-\Omega$ all have positive weight, including the RN term $Cs$ in $P$. Up to terms at least quadratic in these fields and their scaled derivatives, (1) and (7) are, in triangular order,
+The weighted solution has the finite, differentiable power-log expansions required to apply the Gaussian-null calculation of SM Sec. S6. The argument matters because pointwise $O(s^\delta)$ alone would not justify differentiating four times. Set $z=b/s,\ P=sh-1$. Relative to the limiting throat, $z,P,K,y-\Omega$ all have positive weight, including the RN term $Cs$ in $P$. Up to terms at least quadratic in these fields and their scaled derivatives, (1) and (7) are, in triangular order,
 $$
  \begin{split}
  [(D+1)(D+2)+\Delta_\Omega]z&=0,\\
@@ -155,7 +157,7 @@ $$
 $$
 Indeed the metric contribution to the Poisson source is $-k'\partial_s b^{(1)}+ks^{-2}\Delta_\Omega b^{(1)}$. The potential contribution is $-2h_0|db^{(1)}|^2$, with $\Pi_1(DU\cdot DV)=8\Pi_1(UV)$. Applying the flat degree-one radial Laplacian to the right side of the second formula recovers the first. The allowed weight excludes the two homogeneous dipole solutions. Pure $U^2,V^2$ have even parity. Formula (12) fixes the boundary *potential combination* in this polar gauge. Setting it to zero at second order would in general restrict the applied multipoles. Such corrections leave the leading cubic obstruction unchanged.
 
-For a smooth small-amplitude family with applied moment derivatives $G,E$, evaluate below $(Q,D_1,O)=(\mathcal Q_1,\mathcal D_1,\mathcal O_1)$ from (5), $H_j=\Pi_j(Q^2)$. The near-horizon identity of SM S2 now gives an **exterior** result,
+For a smooth small-amplitude family with applied moment derivatives $G,E$, evaluate below $(Q,D_1,O)=(\mathcal Q_1,\mathcal D_1,\mathcal O_1)$ from (5), $H_j=\Pi_j(Q^2)$. The near-horizon identity of SM Sec. S6 now gives an **exterior** result,
 $$
  \begin{split}
  [r^4\log r]\,a&=\epsilon^3\Lambda+O(\epsilon^4),\\
@@ -186,7 +188,7 @@ $$
 $$
 It is $-20\epsilon^3q^2o/(189\sqrt3)+O(\epsilon^4)$ at $(1,1,1)/\sqrt3$. A separate computation solves the nonlinear **exterior** equations (1), (7) in their own gauge for this interaction, through two quadrupoles and one octupole. It recovers both harmonics and (14) by the static contraction $F^2=-2|d\Phi|_{\bar g}^2$. Positive-weight RN or fast descendants cannot enter this cubic interaction at weight four. Lower-order changes of radius and angle do not mix a log into the smooth lower jets. [Exterior recurrence](exterior_cubic_check.py) · [Exact output](exterior_cubic_output.txt)
 
-As a normalization check, replacing $xyz$ by $P_3(z)$ in $G_3$ gives the non-symmetric example of SM S2 with the same $q,o$. Its coefficient in $F^2$, divided by $\epsilon^3 q^2o$ at leading order, is
+As a normalization check, replacing $xyz$ by $P_3(z)$ in $G_3$ gives the nonaxisymmetric example evaluated here with the same $q,o$. Its coefficient in $F^2$, divided by $\epsilon^3 q^2o$ at leading order, is
 $$
  \frac{20}{63}P_3(z)-\frac{1900}{693}P_5(z)
        +\frac{475}{66}z(1-z^2)^2\cos4\phi .
@@ -207,7 +209,7 @@ In common background proper-radius coordinates, write the distorted electrovacuu
 
 The pressure margin survives this operation. On the plateau the change of stress is $O(\epsilon)$. At the inner edge the field values and first two derivatives of the shell and continued RN background differ by $O(\mu)$. Indeed in proper radius $\sigma$, $\mathcal R_{\sigma\sigma}=m/\mathcal R^2-1/\mathcal R^3-4\pi\mathcal R\mu$, and $(\log N_b)_\sigma,\ (\Phi_b)_\sigma$ involve $m,\mathcal R,N_b$ but no density derivative. The integrals from the inner edge are bounded by a constant times its local density on a nondecreasing ramp. The distorted core and the continued inner RN background each solve electrovacuum, so the mixed difference of the smooth residual map is $O(\epsilon\mu)$ there. On the outer ramp (15) applies directly. Thus the **material dominant energy condition** holds for small tides. To obtain RN everywhere at $\epsilon=0$, use $\mu=K_0\epsilon\mu_0$, $\epsilon>0$, with the fixed constant $K_0$ large enough to dominate the cutoff stress and then $\epsilon$ small. The asymptotic clock rescaling is $1+O(\epsilon)$. If $v$ is multiplied by a constant, the reciprocal rescaling of $r$ keeps $g_{vr}=1$, so (14) keeps its leading cubic coefficient. The explicit family can use the three half-turns throughout. It has no strut. The source stresses in this completion are tailored and generally anisotropic. [Shell construction and edge estimate](#force-balance-and-a-distant-material-completion)
 
-The applied moments can thus be generic even for an exterior that is exactly spherical *outside* its matter. Global source-free static electrovacuum with the usual regularity and asymptotic hypotheses obeys a restrictive RN/MP classification. A single axisymmetric companion has zero obstruction for the separate reason given by the common-axis theorem of the Letter (proof in SM S4) whenever its regular-axis hypotheses hold. Physical-source discussions for linear perturbations and MP examples provide complementary boundary-condition checks. [Chruściel and Tod, static electrovacuum classification](https://arxiv.org/abs/gr-qc/0512043) · [Deformations of Extremal Black Holes and the UV, Appendix D](https://doi.org/10.1103/PhysRevD.111.024056)
+The applied moments can thus be generic even for an exterior that is exactly spherical *outside* its matter. Global source-free static electrovacuum with the usual regularity and asymptotic hypotheses obeys a restrictive RN/MP classification. A single axisymmetric companion has zero obstruction for the separate reason given by the common-axis theorem of the Letter (proof in SM Sec. S8) whenever its regular-axis hypotheses hold. Physical-source discussions for linear perturbations and MP examples provide complementary boundary-condition checks. [Chruściel and Tod, static electrovacuum classification](https://arxiv.org/abs/gr-qc/0512043) · [Deformations of Extremal Black Holes and the UV, Appendix D](https://doi.org/10.1103/PhysRevD.111.024056)
 
 ## 5. Sharp regularity and infalling curvature
 
@@ -240,7 +242,7 @@ Indeed $r=\dot r_H(\tau-\tau_H)+O((\tau-\tau_H)^2)$ at a transverse crossing, wi
 
 ## Verification and reproduction
 
-The exterior transfer and nonlinear existence argument above are derived here. SM S2 and S4 supply the general Gaussian-null obstruction polynomial and the all-order common-axis theorem. The tests exercise independent coordinate gauges, full field-equation residuals, angular projections and the physical invariant.
+The exterior transfer and nonlinear existence argument above are derived here. SM Secs. S6 and S8 supply the general Gaussian-null obstruction polynomial and the all-order common-axis theorem. The tests exercise independent coordinate gauges, full field-equation residuals, angular projections and the physical invariant.
 
 | Check | Reproduction files and saved outputs |
 |---|---|
@@ -251,17 +253,17 @@ The exterior transfer and nonlinear existence argument above are derived here. S
 | Both $\ell=3,5$ log tensors in all 14 homogeneous 4D equations, nine angular field coefficients against the archived stereographic solver, full-sphere $P_3$ example | [Python](regularity_check.py) · [output](regularity_check_output.txt) · [Wolfram](regularity_check.wl) · [output](regularity_wolfram_output.txt) |
 | Exact pointwise 4D substitution of the exported finite jet with and without its logarithms, three points, and a separate all-$m$ rational-data comparison with the 18-component Gaussian-null solve | [Runner](exterior_4d_residual.py) · [component residuals](exterior_4d_residual.txt) · [all-$m$ comparison](exterior_all_m.txt) |
 
-The algebra assumes $s>0$, a positive lapse and quotient metric, $1-hb>0$, regular sphere tensors, integer multipoles, and the stated future affine and electrostatic conventions. The invariant Richardson extrapolations for the non-symmetric example of SM S2 are $-1.624697942671,\ 0.144287774612,\ -2.424242424242$ at the three test points. Each agrees with its independently projected coefficient to the displayed precision. All 18 components agreed exactly in the deterministic all-$m$ rational spot check. The existence statement on a fixed small-data buffer and the shell pressure margin follow from the estimates in Sections 2 and 4.
+The algebra assumes $s>0$, a positive lapse and quotient metric, $1-hb>0$, regular sphere tensors, integer multipoles, and the stated future affine and electrostatic conventions. The invariant Richardson extrapolations for the nonaxisymmetric example evaluated here are $-1.624697942671,\ 0.144287774612,\ -2.424242424242$ at the three test points. Each agrees with its independently projected coefficient to the displayed precision. All 18 components agreed exactly in the deterministic all-$m$ rational spot check. The existence statement on a fixed small-data buffer and the shell pressure margin follow from the estimates in Sections 2 and 4.
 
 ## Linear exterior in a Weyl seed and in Gaussian null coordinates
 
-The Weyl seed uses $h_{\rm W}=h-1$ and $q=b/(1-b)$ in terms of the polar variables of SM S5. On the RN background $b=0$, so $\delta q=\delta b$. The radial profiles use different coordinate gauges and give the same horizon transfer determinant.
+The Weyl seed uses $h_{\rm W}=h-1$ and $q=b/(1-b)$ in terms of the polar variables of SM Sec. S9. On the RN background $b=0$, so $\delta q=\delta b$. The radial profiles use different coordinate gauges and give the same horizon transfer determinant.
 
 Use $M=Q=1$, $s=R_{\rm RN}-1>0$, $R=1+s$, $N_0=\Phi_0=s/R$, and the Killing time of the unperturbed RN exterior. All changes in fields below are first variations. A spherical harmonic of any fixed normalization can be used at both ends.
 
 ### Weyl derivation and completeness
 
-For one axisymmetric seed write the metric as $-N^2dt^2+N^{-2}[e^{2\kappa}(ds^2+s^2d\theta^2)+s^2\sin^2\theta\,d\phi^2]$ and $A=\Phi\,dt$. Put $h=2/(N+\Phi)-1$ and $q=(\Phi-N)/(2-\Phi+N)$. The RN fields are $h_0=1/s,\ q_0=\kappa_0=0$. Substitution in Letter Eq. (4) gives
+For one axisymmetric seed write the metric as $-N^2dt^2+N^{-2}[e^{2\kappa}(ds^2+s^2d\theta^2)+s^2\sin^2\theta\,d\phi^2]$ and $A=\Phi\,dt$. Put $h=2/(N+\Phi)-1$ and $q=(\Phi-N)/(2-\Phi+N)$. The RN fields are $h_0=1/s,\ q_0=\kappa_0=0$. Substitution in Eq. (S105) gives
 $$
 \Delta_0\delta q=0,\qquad \Delta_0\delta h=-2\delta q/s^4 .
 $$
@@ -280,7 +282,7 @@ The Legendre recurrence and elementary flatness then yield
 $\delta\kappa=4\ell b s^{\ell-1}(P_{\ell-2}-P_\ell)/(2\ell-1)$.
 An unprojected Weyl seed can include lower spatial multipoles. Take the irreducible degree-$\ell$ projection of the entire linearized solution and its rotated copies. Since the field equations linearized about RN commute with rotations, these give all $m$. For exhaustiveness, the difference between any two solutions with the same $\delta q$ has linearized Ricci-flat three-dimensional quotient metric. This follows from $R_{ij}=2N^{-2}(N_iN_j-\Phi_i\Phi_j)$, with $\Phi_0=N_0$. Three-dimensional flatness then fixes this quotient up to a diffeomorphism on the simply connected shell. The remaining potential is an MP harmonic. The decaying solid harmonics are singular at the centred horizon, with a dipolar displacement of its location counted as gauge.
 
-### Exact radial profiles in the horizon gauge of SM S1
+### Exact radial profiles in the horizon gauge of SM Sec. S6
 
 Let $Y$ be the degree-$\ell$ harmonic after projection. In the formulas below evaluate the following profiles at $s=r>0$, and put $N=N_0,\ J=\ell(\ell+1)$. The lapse perturbation in static coordinates is $\delta N=NpY$, and the radial coefficients in the spatial metric are
 $$
@@ -405,7 +407,7 @@ On the cutoff transition, the residual changes by $O(\epsilon)$ and the density 
 
 This completion exemplifies a static asymptotically flat exterior with deliberately supported distant matter. The tidal moments in the electrovacuum buffer describe the applied fields on the central hole. They are independent of the ADM multipoles of the whole system, whose external region can be chosen exactly spherical here. In a globally source-free, asymptotically flat and regular static electrovacuum spacetime, the applicable uniqueness hypotheses instead lead to RN or Majumdar–Papapetrou. [Chruściel and Tod, classification of static electro-vacuum spacetimes](https://arxiv.org/abs/gr-qc/0512043)
 
-The unchanged `solution_examplenum.json` is the independent stereographic witness used by the pointwise residual and regularity checks.
+The [shared solution](../non_axisymmetric/implementation_b/solution_examplenum.json) is the independent stereographic witness used by the pointwise residual and regularity checks.
 
 ## Commands and expected outputs
 
@@ -421,4 +423,4 @@ The unchanged `solution_examplenum.json` is the independent stereographic witnes
 | `python -B regularity_check.py` | regularity and nine angular fields. `regularity_check_output.txt` | 11.7 |
 | `wolframscript -file regularity_check.wl` | five regularity and invariant checks. `regularity_wolfram_output.txt` | 5.4 |
 
-Times are wall seconds. The [smoke-test record](../SMOKE_TESTS.md) gives the exit status and comparison for each command.
+Times are wall seconds. The [smoke-test record](../SMOKE_TESTS.md) lists the individual comparisons.

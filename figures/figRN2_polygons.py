@@ -1,13 +1,14 @@
-"""Fig. 2 of the Reissner-Nordstrom Letter (full width): N equal masses on a regular polygon, from one companion to
+"""Polygons in the Reissner-Nordstrom Letter (full width): N equal masses on a regular polygon, from one companion to
 the uniform ring.
 
 One mass and two opposite masses are collinear with the hole: the tide has a common axis (dashed) and the extremal
-horizon is analytic. For N >= 3 the first logarithm is r^(N+1) log r; its coefficient in F_{mu nu}F^{mu nu} at unit
+horizon is analytic. For a nonzero horizon quadrupole and an excited slow mode of degree N >= 3, the first logarithm is r^(N+1) log r.
+Its coefficient in F_{mu nu}F^{mu nu} at unit
 amplitudes is
     G_N = -4(N+2) [alpha_N + alpha_{N+2} ((2N+3) cos^2 th - 1)] sin^N th cos(N phi),
     alpha_N = -18 N(N-1)(N-2)(N+3) / [(N+1)^2 (2N+1)(2N+3)^2],
     alpha_{N+2} = -6 N(N-2)(N+3)(2N^2+8N+15) / [(N+1)^2 (2N+3)^2 (2N+5)],
-exact for N = 3..7 (../regular_polygons/; both vanish at N = 2); N = 3 is Eq. (2) of the Letter. The
+exact for N = 3..7 (../regular_polygons/; both vanish at N = 2); N = 3 is the triangle example. The
 uniform ring, the limit of large N at fixed total mass, is axisymmetric and has no logarithm. Each map shows the
 northern hemisphere of the horizon from above in the polar equal-area projection rho = sin(th/2)/sin(pi/4) (the
 southern hemisphere is its mirror image), normalized to its maximum; dark curves are the zeros, dots the directions
@@ -121,6 +122,20 @@ for case in CASES:
             Z = Z / np.max(np.abs(Z))
             t.pcolormesh(Xg, Yg, Z, cmap="RdBu_r", vmin=-1, vmax=1, shading="gouraud", rasterized=True, zorder=1)
             t.contour(Xg, Yg, Z, levels=[0.0], colors="0.25", linewidths=0.4, zorder=2)
+            # Equal-width white plus and minus strokes distinguish the two signs in grayscale.
+            # Choose the strongest interior lobe and its immediate neighbor.
+            radial=G(N,th,0.)
+            ii=np.argmax(radial)
+            radius=float(np.sqrt(2)*np.sin(th[ii]/2))
+            assert G(N,th[ii],0.)>0 and G(N,th[ii],pi/N)<0 and 0.4<radius<.85
+            for j in (0,1):
+                theta0=PHI0+j*pi/N
+                xmark,ymark=radius*np.cos(theta0),radius*np.sin(theta0)
+                def stroke(dx,dy):
+                    t.plot([xmark-dx,xmark+dx],[ymark-dy,ymark+dy],
+                           color="white",lw=.90,solid_capstyle="round",zorder=3.8)
+                stroke(.076,0)
+                if not j:stroke(0,.076)
             t.add_patch(plt.Circle((0, 0), 1.0, fc="none", ec="black", lw=0.6, zorder=3))
             result, analytic = rf"$r^{{{N + 1}}}\,\log r$", False
         t.scatter([RM * np.cos(p) for p in phis], [RM * np.sin(p) for p in phis], s=9.0, c=DARK, edgecolors=DARK,
@@ -161,7 +176,6 @@ def check_and_save_tiles(fig, name, outdir):
             problems.append(f"overlap: '{t1.get_text()[:30]}' <-> '{t2.get_text()[:30]}'")
     fig.savefig(outdir / f"{name}.pdf", dpi=600)
     fig.savefig(outdir / f"{name}_300dpi.png", dpi=300)
-    fig.savefig(outdir / f"{name}_600dpi.png", dpi=600)
     rep = [f"figure {name}: size {fig.get_size_inches()} in", f"{len(boxes)} text items checked"]
     rep += problems or ["no automatic problems found"]
     (outdir / f"{name}_check.txt").write_text("\n".join(rep), encoding="utf-8")

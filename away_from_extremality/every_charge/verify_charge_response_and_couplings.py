@@ -1,10 +1,9 @@
-"""Numbers added to the Letter and to Sec. S8 of the Supplemental Material with the worldline couplings and Fig. 4:
-recomputed from the cubic couplings of route A and compared with the values printed in the text.
+"""Check the worldline couplings and the charge dependence in Fig. 4 using route A.
 
-  Letter Eq. (7):   (kappa_1, kappa_2, kappa_3) = (64/1002375) (18, -35, -10), and 30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
-  SM, paragraph "Worldline couplings": k_a = -16/2413125, k_b = 32/289575; the fourth contraction is (-1/2, 2, 1)
-      times the three of Eq. (7); reciprocity (the quadrupole induced by one quadrupole and two octupoles)
-  SM Eq. (S33) and Fig. 4: the response to three neutral masses on a triangle at every charge
+  End Matter Eq. (17):   (kappa_1, kappa_2, kappa_3) = (64/1002375) (18, -35, -10), and 30 kappa_1 + 14 kappa_2 + 5 kappa_3 = 0
+  SM Sec. S4, Eqs. (S50) and (S54): k_a = -16/2413125, k_b = 32/289575; the fourth contraction is (-1/2, 2, 1)
+      times the three of Eq. (17); reciprocity (the quadrupole induced by one quadrupole and two octupoles)
+  SM Eqs. (S43)-(S44) and Fig. 4: the response to three neutral masses on a triangle at every charge
   Fig. 4 and its caption: values at Q = 0, decrease with the charge, orders k^7 and k^9 at extremality
 
 Run from this folder:  python -B verify_charge_response_and_couplings.py
@@ -40,11 +39,11 @@ print()
 check("k_a = -16/2413125 (octupole sector, value of arXiv:2611.25059)", E.oct_sol["k_a"], Rat(-16, 2413125))
 check("k_b = 32/289575 (octupole sector, value of arXiv:2611.25059)", E.oct_sol["k_b"], Rat(32, 289575))
 kap = sp.Matrix([E.mix[f"kappa_{a}"] for a in (1, 2, 3)])
-check("Letter Eq. (7): kappa = (64/1002375) (18, -35, -10)", kap, Rat(64, 1002375)*sp.Matrix([18, -35, -10]))
+check("End Matter Eq. (17): kappa = (64/1002375) (18, -35, -10)", kap, Rat(64, 1002375)*sp.Matrix([18, -35, -10]))
 null = E.Mat.nullspace()
 assert len(null) == 1
 nv = null[0]/null[0][3]
-check("fourth contraction = (-1/2, 2, 1) times the three of Eq. (7)", -sp.Matrix(nv[:3]), sp.Matrix([Rat(-1, 2), 2, 1]))
+check("fourth contraction = (-1/2, 2, 1) times the three of Eq. (17)", -sp.Matrix(nv[:3]), sp.Matrix([Rat(-1, 2), 2, 1]))
 check("reciprocity: the quadrupole induced by (q, o, o) from the same couplings", E.worst, 0)
 ax = sp.Matrix(E.axis)
 check("common axis: the contractions are proportional to (30, 14, 5)", ax/ax[2]*5, sp.Matrix([30, 14, 5]))
@@ -73,14 +72,14 @@ for l, h in ((3, octu), (5, test5)):
     tG, tE = (sp.expand(tails[s].subs(neutral)) for s in ("G", "E"))
     N, P = sp.expand(M*tG + Qc*tE), sp.expand(Qc*tG + M*tE)
     calN[l] = N
-    check(f"SM Eq. (S33), l = {l}, lapse", N, sp.expand(TEXT[l][0]))
-    check(f"SM Eq. (S33), l = {l}, potential", P, sp.expand(TEXT[l][1]))
+    check(f"SM Eqs. (S43)-(S44), l = {l}, lapse", N, sp.expand(TEXT[l][0]))
+    check(f"SM Eqs. (S43)-(S44), l = {l}, potential", P, sp.expand(TEXT[l][1]))
     d = fig[f"l{l}"]
     check(f"data of Fig. 4, l = {l}", sp.Matrix([N.coeff(M, 4), N.coeff(M, 2).coeff(Qc, 2), N.coeff(Qc, 4),
                                                 P.coeff(M, 3).coeff(Qc, 1), P.coeff(M, 1).coeff(Qc, 3)]),
           sp.Matrix([Rat(s) for s in d["N"] + d["P"]]))
 
-# Schwarzschild end: R_l2 times the logarithms of the triangle quoted below Eq. (S29)
+# Schwarzschild end: R_l2 times the logarithms of the triangle quoted below Eq. (S54)
 R32, R52 = R.legendre_ratio(3, "G"), R.legendre_ratio(5, "G")
 check("Q = 0, l = 3: R_32 * 392/165", calN[3].subs({M: 1, Qc: 0}), R32*Rat(392, 165))
 check("Q = 0, l = 5: R_52 * 392/715", calN[5].subs({M: 1, Qc: 0}), R52*Rat(392, 715))

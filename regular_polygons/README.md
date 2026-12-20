@@ -1,10 +1,10 @@
 # Regular polygons
 
-Letter Fig. 2 and SM S3 ("Regular polygons").
+Figure 2 and Eq. (S104) give the polygon sequence for a nonzero horizon quadrupole and a slow mode of degree $N$.
 
 $N\ge3$ equal masses at the vertices of a regular polygon centered on the hole in the plane $n_3=0$ produce a tide with only the harmonics $m\equiv0\pmod N$, $\ell+m$ even, an axisymmetric quadrupole $\mathcal Q=\epsilon_{\mathcal Q}P_2(n_3)$, and no net force. The first non-axisymmetric datum is the second-tower mode $\epsilon_T\sin^N\theta\cos N\phi$ at level $N-1$, and the first logarithm is at level $N+1$:
 $$[r^{N+1}\log r]\,F_{\mu\nu}F^{\mu\nu}=-4(N+2)\,\epsilon_{\mathcal Q}^2\epsilon_T\,[\alpha_N+\alpha_{N+2}((2N+3)\cos^2\theta-1)]\sin^N\theta\cos N\phi,$$
-$\alpha_N=-18N(N-1)(N-2)(N+3)/[(N+1)^2(2N+1)(2N+3)^2]$ and $\alpha_{N+2}=-6N(N-2)(N+3)(2N^2+8N+15)/[(N+1)^2(2N+3)^2(2N+5)]$. These closed forms are the $m=N$ column of the matrix in [higher_levels](../higher_levels/README.md) ($c=N-1$); here they are checked against direct solutions for $N\le10$. For $N=3$ they give Eq. (2) of the Letter.
+$\alpha_N=-18N(N-1)(N-2)(N+3)/[(N+1)^2(2N+1)(2N+3)^2]$ and $\alpha_{N+2}=-6N(N-2)(N+3)(2N^2+8N+15)/[(N+1)^2(2N+3)^2(2N+5)]$. These closed forms are the $m=N$ column of the matrix in [higher_levels](../higher_levels/README.md) ($c=N-1$); here they are checked against direct solutions for $N\le10$. For $N=3$ they give the two terms of Eq. (S86), in unit horizon amplitudes.
 
 | Command | Check and expected output | Time (s) |
 |---|---|---:|

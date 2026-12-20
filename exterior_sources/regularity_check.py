@@ -76,7 +76,7 @@ def exported_tensor_check(p3, p5):
         )
         result["H"+name] = s.diff(h, coordinate)
         result["B"+name] = s.diff(b, coordinate)
-    path = Path(__file__).resolve().parent / "solution_examplenum.json"
+    path = Path(__file__).resolve().parents[1] / "non_axisymmetric" / "implementation_b" / "solution_examplenum.json"
     logs = json.loads(path.read_text(encoding="utf-8"))["log"]
     for name, value in result.items():
         row = logs[name]

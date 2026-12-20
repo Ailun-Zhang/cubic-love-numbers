@@ -20,11 +20,11 @@ ok   l=5 integers (1568, -606, 520 | 2040, -286, -272)
 ok   second tower: L_5^G = -(3/16) k^4 (M+Q)^3 lambda_5
 ok   second tower: L_5^E = -L_5^G
 ok   second tower: L_3^G + L_3^E = (1/8) k^4 (M+Q)^3 lambda_3
-ok   Letter Eq. (6), lapse: -(2/24255)(7M+4Q) lambda_5
-ok   Letter Eq. (6), potential: -(2/24255)(4M+7Q) lambda_5
-ok   old Eq. (6) at M=Q=1: -(16/2205)
-ok   Eq. (S32), lapse
-ok   Eq. (S32), potential (M and Q exchanged)
+ok   Eq. (S62), lapse: -(2/24255)(7M+4Q) lambda_5
+ok   Eq. (S62), potential: -(2/24255)(4M+7Q) lambda_5
+ok   Eq. (S62), leading term at M=Q=1: -(16/2205)
+ok   Selected tower, degree three before combining the two fields in Eq. (S61), lapse
+ok   Selected tower, degree three before combining the two fields in Eq. (S61), potential (M and Q exchanged)
 ok   triangle and half-turn k^7 coefficients (-18/49, -16/147)
 ok   dipole part at l=3, lapse: (64/147, -16/49)
 ok   dipole part at l=3, potential: (64/147, -16/49)

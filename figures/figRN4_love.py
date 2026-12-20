@@ -1,12 +1,12 @@
-"""Fig. 4 of the Reissner-Nordstrom Letter (single column): the cubic response from Schwarzschild to extremality.
+"""Charge dependence for the Reissner-Nordstrom Letter (single column): the cubic response from Schwarzschild to extremality.
 
 A black hole of mass M and charge Q in the static tide of three equal neutral masses on a triangle (quadrupole
 G2 P2(cos th), octupole G3 sin^3 th cos 3 phi, no growing moment of the electric potential). At third order the lapse N
 and the electric potential Phi acquire the decaying harmonics
     delta N, delta Phi  contains  G2^2 G3 k^(l+4) {calN_l, calP_l}(M, Q) h_l(n) / rho^(l+1),   k = sqrt(M^2 - Q^2),
-with the exact polynomials calN_l, calP_l of love_charge.json (written by love_charge_data.py). The figure shows
+with the exact polynomials calN_l, calP_l of love_charge.json. The figure shows
 k^(l+4) calN_l and k^(l+4) calP_l at fixed M, each divided by its Schwarzschild value calN_l(M, 0) M^(l+4), for l = 3
-and l = 5. The glyph in the corner is the configuration, drawn as in Fig. 2: the horizon, the circle of the masses and
+and l = 5. The glyph in the corner is the configuration, drawn as in the polygon figure: the horizon, the circle of the masses and
 the three masses.
 """
 import json
@@ -42,13 +42,13 @@ def curves(l):
 n3, p3 = curves(3)
 n5, p5 = curves(5)
 
-W_IN, H_IN = pubstyle.WIDTH["aps1"], 2.20
+W_IN, H_IN = pubstyle.WIDTH["aps1"], 2.12
 AX = [0.132, 0.205, 0.845, 0.775]
 fig = plt.figure(figsize=(W_IN, H_IN))
 ax = fig.add_axes(AX)
 ax.set_xlim(0.0, 1.0)
 ax.set_ylim(0.0, 1.06)
-ax.set_ylabel("induced moment (normalized)", labelpad=3)
+ax.set_ylabel("mixed moment (normalized)", labelpad=2)
 ax.set_xticks([0, 0.2, 0.4, 0.6, 0.8, 1.0])
 ax.set_xticklabels(["0", "0.2", "0.4", "0.6", "0.8", "1"])
 ax.set_yticks([0, 0.25, 0.5, 0.75, 1.0])
@@ -76,7 +76,7 @@ ax.text(0.385, 0.455, r"$\ell=5$", color=RED, fontsize=FS, ha="right", va="cente
 
 
 def glyph(x0, y0, size, n_masses):
-    """The configuration as in Fig. 2: horizon (circle), the circle of the masses and the masses, seen from above."""
+    """The configuration as in the polygon figure: horizon (circle), the circle of the masses and the masses, seen from above."""
     a = ax.inset_axes([x0, y0, size, size*(AX[2]*W_IN)/(AX[3]*H_IN)])
     a.set_aspect("equal")
     a.set_xlim(-1.3, 1.3)

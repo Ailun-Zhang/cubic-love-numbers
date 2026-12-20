@@ -1,4 +1,4 @@
-"""Held-out check of Codex's closed form (report.md, Eqs. (1)-(2)) against implementation-B runs at c = 9."""
+"""Test the closed forms in derivation/REPORT.md, Eqs. (1)-(2), on the c = 9 runs of implementation B."""
 import json
 import sys
 from pathlib import Path

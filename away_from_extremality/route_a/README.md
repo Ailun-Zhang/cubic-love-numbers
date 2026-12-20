@@ -1,6 +1,8 @@
 # Cubic electrostatic tidal response of near-extremal RN
 
-Route A supports Letter Eq. (6), SM S8 and the “Cubic Love numbers” row of Table S1. A charging transformation of the full non-extremal solution gives the response exactly in $k$ at cubic tidal order. The tables give its expansion through $k^9$. Route B uses inner-region matching. The force-balance relation $MG_1=QE_1$ is exact at linear tidal order. With $Q=1$ and $D=E_1$, the equality $E_1-G_1=k^2D/2$ in SM S8 is its expansion through $k^2$.
+[radial_samples.py](radial_samples.py) records the inputs evaluated by [numerical_check.py](numerical_check.py). The [radial amplitudes](radial_tails.csv) and [finite-gap samples](gap_samples.csv) permit separate fits. See the [fit results](radial_samples_output.txt) and [data dictionary](../../figures/data/README.md).
+
+Route A supports Eqs. (4) and (9)–(11), SM Secs. S2–S5 and the “Cubic moments” row of Table S2. A charging transformation of the full non-extremal solution gives the response exactly in $k$ at cubic tidal order. The tables give its expansion through $k^9$. Route B uses inner-region matching. The force-balance relation $MG_1=QE_1$ is exact at linear tidal order. With $Q=1$ and $D=E_1$, the equality $E_1-G_1=k^2D/2$ in Sec. S5 is its expansion through $k^2$.
 
 The mass-centred, horizon-generated response first appears at third order in the tidal amplitude. For general data the physical electric dipole and both degree-three moments start at $k^7$. At degree five both moments are
 $$
@@ -168,7 +170,7 @@ $$
  \lambda_5&=\Pi_5\!\left[O(-57H_2/22+1235H_4/396)\right].
 \end{aligned}
 $$
-All four equivariant maps, including the zero QQD contribution in degree five, were recovered without inserting these coefficients into the finite-temperature solve. The linear transfer uses the same round angular frame and ingoing normalization as the exterior solution. The radial quotient lapse has no log in these homogeneous logarithmic partners. In $F^2=-2|d\Phi|_{\bar g}^2$ only the radial cross term with $\Phi_0'(0)=1$ can then contribute at $r^4\log r$. Differentiating $r^5\log r$ gives $-20(\lambda_3+\lambda_5)$, in agreement with SM S2. [Extremal comparison](extremal_axis_output.txt) · [Extremal projection](../../non_axisymmetric/implementation_b/check_formula.py) · [Exterior transfer](../../exterior_sources/README.md)
+All four equivariant maps, including the zero QQD contribution in degree five, were recovered without inserting these coefficients into the finite-temperature solve. The linear transfer uses the same round angular frame and ingoing normalization as the exterior solution. The radial quotient lapse has no log in these homogeneous logarithmic partners. In $F^2=-2|d\Phi|_{\bar g}^2$ only the radial cross term with $\Phi_0'(0)=1$ can then contribute at $r^4\log r$. Differentiating $r^5\log r$ gives $-20(\lambda_3+\lambda_5)$, as in Eqs. (S81) and (S86). [Extremal comparison](extremal_axis_output.txt) · [Extremal projection](../../non_axisymmetric/implementation_b/check_formula.py) · [Exterior transfer](../../exterior_sources/README.md)
 
 The two seed response ratios at degree three are $R_{32}=8/105,\ R_{31}=-16/525$. They weight $L_G^0,L_E^0$ differently in $D_7$. In $E_9-N_9$ the same two terms have relative coefficients $-1/2,+1/2$. Eliminating the two seed amplitudes gives the boxed degree-three identity. In degree five $R_{52}/R_{51}=-7/4$; the actual QQO log satisfies $L_G^0+L_E^0=0$. Using its slow transfer gives $-16\lambda_5/2205$. The leading degree-three mode has equal lapse and electric tails. At extremality this is the decaying MP harmonic, $\delta h\propto\rho^{-4}$, giving $\delta a_{\rm GNC}\propto\rho^{-3}$ in the throat. Its exponent is $-c-1$ for $c=2$. Thus the weight-four input also excites a channel which is nonresonant at weight four. The boxed difference isolates the $c=4$ signal. Since $k=2\pi T+O(T^2)$ in charge units, the two thresholds correspond to seventh and ninth powers of the temperature at leading order.
 
@@ -221,4 +223,4 @@ The calculation fixes the odd buffer response at order $\epsilon^3$. The even fa
 | `python -B verify_coefficients.py` | 87 exact polarized projections. `direct_coefficients_output.txt` | 7.3 |
 | `wolframscript -file wolfram_checks.wl` | 17 radial modes, 17 tail/log ratios and two triangle projections. `wolfram_output.txt` | 8.1 |
 
-Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) gives the exit status and comparison for each command.
+Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) lists the individual comparisons.

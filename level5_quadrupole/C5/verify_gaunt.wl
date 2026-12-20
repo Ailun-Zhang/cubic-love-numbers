@@ -7,7 +7,7 @@ Clear["LevelFiveCubicGaunt`*"];
 dir = DirectoryName[$InputFileName];
 coupling = Import[FileNameJoin[{dir, "cubic.json"}], "RawJSON"]["cubic"];
 fresh = FileNameJoin[{DirectoryName[dir], "A5", "full_logs.json"}];
-archived = FileNameJoin[{dir, "exact_logs.json"}];
+archived = FileNameJoin[{DirectoryName[dir, 2], "non_axisymmetric", "implementation_a", "exact_logs.json"}];
 logs = Import[If[FileExistsQ[fresh], fresh, archived], "RawJSON"]["5"];
 species = <|"U" -> {1,0}, "Q" -> {1,2}, "D" -> {2,1}, "O" -> {2,3},
             "S" -> {3,2}, "T" -> {3,4}|>;

@@ -1,105 +1,47 @@
-# Horizon Resonances Give Black Holes Cubic Love Numbers: code and data
+# Horizon Resonances Give Black Holes Cubic Love Numbers
 
-Code and data for the Letter
+**Alan Zhang** · McMaster University and Perimeter Institute for Theoretical Physics
 
-> **Horizon Resonances Give Black Holes Cubic Love Numbers**
->
-> Alan Zhang (Department of Physics and Astronomy, McMaster University, and Perimeter Institute for Theoretical Physics)
->
-> [arXiv:2612.01349](https://arxiv.org/abs/2612.01349)
+[Paper](https://arxiv.org/abs/2612.01349) · [Calculations by equation](REPRODUCING.md) · [Figures](figures/README.md) · [Data](figures/data/README.md) · [Citation](CITATION.cff)
 
-What can an uncharged black hole tell us about the horizon of an extremal charged one? Under the same gravitational tide, the exterior response of a Schwarzschild black hole fixes the coefficient of a logarithm in the electromagnetic invariant at the extremal horizon. The two measurements probe the same cubic resonance.
+A static tide can induce a multipole outside a Schwarzschild black hole and spoil the smoothness of an extremal charged horizon. One cubic resonance governs both effects. For the same applied gravitational quadrupole and octupole, Eq. (4) relates the exterior moment of degree five to the coefficient of a logarithm in the electromagnetic invariant at the horizon. With a nonzero horizon quadrupole, the fields are smooth up to the extremal horizon precisely when all free moments share an axis.
 
-**[Revised Letter, code and tests](v2/README.md)** · [Numerical tables and map grids](v2/data/README.md) · [First-preprint snapshot](https://github.com/Ailun-Zhang/cubic-love-numbers/tree/ad7c345ea5f4449b46a789831ec606a89c87e690)
+[![The first horizon logarithm for equal sources arranged on a regular polygon](figures/figRN2_polygons_300dpi.png)](figures/figRN2_polygons.pdf)
 
-To reproduce the triangle prediction with the Python standard library alone, run this command from the repository root.
+*Figure 2.* A triangle gives a logarithm at radial order four, a square at order five and a pentagon at order six. For $N$ equal sources on a regular polygon, the first logarithm occurs at order $N+1$ when the quadrupole and the slow mode of degree $N$ are both excited ($N\ge3$). The colors show the signed coefficient in the Maxwell invariant, scaled to unit peak magnitude. [Angular maps and normalization](figures/data/README.md)
+
+## Check the prediction
+
+Run this from the repository root with Python 3.12. It uses only the standard library.
 
 ```sh
-python -B v2/checks/triangle.py
+python -B away_from_extremality/schwarzschild_check/triangle.py
 ```
 
-The Schwarzschild coefficient $1792/1061775$ gives the extremal coefficient $76/11$. Reversing a small tilt between two applied tides provides a signed check. The [exact output](v2/results/triangle.txt) includes the contractions, angular norms and both slopes.
+For the triangle, the Schwarzschild coefficient $1792/1061775$ predicts the horizon coefficient $76/11$. Reversing a small tilt gives a second test, with horizon slope $-304/231$ per radian in a fixed angular frame. [Calculation](away_from_extremality/schwarzschild_check/triangle.py) · [Exact output](away_from_extremality/schwarzschild_check/triangle_output.txt)
 
-The [v2 guide](v2/README.md) follows the revised numbering, including the End Matter and Supplemental Material. The original calculations remain in their existing directories. The table below and the commands for those directories follow [v1](https://arxiv.org/abs/2612.01349v1).
-
-The companion paper, *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* (A. Zhang and Y. Zhou, [arXiv:2611.39093](https://arxiv.org/abs/2611.39093)), has its own [repository](https://github.com/Ailun-Zhang/horizon-resonances).
-
-## Original calculations and numbering
-
-| Folder | Contents | In v1 |
-|---|---|---|
-| [`non_axisymmetric/`](non_axisymmetric/) | Two independent solvers for static tides without symmetry: the cancellation at level three and the logarithms at level four | Eqs. (1) and (2), SM S1–S2 |
-| [`level4_criterion/`](level4_criterion/) | The criterion: the level-four logarithms vanish only for tides with a common axis | SM S3 |
-| [`level5_quadrupole/`](level5_quadrupole/), [`higher_levels/`](higher_levels/), [`regular_polygons/`](regular_polygons/) | Logarithms beyond level four: a pure quadrupole, the lowest non-coaxial multipole at every level, and masses on a regular polygon | SM S2–S3, Fig. 2 |
-| [`near_horizon_series/`](near_horizon_series/), [`weyl_recursion/`](weyl_recursion/), [`factorization/`](factorization/), [`convergence/`](convergence/) | Tides with a common axis: no logarithm at any order, checked by four methods | Eq. (4), SM S4 |
-| [`exterior_sources/`](exterior_sources/) | The matter that produces the tides, the map from applied moments to horizon data, and the regularity of the fields | Eq. (3), SM S5–S6 |
-| [`four_derivative_eft/`](four_derivative_eft/), [`scalar_control/`](scalar_control/) | Four-derivative corrections and a scalar coupling, both of which break integrability | Eq. (5), SM S7 |
-| [`away_from_extremality/`](away_from_extremality/) | The cubic Love numbers at every charge, their Schwarzschild limit with an independent check, the worldline couplings, and the expansion near extremality | Eqs. (6) and (7), Figs. 3 and 4, SM S8 |
-| [`figures/`](figures/) | The four figures and their data | Figs. 1–4 |
-
-At the top level, [`REPRODUCING.md`](REPRODUCING.md) maps each result of the Letter and SM to its script, command and expected output; [`SMOKE_TESTS.md`](SMOKE_TESTS.md) lists the commands run from this copy with their times; [`PATCHES.md`](PATCHES.md) lists the edits made to the original records; and `MANIFEST.sha256` holds the SHA-256 of every file.
-
-## Requirements
-
-* Python 3.12 with the packages pinned in [`requirements.txt`](requirements.txt): SymPy, mpmath, NumPy, SciPy and Matplotlib. The stored results were produced with CPython 3.12.13.
-* Wolfram Language 15 (Mathematica, or wolframscript with a local kernel) runs the `.wl` checks.
-
-## Reproducing the calculation
+## Reproduce the calculations and figures
 
 ```sh
-git clone https://github.com/Ailun-Zhang/cubic-love-numbers.git
-cd cubic-love-numbers
-python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
 python -m pip install -r requirements.txt
-python -I make_manifest.py --check                  # every file matches MANIFEST.sha256
-
-python -B v2/reproduce.py                           # all revised datasets and plots, in a scratch directory
+python -I make_manifest.py --check
+python -B reproduce.py
 ```
 
-The original v1 checks can also be run separately.
+The Python driver evaluates the radial projections, repeats the high-precision fits, regenerates the figures and compares 14 datasets with the stored values. It leaves the checkout unchanged. Use `--mode figures` for the plots alone, or `--out ../rn-results` to keep the outputs in a new directory.
 
-```sh
-cd figures && python -B check_examples.py && cd ..              # level-four logarithms of the examples, Eq. (2)
-cd near_horizon_series && python -B gnc_series.py 3 && cd ..    # common axis: no logarithm through level three
-cd away_from_extremality/every_charge && python -B verify_text_numbers.py && cd ../..          # Eq. (6) and SM S8
-cd away_from_extremality/schwarzschild_check && python -B compute.py --shift-check && cd ../..  # independent check
-```
+For the symbolic calculations, run `Get["verify.wl"]` in a fresh Wolfram Language kernel from the repository root. The [reproduction guide](REPRODUCING.md) lists the individual tests, expected results and assumptions.
 
-The four v1 checks take about fifteen seconds in total. Run each command from the folder shown; `-B` keeps Python from writing bytecode next to the records. The manifest check skips the virtual environment and the other local files that `.gitignore` lists, so it can be repeated at any time. `gnc_series.py` rewrites its stored output with new timings, which the check then lists as changed. Run those original tests in a disposable checkout if you want to retain the original timings.
+## Find a calculation
 
-## Reproducing a specific result
+| Topic | Code and data | Paper |
+|---|---|---|
+| Response at finite charge and the extremal limit | [Radial equations, variational calculation and matching](away_from_extremality/) | Eqs. (4), (8)–(11), Secs. S2–S5 |
+| Tidal shapes and the sign of the response | [Tilt and angular projections](away_from_extremality/angular/) | Eqs. (12)–(15), Figs. 5 and S1 |
+| Schwarzschild couplings and the horizon prediction | [Worldline tensors and the vacuum check](away_from_extremality/schwarzschild_check/) | End Matter, Eqs. (16)–(22) |
+| Onset of the horizon logarithm | [Angular solvers](non_axisymmetric/), [level four](level4_criterion/), [level five](level5_quadrupole/), [higher levels](higher_levels/) and [polygons](regular_polygons/) | Eqs. (5)–(7), Secs. S6–S7 |
+| Smoothness for a common axis | [Series](near_horizon_series/), [Weyl equations](weyl_recursion/), [factorization](factorization/) and [convergence](convergence/) | Sec. S8 |
+| Applied tides and horizon regularity | [Exterior sources](exterior_sources/) | Sec. S9 |
+| Interactions that change the logarithms | [Four-derivative theory](four_derivative_eft/) and [scalar example](scalar_control/) | Sec. S10 |
 
-For the revised results see [v2](v2/README.md). For v1 look up the equation, section or figure in [`REPRODUCING.md`](REPRODUCING.md). Each row names the record, the command and the expected output, and the sections below the table list every command of each folder with its run time. Most checks take seconds; the longest take a few minutes.
-
-## Conventions
-
-The revised Letter uses $k=\sqrt{1-(Q/M)^2}$ and $K=Mk$. The original near-horizon calculations use $M=Q=1$, and "level $n$" is the coefficient of $r^n$. $\mathcal Q$ is the quadrupole part of the level-one coefficient of the electric potential, and $\mathcal D$ and $\mathcal O$ are the dipole and octupole parts of its level-two coefficient; $\lambda_3$ and $\lambda_5$ are the level-four logarithms of v1 Eq. (1). In the original exterior calculation $k=\sqrt{M^2-Q^2}$ and $\varrho$ is the areal radius minus $M$. The notation of the other calculations is in [`REPRODUCING.md`](REPRODUCING.md#notation).
-
-## License
-
-The code and data are released under the MIT License ([`LICENSE`](LICENSE)).
-
-## How to cite
-
-If you use the code or data, please cite the Letter and this repository; [`CITATION.cff`](CITATION.cff) has the same information in machine-readable form.
-
-```bibtex
-@article{Zhang2026CubicLove,
-  author        = {Zhang, Alan},
-  title         = {Horizon Resonances Give Black Holes Cubic {Love} Numbers},
-  year          = {2026},
-  eprint        = {2612.01349},
-  archivePrefix = {arXiv},
-  primaryClass  = {gr-qc}
-}
-
-@software{Zhang2026CubicLoveCode,
-  author  = {Zhang, Alan},
-  title   = {Horizon Resonances Give Black Holes Cubic {Love} Numbers: code and data},
-  version = {1.1.0},
-  year    = {2026},
-  url     = {https://github.com/Ailun-Zhang/cubic-love-numbers}
-}
-```
-
-Questions and reports of problems are welcome as GitHub issues.
+The [companion paper](https://arxiv.org/abs/2611.39093) on near-extremal thermodynamics has a [separate repository](https://github.com/Ailun-Zhang/horizon-resonances). This code and its data are available under the [MIT License](LICENSE).

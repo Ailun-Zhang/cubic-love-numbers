@@ -8,7 +8,7 @@ venv/
 env/
 .ipynb_checkpoints/
 *.egg-info/
-# caches and scratch folders that symbolic/model_probes/rerun_all.py creates beside itself
+# Local caches and scratch directories for calculations and plots
 .mplconfig/
 .tmp/
 

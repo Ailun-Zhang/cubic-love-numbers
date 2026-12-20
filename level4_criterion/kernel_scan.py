@@ -1,4 +1,4 @@
-"""Evaluate Letter Eq. (1) on the real unit sphere, with the L2(dOmega) norm."""
+"""Evaluate Eq. (S81) on the real unit sphere, with the L2(dOmega) norm."""
 from collections import Counter
 from itertools import combinations_with_replacement
 
@@ -8,7 +8,7 @@ import sympy as sp
 
 
 class Sphere:
-    """Product quadrature for harmonic inner products and Eq. (1)."""
+    """Product quadrature for harmonic inner products and Eq. (S81)."""
 
     def __init__(self):
         # Products in a matrix element have degree at most 12. Fourier sums

@@ -1,6 +1,8 @@
 # The level-five quadrupole obstruction at the extremal RN horizon
 
-SM S2 and Table S1, “Level five,” give the two quintic channel coefficients, their axisymmetric zeros and the principal-axis invariant. The cubic terms and the nonzero monopole specialization below extend the calculation to additional data. Equation (3) fixes the normalization of the lower-level obstruction.
+[rank_check.py](rank_check.py) tests the level-five discriminant with independent higher data using the exact spin-weighted coefficients. Run `python -B rank_check.py` from this directory. The [output](rank_check_output.txt) gives the factor $25600/18711$ in Eq. (S95).
+
+Section S7 gives the quintic channel coefficients, their axisymmetric zeros and the principal-axis invariant. Table S2 lists the consistency checks. The cubic terms and the nonzero monopole specialization below extend the calculation to additional data. Equation (S81) fixes the lower-order obstruction in the potential. Equation (S86) gives the corresponding Maxwell invariant for a triangle.
 
 **Every real triaxial quadrupole produces a logarithm in both resonant channels.** For the quadrupole tensor $S=q\,\mathrm{diag}(1,t,-1-t)$, with $q\ne0$, one principal generator already detects the obstruction in the Maxwell invariant,
 
@@ -160,4 +162,4 @@ The spin-weighted calculation, stereographic cases and cubic comparisons have se
 | `python -B quadrupole_covariants.py` | both channels have a two-dimensional covariant basis. `cartesian_quadrupole.json` | 1.1 |
 | `wolframscript -file verify_quadrupole.wl` | project lower-order sources at both resonances. `wolfram_quadrupole.json` | 4.3 |
 
-Times are wall seconds. The [smoke-test record](../SMOKE_TESTS.md) gives the exit status and comparison for each command.
+Times are wall seconds. The [smoke-test record](../SMOKE_TESTS.md) lists the individual comparisons.

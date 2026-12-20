@@ -1,6 +1,6 @@
 # Stereographic level-five solution
 
-Implementation B solves the pure tide $S=\operatorname{diag}(1,t,-1-t)$ in radial Maxwell gauge. The family with symbolic $t$ checks its shape zeros, $t=0$ tests a single triaxial tide, and the monopole $U=-1$ gives the full-RN specialization. The additional cubic cases isolate the independent level-three modes and the $QDO$ and $QO^2$ products. The stored `jet_*.json` files are inputs to the residual checks. The two real-coordinate tests evaluate 22 field and closure equations and the Maxwell invariant at rational points. SM S2 and the “Level five” row of Table S1 use the pure-quadrupole results. [Harmonic coefficients and conventions](../README.md)
+Implementation B solves the pure tide $S=\operatorname{diag}(1,t,-1-t)$ in radial Maxwell gauge. The family with symbolic $t$ checks its shape zeros, $t=0$ tests a single triaxial tide, and the monopole $U=-1$ gives the full-RN specialization. The additional cubic cases isolate the independent level-three modes and the $QDO$ and $QO^2$ products. The stored `jet_*.json` files are inputs to the residual checks. The two real-coordinate tests evaluate 22 field and closure equations and the Maxwell invariant at rational points. SM Sec. S7 and the “First logarithms” row of Table S2 use the pure-quadrupole results. [Harmonic coefficients and conventions](../README.md)
 
 ## Commands and expected outputs
 
@@ -19,4 +19,4 @@ Implementation B solves the pure tide $S=\operatorname{diag}(1,t,-1-t)$ in radia
 | `python -B real_chart.py` | 22 residual components at two rational points. `real_chart.json` | 4.7 |
 | `python -B first_variation.py` | import-only module; exercised by its record driver. | <0.1 |
 
-Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) gives the exit status and comparison for each command.
+Times are wall seconds. The [smoke-test record](../../SMOKE_TESTS.md) lists the individual comparisons.

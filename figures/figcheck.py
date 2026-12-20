@@ -5,7 +5,7 @@ Usage inside a plotting script, after the figure is complete:
     check_and_save(fig, "figB_landscape", outdir)
 Reports: text boxes overlapping each other, text outside the canvas, tick labels
 colliding with axis labels, and the fraction of each axes area occupied by data.
-Writes PDF (vector) plus PNG at 300 dpi and 600 dpi for visual inspection.
+Writes PDF (vector) plus PNG at 300 dpi for visual inspection.
 """
 from pathlib import Path
 import itertools
@@ -66,7 +66,6 @@ def check_and_save(fig, name, outdir):
     problems, fill = check(fig)
     fig.savefig(outdir / f"{name}.pdf")
     fig.savefig(outdir / f"{name}_300dpi.png", dpi=300)
-    fig.savefig(outdir / f"{name}_600dpi.png", dpi=600)
     report = [f"figure {name}: size {fig.get_size_inches()} in", f"data fill per axes: {fill}"]
     report += problems if problems else ["no automatic problems found"]
     (outdir / f"{name}_check.txt").write_text("\n".join(report), encoding="utf-8")

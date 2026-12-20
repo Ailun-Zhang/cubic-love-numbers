@@ -1,4 +1,4 @@
-"""Fig. 3 of the Reissner-Nordstrom Letter (single column): why regularity at the horizon induces a multipole moment.
+"""Radial mechanism in the Reissner-Nordstrom Letter (single column): why regularity at the horizon induces a multipole moment.
 
 Around Schwarzschild of mass k the regular linear mode of delta log N at degree nu is
     T_nu(t) = (t^2 - 1) P_nu''(t) / [nu (nu - 1) p_nu],     t = rho/k,   p_nu = 2^-nu Gamma(2 nu + 1) / Gamma(nu + 1)^2.
@@ -23,7 +23,7 @@ import figcheck
 
 pubstyle.apply(8.0)
 P = pubstyle.PALETTE
-GREEN, MUTED = P["green"], "#6E6E6E"
+GREEN, MUTED = "#007b63", "#6E6E6E"
 FS = 7.6
 DASH = (0, (4.2, 1.8))
 
@@ -71,8 +71,8 @@ ax = fig.add_axes([0.128, 0.19, 0.855, 0.79])
 ax.set_xscale("log")
 ax.set_xlim(xi[0], xi[-1])
 ax.set_ylim(-1.6, 3.6)
-ax.set_xlabel(r"distance from the horizon $(\varrho-k)/k$", labelpad=1.5)
-ax.set_ylabel(r"third-order lapse $/\,(\varrho/k)^3$", labelpad=2)
+ax.set_xlabel(r"radial coordinate $(\varrho-k)/k$", labelpad=1.5)
+ax.set_ylabel(r"resonant $\delta\log N\,/\,(\varrho/k)^3$", labelpad=2)
 ax.set_yticks([-1, 0, 1, 2, 3])
 ax.set_xticks([1e-2, 1e-1, 1, 10])
 ax.set_xticklabels(["0.01", "0.1", "1", "10"])
@@ -83,8 +83,8 @@ ax.axhline(0.0, color="0.80", lw=0.6, zorder=1)
 ax.plot(xi, e, color=MUTED, lw=1.15, ls=DASH, zorder=3)
 ax.plot(xi, o, color=GREEN, lw=1.25, ls=(0, (1.0, 1.6)), zorder=3)
 ax.plot(xi, w, color="black", lw=1.4, zorder=4)
-ax.text(0.082, -1.03, "logarithm\nwithout tail", color=MUTED, fontsize=FS, ha="left", va="center", linespacing=1.05)
-ax.text(0.047, 1.72, "tail alone\n(induced moment)", color=GREEN, fontsize=FS, ha="left", va="center", linespacing=1.05)
+ax.text(0.082, -1.03, "solution\nwithout tail", color=MUTED, fontsize=FS, ha="left", va="center", linespacing=1.05)
+ax.text(0.047, 1.72, "decaying\nsolution", color=GREEN, fontsize=FS, ha="left", va="center", linespacing=1.05)
 ax.text(29.0, 0.47, "regular at the horizon", color="black", fontsize=FS, ha="right", va="center")
 ax.text(12.5, 3.12, r"$\simeq\log(\varrho/k)$", color="black", fontsize=FS, ha="right", va="center")
 

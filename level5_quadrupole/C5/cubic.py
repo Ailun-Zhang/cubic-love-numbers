@@ -201,8 +201,8 @@ def monopole_descendants(jet, f_squared):
 
 def run():
     variables(5)
-    chart_check.ROOT = DIR
-    raw = json.loads((DIR/'exact_logs.json').read_bytes())['5']
+    chart_check.ROOT = IMPL
+    raw = json.loads((IMPL/'exact_logs.json').read_bytes())['5']
     jet = [field[:6] for field in readjet()]
     # Independent four-dimensional check in the coordinate representation,
     # including the radial/angular electric field components in the static ansatz.

@@ -7,7 +7,7 @@ Usage:
 The manifest lists the files of the repository. It leaves out itself, Git metadata (.git/) and the local files that
 .gitignore lists: virtual environments, caches, LaTeX build files, and files of operating systems and editors. A
 folder that holds a pyvenv.cfg is a virtual environment whatever its name. The check therefore passes with a .venv/
-in this folder, as created by the Quick start of the README; any other file that is not listed is reported as extra.
+in this folder, as created in REPRODUCING.md; any other file that is not listed is reported as extra.
 Equivalent check of the listed files with coreutils, from this folder:  sha256sum -c MANIFEST.sha256
 """
 import fnmatch

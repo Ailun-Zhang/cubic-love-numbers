@@ -24,7 +24,7 @@ def main():
         if options.all_m:
             arguments = [str(source / "check_formula.py")]
         else:
-            shutil.copyfile(root / "solution_examplenum.json", work / "solution_examplenum.json")
+            shutil.copyfile(source / "solution_examplenum.json", work / "solution_examplenum.json")
             arguments = [str(source / "verify_residual.py"), "examplenum"]
         result = subprocess.run(
             [sys.executable, "-B", *arguments],

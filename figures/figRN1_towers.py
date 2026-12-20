@@ -1,4 +1,4 @@
-"""Fig. 1 of the Reissner-Nordstrom Letter (single column): the two towers of static tidal modes.
+"""Towers in the Reissner-Nordstrom Letter (single column): the two towers of static tidal modes.
 
 Static tidal modes of extremal Reissner-Nordstrom on the (l, c) lattice: the Majumdar-Papapetrou tower c = l + 1 and
 the second tower c = l - 1, which starts with the quadrupole at c = 1. At level n (order r^n) the channels l = n - 1
@@ -19,7 +19,7 @@ import figcheck
 pubstyle.apply(8.0)
 P = pubstyle.PALETTE
 RED, BLUE, GREY = P["vermillion"], P["blue"], "#8C8C8C"
-FS = 7.4
+FS = 7.6
 
 W, H = pubstyle.WIDTH["aps1"], 2.26
 fig = plt.figure(figsize=(W, H))

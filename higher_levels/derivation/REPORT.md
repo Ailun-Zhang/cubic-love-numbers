@@ -35,7 +35,7 @@ Each shifted square in the physical degree-$j$ column exceeds $m^2$ and every fa
 
 ## Why the first nonlinear term has this form
 
-A free datum of level $w$ has radial weight $w$ and ordinary parity $(-1)^{w+1}$. The antipodal and radial symmetry makes each obstruction odd in the number of data factors. The new level’s linear homogeneous solutions have free ordinary coefficients and create no log on their own. Every nonlinear monomial with a non-coaxial factor therefore needs at least two other positive weights. It first contributes at $n=c+2$, with one level-$c$ factor and two level-one factors. Terms formed entirely from the lower coaxial data vanish by the common-axis theorem. These observations exclude level-$(c+1)$ data, all cross terms involving another level-$c$ mode, and dependence on axial data of weights $2,\ldots,c-1$. At $c=2$, two level-two factors have even amplitude degree and also drop out. Letter and common-axis theorem (the Letter) · Supplement, S1–S4 (the Supplemental Material)
+A free datum of level $w$ has radial weight $w$ and ordinary parity $(-1)^{w+1}$. The antipodal and radial symmetry makes each obstruction odd in the number of data factors. The new level’s linear homogeneous solutions have free ordinary coefficients and create no log on their own. Every nonlinear monomial with a non-coaxial factor therefore needs at least two other positive weights. It first contributes at $n=c+2$, with one level-$c$ factor and two level-one factors. Terms formed entirely from the lower coaxial data vanish by the common-axis theorem. These observations exclude level-$(c+1)$ data, all cross terms involving another level-$c$ mode, and dependence on axial data of weights $2,\ldots,c-1$. At $c=2$, two level-two factors have even amplitude degree and also drop out. See the common-axis argument in SM Secs. S6–S8.
 
 The two level-one factors can initially give $s^2T,sQT,Q^2T$. For $s^2T$, rotation equivariance allows only the identity on $V_j$ when $L=j$. For $sQT$ the representation $V_2\otimes V_j$ contains at most one $V_L$. For each allowed even triangle its zonal product has nonzero projection onto $P_L$ (equivalently the $3j$ symbol with all magnetic numbers zero is nonzero). In the remaining cases the projection is forbidden by the triangle rule. Taking $s,q,T_0$ independently in the coaxial family forces the coefficient of each allowed monomial containing $s$ to vanish. This proves independence of the monopole at every $c$. It permits a throat calculation with $s=0$ even though the supplied B runs take $s=-1$.
 
@@ -98,7 +98,7 @@ One can use $c\ge7$ throughout the generic calculation so every intermediate deg
 
 ## Independent derivation from the static quotient
 
-There is a shorter way to reproduce the radial calculation using scalars on the sphere. In the static metric $-N^2dt^2+N^{-2}\bar g$, define $h=2/(N+\Phi)$ and $b=(\Phi-N)/2$ as in S5. Take geodesic polar coordinates $\bar g=d\rho^2+\rho^2\gamma_{AB}dx^Adx^B$ and put
+There is a shorter way to reproduce the radial calculation using scalars on the sphere. In the static metric $-N^2dt^2+N^{-2}\bar g$, define $h=2/(N+\Phi)$ and $b=(\Phi-N)/2$ as in Sec. S6. Take geodesic polar coordinates $\bar g=d\rho^2+\rho^2\gamma_{AB}dx^Adx^B$ and put
 $$
 D_\rho=\rho\partial_\rho,\quad H=\rho h,\quad B=b/\rho,\quad
 V=(D_\rho-1)H,\quad W=(D_\rho+1)B,\quad Z_0=(1-HB)^{-1}.
@@ -115,14 +115,14 @@ $$
 (D_\rho+1)k&=-\operatorname{tr}(K^2)-8Z_0^2VW .
 \end{aligned}                                                     \tag{8}
 $$
-For example, the physical shape operator of a $\rho$-sphere in $\bar g$ is $(I+K)/\rho$. The radial Riccati identity gives $\rho^2\bar R_{\rho\rho}=-(D_\rho+1)k-\operatorname{tr}(K^2)$, which fixes the sign in (8). Reduced Einstein–Maxwell equations and linear polar solutions, S5 (the Supplemental Material)
+For example, the physical shape operator of a $\rho$-sphere in $\bar g$ is $(I+K)/\rho$. The radial Riccati identity gives $\rho^2\bar R_{\rho\rho}=-(D_\rho+1)k-\operatorname{tr}(K^2)$, which fixes the sign in (8). See Eq. (S75) and the linear polar solutions in Secs. S6 and S9.
 
 The linear shape perturbation is pure trace. Write $\gamma=e^{2\psi}(\Omega+p+\cdots)$ with the first nonzero trace-free $p$ of amplitude degree two. Then $k=2D_\rho\psi$, $\operatorname{tr}(K^2)=k^2/2$ through cubic order, and the angular trace-free Riccati equation in three dimensions gives
 $$
  D_\rho(D_\rho+1)p_{AB}
   =-8\big(D_AH_1D_BB_1+D_AB_1D_BH_1\big)^{\rm TF}.             \tag{9}
 $$
-Here the subscript 1 means linear in the amplitudes. Indeed $\bar R^A{}_{\rho B\rho}$ has the same trace-free part as $\bar R^A{}_B$, and the latter is fixed by the angular gradients of $h,b$ in S5. For the scalar sources through cubic order one needs
+Here the subscript 1 means linear in the amplitudes. Indeed $\bar R^A{}_{\rho B\rho}$ has the same trace-free part as $\bar R^A{}_B$, and the latter is fixed by the angular gradients of $h,b$ in Sec. S6. For the scalar sources through cubic order one needs
 $\Delta_\gamma f=e^{-2\psi}[\Delta_\Omega f-D_A(p^{AB}D_Bf)]$ and $|df|_\gamma^2=e^{-2\psi}|df|_\Omega^2$ through the orders entering (8). These necessary equations determine the coefficients used below, and the full GNC residual check verifies compatibility with the remaining constraints. Higher-order metric terms multiply an angularly constant background or exceed the required amplitude degree.
 
 For unit $Q=P_2$, the linear fields are $B_Q=P_2/2$, $H_Q=-P_2/2$, $k_Q=4P_2$. For a unit MP amplitude use $B_T=0,H_T=-\phi_{j,m}$. For a unit second-tower amplitude use $B_T=(2j-1)\phi_{j,m}/[2(j+1)]$, $H_T=-3B_T/(2j-1)$. In both cases $k_T=8B_T$. At each intermediate bidegree solve (8) in the order $B,k,\psi,H$, after using (9) for the quadratic shear. The eigenvalue of $\Delta_\Omega$ is $-L(L+1)$. For an explicit intermediate check,
@@ -174,9 +174,9 @@ $$
  &=D_A\left(\frac{n+1}{n-1}\lambda_-+\frac{n}{n+2}\lambda_+\right).
 \end{aligned}
 $$
-These coefficients satisfy the full linearized indicial system and specialize to the S6 formulas at $n=4$. Both angular maps are injective on the two degree spaces for $n\ge4$. Consequently, for a solution realizing the differentiated polyhomogeneous expansion, the metric and $F^2$ are $C^{c+1}$ but fail to be $C^{c+2}$ across the horizon. The Maxwell two-form itself is $C^c$ but fails to be $C^{c+1}$. Angular nodes of the leading coefficients are compatible with this regularity of the fields on a horizon collar. [Indicial tensor check](verify/polar_kernel.py) · [Regularity coefficients](verify/polar_kernel.json)
+These coefficients satisfy the full linearized indicial system and specialize to the regularity formulas in Sec. S9 at $n=4$. Both angular maps are injective on the two degree spaces for $n\ge4$. Consequently, for a solution realizing the differentiated polyhomogeneous expansion, the metric and $F^2$ are $C^{c+1}$ but fail to be $C^{c+2}$ across the horizon. The Maxwell two-form itself is $C^c$ but fails to be $C^{c+1}$. Angular nodes of the leading coefficients are compatible with this regularity of the fields on a horizon collar. [Indicial tensor check](verify/polar_kernel.py) · [Regularity coefficients](verify/polar_kernel.json)
 
-**The formal expansion is log-free exactly when all free data share the axis of the nonzero quadrupole.** Necessity follows by taking the first non-coaxial level and applying (3) separately to each nonzero $|m|$. For sufficiency, each finite axial jet can be matched by choosing the two free axis coefficients successively at each weight and extending that finite list to holomorphic axis data. S4 then gives zero for every formal log coefficient. For the solution class of S4 with holomorphic axis data, real on the real axis, the coaxial expansion converges and extends real-analytically. This gives the analytic if-and-only-if criterion in that class. An arbitrary infinite formal sequence of coaxial amplitudes need not specify convergent axis data. Precise analytic hypotheses, S4 (the Supplemental Material)
+**The formal expansion is log-free exactly when all free data share the axis of the nonzero quadrupole.** Necessity follows by taking the first non-coaxial level and applying (3) separately to each nonzero $|m|$. For sufficiency, each finite axial jet can be matched by choosing the two free axis coefficients successively at each weight and extending that finite list to holomorphic axis data. Section S8 then gives zero for every formal log coefficient. For the solution class of Sec. S8 with holomorphic axis data, real on the real axis, the coaxial expansion converges and extends real-analytically. This gives the analytic if-and-only-if criterion in that class. An arbitrary infinite formal sequence of coaxial amplitudes need not specify convergent axis data. See Sec. S8 for the analytic hypotheses.
 
 
 ## Exact checks and reproduction
@@ -187,7 +187,7 @@ These coefficients satisfy the full linearized indicial system and specialize to
 - **Special cases.** At $c=2,m=1$ the two rows are $(-4/21,1/42)$ and $(0,-19/154)$, giving $\det M=38/1617$. At $m=N=c+1$ the second column reduces symbolically to $(\alpha_N,4\alpha_{N+2}/(N+2))^{\mathsf T}$ with the two functions specified in the question. All 16 supplied sectoral numbers for $3\le N\le10$ agree, and the continuation of the two second-tower entries vanishes at $N=2$. [Sectoral values](../../regular_polygons/out_closed_forms.txt) · [Symbolic reductions](identity_checks.json)
 - **Wolfram verification.** Differentiating the factored scalar determinant at fixed angular degree gives the two nonzero slopes following (6). With real $N=c+1\ge3$, `Reduce` returns `False` for the existence of a nonnegative $M_{11}$ on $1\le m\le N-2$ and a nonnegative $M_{22}$ on $1\le m\le N$. The same evaluation returns $(-1/3,1/6)$ and $(5/3,2/3)$ for the metric and $F_{rA}$ coefficients at $n=4$. [Wolfram calculation](verify/check_signs.wl)
 
-The final comparison reread all 66 files in the B job manifest and reconstructed each A-basis entry from the raw B coefficient. All 132 B entries and all 80 A entries agree exactly. The 72 overlapping entries give 140 distinct physical entries. The B driver also checks that the lower-level logs vanish before writing its two leading-log coefficients. [Per-level results and snapshot digest](verify/comparison.json) · [Independent basis-conversion check](verify/compare.py)
+The [basis conversion](verify/compare.py) reconstructs each entry from the raw coefficients in all 72 [B runs](../jobs_B.txt). All 144 B entries and all 80 A entries agree exactly with the closed form. The methods overlap on 72 entries, leaving 152 distinct comparisons. At $c=9$ the six runs sample $m=1,4,9,10$. The B solver also checks that the lower-level logarithms vanish before writing its two leading coefficients. [Per-level counts and input checksum](verify/comparison.json)
 
 | Level $c$ | A entries | B entries | Distinct entries |
 |---:|---:|---:|---:|
@@ -198,10 +198,11 @@ The final comparison reread all 66 files in the B job manifest and reconstructed
 | 6 | 24 | 24 | 24 |
 | 7 | 0 | 28 | 28 |
 | 8 | 0 | 32 | 32 |
-| **Total** | **80** | **132** | **140** |
+| 9 (selected modes) | 0 | 12 | 12 |
+| **Total** | **80** | **144** | **152** |
 
 
-Run from the workspace root with Python 3.12 and SymPy. These commands use exact rational arithmetic. The order below regenerates the files needed by the later comparisons.
+Run from the `higher_levels/` directory with Python 3.12 and SymPy. These commands use exact rational arithmetic. The order below regenerates the files needed by the later comparisons.
 
 ~~~powershell
 python -I derivation/derive_field/all_m.py
@@ -217,5 +218,4 @@ python -I derivation/verify/compare.py --require-complete
 python -I derivation/check_identity.py
 ~~~
 
-The field-equation derivations need no map tables, fitted coefficients or B runs as inputs to their source calculations. The fit uses an empirical denominator choice. Equation (1) is established independently by the two source calculations. All project outputs from these commands are under `work/`.
-
+The field-equation derivations need no map tables, fitted coefficients or B runs as inputs to their source calculations. The fit uses an empirical denominator choice. Equation (1) is established independently by the two source calculations. These commands write their outputs under `derivation/`.

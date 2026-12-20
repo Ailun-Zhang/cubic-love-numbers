@@ -1,6 +1,14 @@
 # Cubic static tidal response of a Schwarzschild black hole
 
-Independent check for SM S8 and Table S1 of the Letter. The calculation solves the static vacuum equations to third order in a gauge of Regge–Wheeler type and uses none of the code of [`../route_a`](../route_a/README.md) and [`../every_charge`](../every_charge/README.md). It was set up from a written specification that gave the published octupole coefficient as calibration and none of the values to be checked. Those values, the coefficients of $g_2^2g_3$ in the table below, agree with `../every_charge/all_charge_output.txt` and with Eq. (S29) of the Supplemental Material.
+## From worldline coefficients to the horizon
+
+Run `python -B triangle.py` here to reproduce Eqs. (16)–(22) with exact rational arithmetic. The [output](triangle_output.txt) includes the three operator values, the two degree-five contractions, the normalized moments and the tilt derivative. The source for the independent degree-five input is Table I of [Parra-Martinez and Podo](https://arxiv.org/abs/2612.04246).
+
+[worldline.wl](worldline.wl) verifies the operator reduction for general real trace-free inputs and calls [contractions.wl](contractions.wl) for the triangle and tilt. Use `Get["worldline.wl"]` from this directory. The [full driver](../../verify.wl) runs the same calculation along with the charge and near-horizon tests.
+
+## Independent vacuum solution
+
+Independent check of Eq. (S52) and the “Angular dependence” entry in Table S2. The calculation solves the static vacuum equations to third order in a gauge of Regge–Wheeler type and uses none of the code of [`../route_a`](../route_a/README.md) and [`../every_charge`](../every_charge/README.md). It was set up from a written specification that gave the published octupole coefficient as calibration and none of the values to be checked. Those values, the coefficients of $g_2^2g_3$ in the table below, agree with `../every_charge/all_charge_output.txt` and with Eq. (S52) of the Supplemental Material.
 
 The complex octupole calibration gives $L=(1792/1287)g^3$ on $(X+iY)^3$, using $U_1=g(x^3-x)(X+iY)(5Z^2-1)$. This reproduces the value $c=448/1287$ of B. Bucciotti (arXiv:2611.25059). Indeed, $U-U_0=\tfrac12\ln(1+A)$ and the lower-order fields are polynomial, so the conversion of the cubic logarithm gives $\tfrac12 c(2g)^3=4c g^3$. The calibration was obtained before the mixed tides were run.
 

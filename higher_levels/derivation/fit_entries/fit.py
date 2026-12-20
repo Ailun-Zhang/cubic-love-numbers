@@ -1,6 +1,6 @@
 """Fit the four reduced coefficients using A at c=2,...,6; evaluate later data separately.
 
-Usage from the proof workspace:
+Usage from the higher_levels directory:
     python -I derivation/fit_entries/fit.py
     python -I derivation/fit_entries/fit.py --test
 The first command never opens any implementation-B file or sectoral-data script.

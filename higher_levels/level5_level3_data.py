@@ -1,6 +1,6 @@
 """For which quadrupole shapes can level-three data cancel the level-five logarithm (D = O = 0)? Symbolic in the shape.
 
-Q = diag(1, t, -1-t) in its principal frame as in SM S2: A[1,2,0] = -(1+t), A[1,2,+-2] = 1-t (axisymmetric iff
+Q = diag(1, t, -1-t) in its principal frame as in SM Sec. S7: A[1,2,0] = -(1+t), A[1,2,+-2] = 1-t (axisymmetric iff
 t = 1, -1/2, -2); the l = 0 datum of level one s = 0 and s = -1 (Reissner-Nordstrom). The log at level 5 is P5(t) + M(t) d3 (implementation A);
 cancellation iff P5 is orthogonal to the left null space of M. Output: the common factor of w.P5 over a left null basis."""
 import json

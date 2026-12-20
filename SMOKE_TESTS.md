@@ -1,47 +1,28 @@
-# Smoke tests
+# Calculation checks
 
-Date: 2026-11-27. Python 3.12.13 (conda-forge build) on Windows 11 x86-64 with the package versions of [requirements.txt](requirements.txt); the runs set `OPENBLAS_NUM_THREADS=1`, `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1` and `PYTHONUTF8=1`. Times are wall seconds.
+Use `python -I make_manifest.py --check` before and after `python -B reproduce.py` in the repository root. The driver uses a scratch directory and does not overwrite the inputs. To inspect the results, add `--out ../rn-results` with a new destination. The [guide](REPRODUCING.md) gives the conventions and maps each calculation to the paper.
 
-In the earlier six-record check, the records were copied to a scratch directory and every Python entry point below was run there with `python -B` from its folder; the regenerated outputs were compared with the stored ones after removing lines that report timings or software versions. Every run exited with 0 and every compared output is identical. The stored `rn_tides.log` corresponds to the command with `--mode B2 B2 B2` given below. The runs were made on the same files while they formed the folder `symbolic/reissner_nordstrom_tides/` of the companion paper's repository; the only later changes are two docstrings ([PATCHES.md](PATCHES.md)).
+## End-to-end checks
 
-| ID | Folder | Command | Time (s) | Exit | Compared outputs |
-|---|---|---|---:|---:|---|
-| N1 | `near_horizon_series` | `python -B gnc_series.py 3` | 2.8 | 0 | identical: `out_gnc_series_N3.txt` |
-| N2 | `near_horizon_series` | `python -B gnc_series.py 9` | 402.0 | 0 | identical: `out_gnc_series_N9.txt` |
-| N3 | `near_horizon_series` | `python -B verify_residual.py 4` | 7.1 | 0 | identical: `out_verify_residual_N4.txt` |
-| N4 | `near_horizon_series` | `python -B check_structure.py 5` | 14.1 | 0 | identical: `out_check_structure_N5.txt` |
-| N5 | `near_horizon_series` | `python -B control_cubic.py 2` | 1.7 | 0 | identical: `out_control_cubic_N2.txt` |
-| N6 | `near_horizon_series` | `python -B control_scalar.py 5` | 21.9 | 0 | identical: `out_control_scalar_N5.txt` |
-| N7 | `near_horizon_series` | `python -B control_fF2.py 3` | 3.6 | 0 | identical: `out_control_fF2_N3.txt` |
-| N8 | `near_horizon_series` | `python -B kappaF.py` | 3.7 | 0 | identical: `out_kappaF.txt` |
-| N9 | `weyl_recursion` | `python -B rn_tides.py --catalog channels.txt --mode B2 B2 B2` | 6.9 | 0 | identical: `channels.txt`, `rn_tides.log` |
-| N10 | `weyl_recursion` | `python -B -u rn_full_check.py` | 7.7 | 0 | identical: `rn_full_check.log` |
-| N11 | `factorization` | `python -B wh_factorization_check.py` | 395.4 | 0 | identical: `out_wh_factorization_check.txt` |
-| N12 | `factorization` | `python -B check_factorization.py --order 6 --ell-max 5` | 233.3 | 0 | identical: `out_factorization.txt` |
-| N13 | `convergence` | `python -B convergence_check.py` | 5.4 | 0 | identical: `out_convergence_check.txt` |
-| N14 | `convergence` | `python -B kappa_polar.py` | 0.7 | 0 | identical: `out_kappa_polar.txt` |
-| N15 | `convergence` | `python -B check_series.py --order 64` | 16.3 | 0 | identical: `out_series.txt` |
-| N16 | `scalar_control` | `python -B weyl_series.py` | 0.4 | 0 | identical: `weyl_output.txt`, `series.wl` |
-| N17 | `non_axisymmetric/implementation_a` | `python -B solve.py 8` | 53.2 | 0 | identical: `exact_summary.json` |
-| N18 | `non_axisymmetric/implementation_a` | `python -B chart_check.py` | 36.2 | 0 | identical: `exact_coordinate_check.json` |
-| N19 | `non_axisymmetric/implementation_a` | `python -B projection_check.py` | 21.7 | 0 | identical: `exact_projection_check.json`, `witness_source.json` |
-| N20 | `non_axisymmetric/implementation_a` | `python -B audit.py` | 1.2 | 0 | identical: `exact_audit.json` |
-| N21 | `non_axisymmetric/implementation_b` | `python -B test_rn.py` | 32.0 | 0 | identical: `out_test_rn.txt` |
-| N22 | `non_axisymmetric/implementation_b` | `python -B level3_general.py` | 98.6 | 0 | identical: `out_level3_general.txt` |
-| N23 | `non_axisymmetric/implementation_b` | `python -B main_run.py example` | 120.8 | 0 | identical: `out_main_example.txt` |
-| N24 | `non_axisymmetric/implementation_b` | `python -B main_run.py examplenum` | 70.9 | 0 | identical: `out_main_examplenum.txt` |
-| N25 | `non_axisymmetric/implementation_b` | `python -B verify_residual.py examplenum` | 9.6 | 0 | identical: `out_verify_residual_examplenum.txt` |
-| N26 | `non_axisymmetric/implementation_b` | `python -B check_formula.py` | 189.2 | 0 | identical: `out_check_formula.txt` |
+| Run | Expected result |
+|---|---|
+| `python -B away_from_extremality/schwarzschild_check/triangle.py` | Exact arithmetic gives $76/11$ and $-304/231$ at the horizon. |
+| `python -B reproduce.py --mode checks` | Two seed tables and a table of marker values. The radial solver tests 12 tilt and 132 shape projections. The signed-orientation checks test 76 more projections. |
+| `python -B reproduce.py --mode figures` | Seven PDFs from Figs. 1–5 and both panels of S1, with ten figure datasets including the marker table. |
+| `python -B reproduce.py` | All 14 datasets including 55 signed-radius combinations and 88 finite-gap moments. See the [fit residuals](away_from_extremality/route_a/radial_samples_output.txt). |
+| `Get["verify.wl"]` | All symbolic checks return true. See [verify_output.txt](verify_output.txt). |
 
-## Complete repository rerun
+The Python driver also compares the charge map with direct radial solutions and the horizon polynomial with its angular projections. The checks are complementary and share inputs. The tables below report individual reference runs, including much slower recursions outside the default driver. Times are illustrative wall seconds with Python 3.12.13 and Wolfram Language 15 on Windows. They include startup costs.
 
-117 command cases ran in isolated copies on Windows, using CPython 3.12.13 and Wolfram Language 15.0.0. All exited zero within the 1200 s limit. 112 passed the indicated comparisons or checks. The three archived transcripts for the rotated or crossed examples lack an additional harmonic table. One single-threaded floating-point value differs by one unit in the last place. The raw polar-gauge diagnostic prints a failed comparison. Each is identified below. Timings include process startup and reflect concurrent runs.
+## Individual solver checks
+
+Three of the large angular transcripts omit a harmonic table that the solver prints. Their solution files match. One floating-point comparison differs by a unit in the last place. In the polar-gauge diagnostic the raw comparison fails before the coordinate correction. The rows below retain those distinctions, including the gauge-corrected test.
 
 The default environment was `PYTHONUTF8=1` with one OpenBLAS, OMP and MKL thread. The second EFT-number run used the default machine thread settings. Python commands used `-B`. Every Wolfram source ran with `wolframscript -file`. For return-valued files, a separate local `Get` captured the result or printed expressions for comparison with the stored transcript. For entry points without archived files the table names the value or identity that was checked. A library-only invocation checks loading; the calculation is exercised by its caller.
 
 Byte comparisons used streaming hashes. Separate comparisons decoded text, retained non-timing fields on timing lines, compared JSON members and decompressed jets, or removed the PDF creation date as specified in each row. The stored outputs are the reference copies. The five direct Python dependencies and their versions are in [requirements.txt](requirements.txt).
 
-### Existing six records
+### Series, angular solvers and convergence
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -89,9 +70,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | O42 | `non_axisymmetric/implementation_a` | `python -B sphere.py` | <0.1 | 0 | import-only module; exercised by its record driver. | Pass |
 | O43 | `non_axisymmetric/implementation_b` | `python -B gnc_nonaxis.py` | 0.3 | 0 | import-only module; exercised by its record driver. | Pass |
 
-### New records
-
-#### Level-four criterion
+### Level-four criterion
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -99,7 +78,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | K02 | `level4_criterion` | `python -B check_criterion2.py` | 0.8 | 0 | No archived output file. five formula residuals, maximum 2.84e-14. | Pass |
 | K03 | `level4_criterion` | `python -B kernel_scan.py` | 1.3 | 0 | `kernel_scan_output.txt` — byte-identical. | Pass |
 
-#### Level-five quadrupole
+### Level-five quadrupole
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -114,7 +93,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | L09 | `level5_quadrupole/B5` | `python -B residuals.py t0_m-1` | 4.0 | 0 | `residual_t0_m-1.json` — timings only. | Pass |
 | L10 | `level5_quadrupole/B5` | `python -B residuals.py t0_m0` | 3.9 | 0 | `residual_t0_m0.json` — timings only. | Pass |
 | L11 | `level5_quadrupole/B5` | `python -B real_chart.py` | 4.7 | 0 | `real_chart.json` — byte-identical. | Pass |
-| L12 | `level5_quadrupole/A5` | `python -B run_level5.py` | 5.2 | 0 | `coordinate_residual.json`, `diagonal.json`, `full_logs.json`, `pure_sources.json`, `recoupling.json`, `witness_source.json` — byte-identical. `full_jet.json.gz` — identical decompressed jet. `full_projection_check.json`, `full_run.json`, `full_summary.json` — timings only. | Pass |
+| L12 | `level5_quadrupole/A5` | `python -B run_level5.py` | 5.2 | 0 | `coordinate_residual.json`, `diagonal.json`, `full_logs.json`, `pure_sources.json`, `recoupling.json` — byte-identical. `full_jet.json.gz` — identical decompressed jet. `full_projection_check.json`, `full_run.json`, `full_summary.json` — timings only. | Pass |
 | L13 | `level5_quadrupole/C5` | `python -B cubic.py` | 2.0 | 0 | `cubic.json` — byte-identical. | Pass |
 | L14 | `level5_quadrupole/C5` | `python -B compare_b.py` | 0.7 | 0 | `b_comparison.json` — byte-identical. | Pass |
 | L15 | `level5_quadrupole/C5` | `wolframscript -file verify_gaunt.wl` | 3.2 | 0 | `gaunt_check.json` — byte-identical. A5 level-five log present. | Pass |
@@ -123,7 +102,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | L18 | `level5_quadrupole/B5` | `python -B first_variation.py` | <0.1 | 0 | No archived output file. import-only module; exercised by its record driver. | Pass |
 | L19 | `level5_quadrupole/C5` | `wolframscript -file verify_gaunt.wl` | 3.0 | 0 | `gaunt_check.json` — byte-identical. Archived level-eight log only (A5 output absent). | Pass |
 
-#### Exterior sources
+### Exterior sources
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -137,7 +116,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | E08 | `exterior_sources` | `python -B regularity_check.py` | 11.7 | 0 | `regularity_check_output.txt` — identical decoded text. | Pass |
 | E09 | `exterior_sources` | `wolframscript -file regularity_check.wl` | 5.4 | 0 | `regularity_wolfram_output.txt` — same returned expression/text after removing transcript formatting. | Pass |
 
-#### Four-derivative EFT
+### Four-derivative EFT
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -160,7 +139,7 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | F17 | `four_derivative_eft/route_b` | `wolframscript -file eft_throat_first_order.wl` | 46.7 | 0 | No archived output file. first-order shifts, cosmological and sextic checks. | Pass |
 | F18 | `four_derivative_eft/route_a` | `python -B eft_numbers.py` | 1.1 | 0 | `eft_crossover.png`, `eft_numbers_output.txt` — byte-identical. default BLAS thread settings. | Pass |
 
-#### Away from extremality: routes A and B
+### Away from extremality: routes A and B
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -185,25 +164,25 @@ Byte comparisons used streaming hashes. Separate comparisons decoded text, retai
 | T19 | `away_from_extremality/route_b` | `python -B run_k2.py` | 28.2 | 0 | No archived output file. unsubtracted degree-five check prints False; degree seven survives in this gauge. | Fail, printed check |
 | T20 | `away_from_extremality/route_b` | `python -B lin_solve.py` | 2.9 | 0 | No archived output file. regular modes for degrees 1, 2 and 3 from regenerated lin_inner.pkl. | Pass |
 
-#### Figure 1
+### Shape maps and panels
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
-| G01 | `figures` | `python -B level4_map.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. Eq. (2) map residual 6.7e-13; non-symmetric pole -80/33. | Pass |
+| G01 | `figures` | `python -B level4_map.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. Eq. (S86) map residual 6.7e-13; non-symmetric pole -80/33. | Pass |
 | G02 | `figures` | `python -B check_examples.py` | 0.9 | 0 | `level4_map.npz` — byte-identical. three example families agree within 3.2e-14. | Pass |
-| G03 | `figures` | `python -B figRN1.py` | 3.3 | 0 | `figRN1_tides.pdf` — PDF creation date only. `figRN1_tides_300dpi.png`, `figRN1_tides_600dpi.png`, `figRN1_tides_check.txt` — byte-identical. | Pass |
+| G03 | `figures` | `python -B love_charge_data.py` | 1.2 | 0 | All rational coefficients in `love_charge.json` agree with the stored values. | Pass |
 | G04 | `figures` | `python -B figcheck.py` | 0.1 | 0 | No archived output file. import-only module; exercised by its record driver. | Pass |
 | G05 | `figures` | `python -B pubstyle.py` | 0.2 | 0 | No archived output file. import-only module; exercised by its record driver. | Pass |
 
-The degree-six factorization checks 8,007 monomials cumulatively over degrees one through six, including 5,005 of degree six. SM S4 calls the 8,007 monomials “sextic.” The two Weyl tabulations count 9,747 nonlinear candidates and 9,764 total targets including 17 linear ones. The separate third-order matrix factorization does not enumerate this sixth-order catalogue.
+### Scope of the checks
+
+The degree-six factorization checks 8,007 monomials cumulatively over degrees one through six, including 5,005 of degree six. The two Weyl tabulations count 9,747 nonlinear candidates and 9,764 total targets including 17 linear ones. The separate third-order matrix factorization does not enumerate this sixth-order catalogue.
 
 In a separate symbolic comparison, substitution of the returned expressions into the two forms of $\kappa_2$, the NLED ratios at degrees 2–5 and the NLED characteristic polynomial gave exact zero residuals. For the kernel scan, integration of the real Legendre-derivative modes on $-1\le z\le1$ gave $-1/14$, $19(1-9z^2)/44$, $(1-5z^2)/7$ and $32\pi/1029$ after removing the stated angular factors. The weight-count differences at spins 4 and 6 were both 2.
 
-The unmodified route-B action file selects `lval=2`. The additional Weyl-coupling value quoted for degree five in its README was not rerun with a changed parameter. The NLED file checks the quartic electromagnetic coupling at degrees 2–5. SM S8 gives the cubic common-axis cancellation; higher tidal orders and an independent absolute free-energy normalization remain open.
+The unmodified route-B action file selects `lval=2`. The additional Weyl-coupling value quoted for degree five in its README was not rerun with a changed parameter. The NLED file checks the quartic electromagnetic coupling at degrees 2–5. The common-axis cancellation of the mixed cubic response is checked in Secs. S1 and S3. This calculation does not fix an independent absolute free-energy normalization.
 
-## Records added on 2026-11-27: higher levels, regular polygons and Fig. 1(b)
-
-Same conditions as above; every command run with `python -B` from the folder in its row.
+### Higher levels and regular polygons
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs |
 |---|---|---|---:|---:|---|
@@ -219,33 +198,17 @@ Same conditions as above; every command run with `python -B` from the folder in 
 | D5 | `higher_levels/derivation` | `python -B verify/symbolic_polar.py` | 6.9 | 0 | `verify/symbolic_polar.json` identical except the computation times |
 | D6 | `higher_levels/derivation` | `python -B verify/polar_kernel.py` | 0.5 | 0 | identical: `verify/polar_kernel.json` |
 | D7 | `higher_levels/derivation` | `python -B fit_entries/fit.py` | 0.4 | 0 | identical: `fit_entries/result.json` |
-| D8 | `higher_levels/derivation` | `python -B fit_entries/fit.py --test` | 0.4 | 0 | `fit_entries/held_out_checks.json` now also checks the 12 entries at $c=9$ (144 in total, all agree) |
+| D8 | `higher_levels/derivation` | `python -B fit_entries/fit.py --test` | 0.4 | 0 | `fit_entries/held_out_checks.json` includes the 12 entries at $c=9$ (144 in total, all agree) |
 | D9 | `higher_levels/derivation` | `python -B verify/extract_a.py` | 0.5 | 0 | identical: `verify/a_extract.json`, `verify/a_audit.json` |
 | D10 | `higher_levels/derivation` | `python -B verify/compare.py --require-complete` | 0.1 | 0 | all 72 runs of `jobs_B.txt`; 152 distinct entries for $c=2,\ldots,9$ agree with the closed form |
 | D11 | `higher_levels/derivation` | `python -B check_identity.py` | 0.5 | 0 | identical: `identity_checks.json` |
 | P1 | `regular_polygons` | `python -B ngon_logs_A.py` | 1.5 | 0 | identical: stdout and `out_a_ngon.txt` |
 | P2 | `regular_polygons` | `python -B fit_closed_forms.py` | 0.5 | 0 | identical: stdout and `out_closed_forms.txt` |
 | P3 | `regular_polygons` | `python -B ngon_B.py 4` | 8.6 | 0 | `out_b_N4.txt`, `res_b_N4.json` identical except the run times |
-| F1 | `figures` | `python -B figRN1.py` | 7.8 | 0 | both PNGs identical to the Letter files; layout report without problems |
 
 The implementation-B runs in `runs_B/` took between 1 s ($c=3$) and 1340 s ($c=9$, $m=1$) each, and those of `regular_polygons` between 3 s ($N=3$) and 369 s ($N=10$).
 
-## Records added on 2026-12-01: every charge and the Schwarzschild check
-
-The folder `small_temperature/` was renamed `away_from_extremality/`. The rows of routes A and B above were run before the renaming, and their scripts were not changed. The commands below were run on 2026-12-01 from this copy with the same settings. Each was run twice, and the second run reproduced the stored output.
-
-| ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
-|---|---|---|---:|---:|---|---|
-| L1 | `away_from_extremality/every_charge` | `python -B verify_text_numbers.py` | 3.0 | 0 | `verify_text_numbers_output.txt` — byte-identical. 37 of 37 checks passed. | Pass |
-| L2 | `away_from_extremality/every_charge` | `python -B all_charge.py` | 2.1 | 0 | `all_charge_output.txt` — byte-identical. | Pass |
-| L3 | `away_from_extremality/every_charge` | `python -B all_charge_extra.py` | 1.6 | 0 | `all_charge_extra_output.txt` — byte-identical. | Pass |
-| L4 | `away_from_extremality/every_charge` | `python -B channels.py` | 2.8 | 0 | `channels_output.txt` — byte-identical. | Pass |
-| L5 | `away_from_extremality/every_charge` | `python -B mixed_shapes.py` | 0.9 | 0 | `mixed_shapes_output.txt` — byte-identical. | Pass |
-| L6 | `away_from_extremality/schwarzschild_check` | `python -B compute.py --shift-check` | 8.5 | 0 | `compute_output.txt` — byte-identical. $L=1792/1287$ for the calibration; $392/165$, $392/715$, $896/1485$, $-1568/6435$ and zero for the common axis; all eight field equations have zero residual. | Pass |
-
-## Records added on 2026-12-01: worldline couplings and Figs. 1–4
-
-The equations of SM S8 were renumbered when the matching to the worldline couplings was added, so `verify_text_numbers.py` now carries the new numbers in three comments and two printed labels; the other four earlier scripts of `every_charge` and their outputs are unchanged. The former Fig. 1 of the Letter became Figs. 1 and 2, drawn by `figRN1_towers.py` and `figRN2_polygons.py`, which replace `figRN1.py` of the rows G03 and F1 above; Fig. 2 also shows one and two masses. Figs. 3 and 4 are new. Each command below was run twice from this copy on 2026-12-01 with the same settings, and the second run reproduced the stored output.
+### Charge map and the Schwarzschild limit
 
 | ID | Folder | Command | Time (s) | Exit | Compared outputs | Result |
 |---|---|---|---:|---:|---|---|
@@ -256,20 +219,4 @@ The equations of SM S8 were renumbered when the matching to the worldline coupli
 | W5 | `away_from_extremality/every_charge` | `python -B mixed_shapes.py` | 0.9 | 0 | `mixed_shapes_output.txt` — byte-identical. | Pass |
 | W6 | `away_from_extremality/every_charge` | `python -B eft_matching.py` | 1.1 | 0 | `eft_matching_output.txt` — byte-identical. $k_a=-16/2413125$ and $k_b=32/289575$; $(\kappa_1,\kappa_2,\kappa_3)=\frac{64}{1002375}(18,-35,-10)$; the induced quadrupole agrees exactly; zero for a common axis. | Pass |
 | W7 | `away_from_extremality/every_charge` | `python -B verify_charge_response_and_couplings.py` | 1.3 | 0 | `verify_charge_response_and_couplings_output.txt` — byte-identical. 19 of 19 checks passed. | Pass |
-| W8 | `figures` | `python -B love_charge_data.py` | 0.6 | 0 | `love_charge.json` — byte-identical, and identical to the file used for the Letter. | Pass |
-| W9 | `figures` | `python -B figRN1_towers.py` | 0.7 | 0 | `figRN1_towers_300dpi.png`, `figRN1_towers_600dpi.png`, `figRN1_towers_check.txt` — identical to the Letter files; layout report without problems. `figRN1_towers.pdf` — creation date only. | Pass |
-| W10 | `figures` | `python -B figRN2_polygons.py` | 5.4 | 0 | `figRN2_polygons_300dpi.png`, `figRN2_polygons_600dpi.png`, `figRN2_polygons_check.txt` — identical to the Letter files; layout report without problems. `figRN2_polygons.pdf` — creation date only. | Pass |
-| W11 | `figures` | `python -B figRN3_regularity.py` | 1.8 | 0 | `figRN3_regularity_300dpi.png`, `figRN3_regularity_600dpi.png`, `figRN3_regularity_check.txt` — identical to the Letter files; layout report without problems. `figRN3_regularity.pdf` — creation date only. | Pass |
-| W12 | `figures` | `python -B figRN4_love.py` | 0.7 | 0 | `figRN4_love_300dpi.png`, `figRN4_love_600dpi.png`, `figRN4_love_check.txt` — identical to the Letter files; layout report without problems. `figRN4_love.pdf` — creation date only. | Pass |
-
-## Manifest check in a working folder (2026-12-01)
-
-`make_manifest.py` leaves out the local files that `.gitignore` lists: virtual environments, caches, LaTeX build files, and files of operating systems and editors. Before this date the check reported 450 files of the `.venv/` that the Quick start creates as extra and ended with exit code 1. The states below were set up in fresh clones, each followed by `python -I make_manifest.py --check`.
-
-| ID | State of the folder | Result | Exit code |
-|---|---|---|---:|
-| M1 | fresh clone | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
-| M2 | after `python -m venv .venv` | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
-| M3 | M2 plus a second environment `myenv/`, `__pycache__/`, `.DS_Store`, `.vscode/`, `.ipynb_checkpoints/` and a LaTeX `.aux` file | 419 listed, 0 changed, 0 missing, 0 extra | 0 |
-| M4 | M3 plus a stray `notes.txt`, one listed file edited and one deleted | 419 listed, 1 changed, 1 missing, 1 extra | 1 |
-| M5 | fresh clone after the remaining commands of the Quick start | 419 listed, 1 changed, 0 missing, 0 extra: `near_horizon_series/out_gnc_series_N3.txt`, in which only the timings differ | 1 |
+| L6 | `away_from_extremality/schwarzschild_check` | `python -B compute.py --shift-check` | 8.5 | 0 | `compute_output.txt` — byte-identical. $L=1792/1287$ for the calibration; $392/165$, $392/715$, $896/1485$, $-1568/6435$ and zero for the common axis; all eight field equations have zero residual. | Pass |
