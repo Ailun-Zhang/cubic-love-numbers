@@ -1,0 +1,7 @@
+sha256 8930cfc8cbf8894b70e569c62112ac96c304f6135abac3186849db85451ad9b5
+independent arbitrary higher inputs 32
+monopole coefficient of F0 272*b**2*(3*a - b)*(3*a + b)/7425
+witness 1600*b**2*(3*a - b)**2*(3*a + b)**2/18711
+eigenvalue discriminant b**2*(3*a - b)**2*(3*a + b)**2/16
+ratio 25600/18711
+PASS

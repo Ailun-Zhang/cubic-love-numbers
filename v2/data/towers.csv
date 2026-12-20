@@ -1,0 +1,10 @@
+ell,c,tower,highlighted_level
+0,1,plus,
+1,2,plus,
+2,3,plus,cancelled
+3,4,plus,resonant
+4,5,plus,
+2,1,minus,
+3,2,minus,
+4,3,minus,cancelled
+5,4,minus,resonant

@@ -1,0 +1,5 @@
+Triangle (O1, O2, O3): 864 144 144
+P and coefficient of o in D3: 512/12375 448/2475
+Triangle (J1, J2, norm, D5, H5): 6912 -6912 128/385 1792/1061775 76/11
+Tilt (J1, J2, norm, D5 slope, H5 slope): -48600 -29160 15/11 -1024/3185325 -304/231
+PASS

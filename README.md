@@ -8,15 +8,25 @@ Code and data for the Letter
 >
 > [arXiv:2612.01349](https://arxiv.org/abs/2612.01349)
 
-Static Love numbers of black holes vanish in linear theory, and static tides of an extremal Reissner–Nordström black hole decay toward the horizon with integer exponents, so the deformed horizon was expected to stay smooth. The Letter shows that one resonance at third order in the tide changes both. Away from extremality, regularity at the horizon generates cubic Love numbers at every charge, down to Schwarzschild. At extremality the Maxwell invariant acquires a term $r^n\log r$, with $r$ an affine distance from the horizon and $n=4$ for generic tides, unless the tide has a common symmetry axis, as the static tide of a single companion does; the horizon is then real-analytic.
+What can an uncharged black hole tell us about the horizon of an extremal charged one? Under the same gravitational tide, the exterior response of a Schwarzschild black hole fixes the coefficient of a logarithm in the electromagnetic invariant at the extremal horizon. The two measurements probe the same cubic resonance.
 
-This repository holds the calculations behind these statements: scripts, stored outputs and run logs, with independent implementations of the main results. Equation, section and figure numbers refer to the arXiv version of the Letter and its Supplemental Material (SM).
+**[Revised Letter, code and tests](v2/README.md)** · [Numerical tables and map grids](v2/data/README.md) · [First-preprint snapshot](https://github.com/Ailun-Zhang/cubic-love-numbers/tree/ad7c345ea5f4449b46a789831ec606a89c87e690)
+
+To reproduce the triangle prediction with the Python standard library alone, run this command from the repository root.
+
+```sh
+python -B v2/checks/triangle.py
+```
+
+The Schwarzschild coefficient $1792/1061775$ gives the extremal coefficient $76/11$. Reversing a small tilt between two applied tides provides a signed check. The [exact output](v2/results/triangle.txt) includes the contractions, angular norms and both slopes.
+
+The [v2 guide](v2/README.md) follows the revised numbering, including the End Matter and Supplemental Material. The original calculations remain in their existing directories. The table below and the commands for those directories follow [v1](https://arxiv.org/abs/2612.01349v1).
 
 The companion paper, *Horizon resonances, near-extremal thermodynamics and singular non-BPS black holes in Calabi–Yau compactifications* (A. Zhang and Y. Zhou, [arXiv:2611.39093](https://arxiv.org/abs/2611.39093)), has its own [repository](https://github.com/Ailun-Zhang/horizon-resonances).
 
-## What is here
+## Original calculations and numbering
 
-| Folder | Contents | In the Letter |
+| Folder | Contents | In v1 |
 |---|---|---|
 | [`non_axisymmetric/`](non_axisymmetric/) | Two independent solvers for static tides without symmetry: the cancellation at level three and the logarithms at level four | Eqs. (1) and (2), SM S1–S2 |
 | [`level4_criterion/`](level4_criterion/) | The criterion: the level-four logarithms vanish only for tides with a common axis | SM S3 |
@@ -27,14 +37,14 @@ The companion paper, *Horizon resonances, near-extremal thermodynamics and singu
 | [`away_from_extremality/`](away_from_extremality/) | The cubic Love numbers at every charge, their Schwarzschild limit with an independent check, the worldline couplings, and the expansion near extremality | Eqs. (6) and (7), Figs. 3 and 4, SM S8 |
 | [`figures/`](figures/) | The four figures and their data | Figs. 1–4 |
 
-Every folder has its own `README.md`. At the top level, [`REPRODUCING.md`](REPRODUCING.md) maps each result of the Letter and SM to its script, command and expected output; [`SMOKE_TESTS.md`](SMOKE_TESTS.md) lists the commands run from this copy with their times; [`PATCHES.md`](PATCHES.md) lists the edits made to the original records; and `MANIFEST.sha256` holds the SHA-256 of every file.
+At the top level, [`REPRODUCING.md`](REPRODUCING.md) maps each result of the Letter and SM to its script, command and expected output; [`SMOKE_TESTS.md`](SMOKE_TESTS.md) lists the commands run from this copy with their times; [`PATCHES.md`](PATCHES.md) lists the edits made to the original records; and `MANIFEST.sha256` holds the SHA-256 of every file.
 
 ## Requirements
 
 * Python 3.12 with the packages pinned in [`requirements.txt`](requirements.txt): SymPy, mpmath, NumPy, SciPy and Matplotlib. The stored results were produced with CPython 3.12.13.
 * Wolfram Language 15 (Mathematica, or wolframscript with a local kernel) runs the `.wl` checks.
 
-## Quick start
+## Reproducing the calculation
 
 ```sh
 git clone https://github.com/Ailun-Zhang/cubic-love-numbers.git
@@ -43,21 +53,27 @@ python -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\act
 python -m pip install -r requirements.txt
 python -I make_manifest.py --check                  # every file matches MANIFEST.sha256
 
+python -B v2/reproduce.py                           # all revised datasets and plots, in a scratch directory
+```
+
+The original v1 checks can also be run separately.
+
+```sh
 cd figures && python -B check_examples.py && cd ..              # level-four logarithms of the examples, Eq. (2)
 cd near_horizon_series && python -B gnc_series.py 3 && cd ..    # common axis: no logarithm through level three
 cd away_from_extremality/every_charge && python -B verify_text_numbers.py && cd ../..          # Eq. (6) and SM S8
 cd away_from_extremality/schwarzschild_check && python -B compute.py --shift-check && cd ../..  # independent check
 ```
 
-The four checks take about fifteen seconds in total. Run each command from the folder shown; `-B` keeps Python from writing bytecode next to the records. The manifest check skips the virtual environment and the other local files that `.gitignore` lists, so it can be repeated at any time. `gnc_series.py` rewrites its stored output with new timings, which the check then lists as changed; `git restore .` or a fresh clone brings the released file back.
+The four v1 checks take about fifteen seconds in total. Run each command from the folder shown; `-B` keeps Python from writing bytecode next to the records. The manifest check skips the virtual environment and the other local files that `.gitignore` lists, so it can be repeated at any time. `gnc_series.py` rewrites its stored output with new timings, which the check then lists as changed. Run those original tests in a disposable checkout if you want to retain the original timings.
 
 ## Reproducing a specific result
 
-Look up the equation, section or figure in [`REPRODUCING.md`](REPRODUCING.md). Each row names the record, the command and the expected output, and the sections below the table list every command of each folder with its run time. Most checks take seconds; the longest take a few minutes.
+For the revised results see [v2](v2/README.md). For v1 look up the equation, section or figure in [`REPRODUCING.md`](REPRODUCING.md). Each row names the record, the command and the expected output, and the sections below the table list every command of each folder with its run time. Most checks take seconds; the longest take a few minutes.
 
 ## Conventions
 
-The near-horizon calculations use $M=Q=1$, and "level $n$" is the coefficient of $r^n$. $\mathcal Q$ is the quadrupole part of the level-one coefficient of the electric potential, and $\mathcal D$ and $\mathcal O$ are the dipole and octupole parts of its level-two coefficient; $\lambda_3$ and $\lambda_5$ are the level-four logarithms of Eq. (1). Away from extremality $k=\sqrt{M^2-Q^2}$ and $\varrho$ is the areal radius minus $M$. The notation of the other calculations is in [`REPRODUCING.md`](REPRODUCING.md#notation).
+The revised Letter uses $k=\sqrt{1-(Q/M)^2}$ and $K=Mk$. The original near-horizon calculations use $M=Q=1$, and "level $n$" is the coefficient of $r^n$. $\mathcal Q$ is the quadrupole part of the level-one coefficient of the electric potential, and $\mathcal D$ and $\mathcal O$ are the dipole and octupole parts of its level-two coefficient; $\lambda_3$ and $\lambda_5$ are the level-four logarithms of v1 Eq. (1). In the original exterior calculation $k=\sqrt{M^2-Q^2}$ and $\varrho$ is the areal radius minus $M$. The notation of the other calculations is in [`REPRODUCING.md`](REPRODUCING.md#notation).
 
 ## License
 
@@ -80,7 +96,7 @@ If you use the code or data, please cite the Letter and this repository; [`CITAT
 @software{Zhang2026CubicLoveCode,
   author  = {Zhang, Alan},
   title   = {Horizon Resonances Give Black Holes Cubic {Love} Numbers: code and data},
-  version = {1.0.0},
+  version = {1.1.0},
   year    = {2026},
   url     = {https://github.com/Ailun-Zhang/cubic-love-numbers}
 }

@@ -1,0 +1,4 @@
+40 exact tests against the released seed kernel for symbolic signed charge ratio passed.
+Includes nonaligned rational tensors, reciprocal degree two, both sectors at degrees three and five, triangle and coaxial control.
+18 further quadrupole readings confirm both signs, the k^9 factor and signed-charge boost for independent angular shapes.
+Triangle G3^3 pure-gravity octupole coefficient at M=1, Q=0: -256/17875

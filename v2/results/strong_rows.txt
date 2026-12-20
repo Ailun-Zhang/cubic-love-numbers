@@ -1,0 +1,10 @@
+degree 2 independent shapes [0, 0] [0, 0]
+degree 2 independent shapes [136/735, 0] [0, -136/735]
+degree 2 independent shapes [-128/19845, 0] [0, 128/19845]
+degree 2 axial background electric output [0, -128/2205]
+degree 2 axial background electric output [0, -544/2205]
+degree 3 A_G, A_E 128*(81*x**2 + 55*x*y + 392)/363825 -64*(91*x**2*y + 110*x + 228*y)/363825
+degree 3 A_G, A_E 8*(717*x**2 - 260*x*y + 2744)/121275 -16*(85*x**2*y - 130*x + 672*y)/121275
+degree 5 A_G, A_E -16*(303*x**2 - 260*x*y - 784)/7432425 64*(136*x**2*y + 143*x - 1020*y)/52026975
+reciprocal QOO -> 2 [3584/12375, 0]
+27 additional exact polarized equation solves passed, each checking two output kinds.

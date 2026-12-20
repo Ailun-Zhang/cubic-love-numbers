@@ -1,0 +1,16 @@
+input GGG target 3 seed [64/1485, 0]
+input GGG target 5 seed [-1024/3185325, 0]
+input EEG target 3 seed [40/4851, 0]
+input EEG target 5 seed [6464/52026975, 0]
+input GEE target 3 seed [3232/363825, 0]
+input GEE target 5 seed [-256/2401245, 0]
+input GGE target 3 seed [0, -2048/202125]
+input GGE target 5 seed [0, 17408/72837765]
+input GEG target 3 seed [0, -3232/363825]
+input GEG target 5 seed [0, -256/7640325]
+input EEE target 3 seed [0, -10288/1819125]
+input EEE target 5 seed [0, -34816/1092566475]
+Lapse slopes divided by k^(l+4) {3: 8*(1286*zeta**4 + 8219*zeta**2 + 9800)/1819125, 5: 64*(544*zeta**4 - 3207*zeta**2 - 5488)/1092566475}
+Affine coefficients SHA256 8930cfc8cbf8894b70e569c62112ac96c304f6135abac3186849db85451ad9b5
+Horizon H5 slope -304/231
+PASS. 12 radial solves, two parity-related horizon projections and exact matching for all real |Q/M|<1.

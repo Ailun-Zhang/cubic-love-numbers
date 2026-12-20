@@ -1,0 +1,4 @@
+Full-field projections of D3/k^7 on P3 and z(x^2-y^2) [32*a**2*u**2*(a**2 + 4)/18375, 8*u*(850*a**4*u**2 + 5346*a**4 + 7705*a**2*u**2 + 21384*a**2 + 13720*u**2)/3274425]
+P/k^7 = 8*u**2*(4250*a**4*u**2 + 37422*a**4 + 38525*a**2*u**2 + 149688*a**2 + 68600*u**2)/343814625
+P at Q=0 = 64*u**4/40095
+PASS. 132 exact radial projections. Includes seven independent checks off the interpolation set.

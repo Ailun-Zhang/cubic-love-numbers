@@ -1,0 +1,6 @@
+sha256 8930cfc8cbf8894b70e569c62112ac96c304f6135abac3186849db85451ad9b5
+level 4, lambda_3, 7 components, all residuals zero
+level 4, lambda_5, 11 components, all residuals zero
+level 5, lambda_4, 9 components, all residuals zero
+level 5, lambda_6, 13 components, all residuals zero
+PASS

@@ -1,0 +1,6 @@
+Eq 15, S13-S14, End Matter 20-22. Exact unit modes, triangle and six signed orientations passed.
+S15-S18. Both harmonic components and spherical pairing at 7 deformations and 4 charge ratios passed.
+S149 at Q=1, M= 1  selected, grav G2=G3=1, ratio= -76/24255 304/121275 -5/4
+S149 at Q=1, M= 5/4  selected, grav G2=G3=1, ratio= -78489/15178240 8662/1576575 -45916065/48784384
+S149 at Q=1, M= 17/15  selected, grav G2=G3=1, ratio= -55721984/13507003125 929975888/239442328125 -679111680/639358423
+76 polarized field-equation projections passed.

@@ -6,11 +6,10 @@ abstract: >-
   Reproducibility package for the Letter "Horizon Resonances Give Black Holes Cubic Love Numbers":
   scripts, stored outputs and run logs for its computed results, with
   independent reimplementations of the key results.
-version: 1.0.0
+version: 1.1.0
 license: MIT
 repository-code: "https://github.com/Ailun-Zhang/cubic-love-numbers"
 url: "https://github.com/Ailun-Zhang/cubic-love-numbers"
-# doi: 10.5281/zenodo.XXXXXXX   (placeholder: add the DOI minted by Zenodo for the first GitHub release)
 authors:
   - family-names: Zhang
     given-names: Alan
